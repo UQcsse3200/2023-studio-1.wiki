@@ -9,7 +9,7 @@ Audio, e.g. Sounds and music files, can be easily added into the game. There is 
 private static final String[] soundsToLoad = {"sounds/sound.ogg"};
 resourceService.loadSounds(soundsToLoad);
 ```
-2. **Play sound:** Retrieve the sound from the `Resource Service` using `getAsset()`, configure the playback settings, then use `play()` to play the file.
+2. **Play sound:** Retrieve the sound from the `Resource Service` using `getAsset()`. Configure the playback settings, then use `play()` to play the file.
 ```
 Sound sound = ServiceLocator.getResourceService().getAsset("sounds/sound.ogg", Sound.class);
 sound.play();
@@ -17,12 +17,12 @@ sound.play();
 
 ## Example: Music
 
-1. **Load music:** Ensure the sound file has been loaded in an active resource batch by the `Resource Service` using `loadMusic()`.
+1. **Load music:** Ensure the music file has been loaded in an active resource batch by the `Resource Service` using `loadMusic()`.
 ```
 private static final String[] musicToLoad = {"sounds/music.mp3"};
 resourceService.loadMusic(musicToLoad );
 ```
-2. **Play music:** Retrieve the sound from the `Resource Service` using `getAsset()`, configure the playback settings, then use `play()` to play the file.
+2. **Play music:** Retrieve the music from the `Resource Service` using `getAsset()`. Configure the playback settings, then use `play()` to play the music.
 ```
 Music music = ServiceLocator.getResourceService().getAsset("sounds/music.mp3", Music.class);
 music.setLooping(true);
