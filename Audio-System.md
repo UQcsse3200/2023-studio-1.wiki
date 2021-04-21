@@ -2,7 +2,7 @@
 
 Audio, e.g. Sounds and music files, can be easily added into the game. There is no single audio service, instead audio can be played when and where needed when loaded by the `ResourceService`.
 
-**Example: Sound**
+## Example: Sound
 
 1. **Load sound:** Ensure the sound file has been loaded in an active resource batch by the `Resource Service` using `loadSounds()`.
 ```
@@ -15,7 +15,7 @@ Sound sound = ServiceLocator.getResourceService().getAsset("sounds/sound.ogg", S
 sound.play();
 ```
 
-**Example: Music**
+## Example: Music
 
 1. **Load music:** Ensure the sound file has been loaded in an active resource batch by the `Resource Service` using `loadMusic()`.
 ```
