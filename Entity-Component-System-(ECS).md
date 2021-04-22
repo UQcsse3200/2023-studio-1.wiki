@@ -11,7 +11,7 @@ public static Entity createTree() {
         .addComponent(new PhysicsComponent())
         .addComponent(new ColliderComponent());
     return tree;
-  }
+}
 ```
 1. We start with a new entity
 2. We add a `TextureRenderComponent` which draws the tree texture on screen
@@ -25,7 +25,7 @@ The tree would look like this in the game (green border indicates physics collid
 ## Example: Player Entity
 A simple player entity might look like:
 ```java
-public static Entity createPlayer()
+public static Entity createPlayer() {
   return new Entity()
     .addComponent(new TextureRenderComponent("images/player.png"))
     .addComponent(new PlayerMovementComponent())
