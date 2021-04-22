@@ -1,7 +1,7 @@
 # Table of Contents
-## Getting Started
+[Home](../)
 
-## Developer Guide
+## Game Engine
 <details>
   <summary>Entities and Components</summary>
 
