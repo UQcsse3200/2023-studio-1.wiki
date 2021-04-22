@@ -24,7 +24,9 @@ The Input Service is set as the game's input processer which means it will recei
 ### Example
 There are three input handlers 1, 2 and 3, with priority orders 1, 2 and 3, respectively. The input can be handled by input handlers 2 and 3. 
 
+<p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemSequence.jpg" width="800">
+</p>
 
 The user has pressed down a key. The Input Service sends the input to the input handlers ascending priority order. 
 
