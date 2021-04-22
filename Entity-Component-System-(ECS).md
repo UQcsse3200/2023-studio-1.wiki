@@ -21,7 +21,7 @@ A simple player entity might look like:
 ```java
 public static Entity createPlayer()
   return new Entity()
-    .addComponent(new TextureRenderComponent("images/tree.png"))
+    .addComponent(new TextureRenderComponent("images/player.png"))
     .addComponent(new PlayerMovementComponent())
     .addComponent(new InventoryComponent())
     .addComponent(new CombatComponent());
