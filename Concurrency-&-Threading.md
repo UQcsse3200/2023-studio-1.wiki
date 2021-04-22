@@ -26,6 +26,36 @@ It's important to consider whether your job is **blocking** or **non-blocking**.
 ## Non-blocking jobs
 Below is an example of creating a job that performs an expensive path-finding calculation for an NPC.
 
+```java
+public class PathFindComponent extends Component {
+  private Path currentPath;
+  private CompletableFuture<Path> nextPathFuture;
+
+  @Override
+  public void create() {
+    // Start calculating the next path
+    nextPathFuture = JobSystem.launch(this::findNewPath);
+  }
+
+  @Override
+  public void update() {
+    if (nextPathFuture.isDone()) {
+      currentPath = nextPathFuture.join();
+      // Start calculating the next path
+      JobSystem.launch(this::findNewPath);
+    } else {
+      // Continue moving along the path
+      moveAlong(currentPath);
+    }
+  }
+
+  Path findNewPath() {
+    // This method is running on a separate thread, be careful 
+    // about accessing class variables!
+    return expensivePathCalculation();
+  }
+}
+```
 
 # Further Reading
 * **Introduction to Concurrency:** Chapter 4, _Game Engine Architecture (3rd Edition)_
