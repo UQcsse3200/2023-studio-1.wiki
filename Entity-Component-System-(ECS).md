@@ -27,3 +27,13 @@ public static Entity createPlayer()
     .addComponent(new CombatComponent());
 ```
 We can reuse the same texture render component that we used for the tree, but also add player-specific components to control movement, give the player an inventory, and give them combat capabilities (e.g. health and attack damage).
+
+# Read Next
+* [How to use entities](./Entities)
+* [How to use components](./Components)
+
+# Behind the Scenes
+TODO: Why are we using ECS?
+
+# Further Reading
+TODO
