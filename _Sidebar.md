@@ -2,6 +2,8 @@
 [Home](./)
 
 ## Game Engine
+[Getting Started](Getting-Started)
+
 <details>
   <summary>Entities and Components</summary>
 
@@ -11,12 +13,20 @@
   * [Configuring Entities](Configuring-Entities)
 </details>
 
+[Service Locator](Service-Locator)
+
+[Loading Resources](Loading-Resources)
+
+[Debug Terminal](Debug-Terminal)
+
 [Audio](Audio)
 
 [Input Handling](Input-Handling)
 
-[Loading Resources](Loading-Resources)
+[Animations](Animations)
 
-[Debug Terminal](./Debug-Terminal)
+[AI](AI)
 
-[Concurrency & Threading](./Concurrency-&-Threading)
+[Physics](Physics)
+
+[Concurrency & Threading](Concurrency-&-Threading)
