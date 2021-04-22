@@ -1,6 +1,8 @@
 # Introduction
 The game engine provides general-purpose multi-threading through the Job System ([code](../blob/main/source/core/src/main/com/deco2800/game/concurrency/JobSystem.java)). This is a recommended approach for compute-heavy tasks which may slow down the game. When a 'job' is launched, it is scheduled to be executed on an available thread at some time in the future.
 
+The job system uses Java's CompletableFuture class to return job results. We recommend reading a [tutorial](https://www.baeldung.com/java-completablefuture) or the documentation before using the job system.
+
 # Concurrency
 **Do not use jobs purely to run code concurrently, i.e. running two things at the same time.** The update pattern (see Entity Component System) is designed to allow everything in the game to run 'concurrently' by computing one step at a time. If you want to run two things at the same time, consider just doing this in update(). 
 
