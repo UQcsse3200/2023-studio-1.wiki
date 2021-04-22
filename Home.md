@@ -2,4 +2,6 @@ Welcome to the game-engine wiki!
 
 # Game Engine Links:
 * [Audio System](https://github.com/UQdeco2800/game-engine/wiki/Audio-System): Playing audio.
+* [Concurrency & Threading](https://github.com/UQdeco2800/game-engine/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
+* [Debug Terminal](https://github.com/UQdeco2800/game-engine/wiki/Debug-Terminal): In-game terminal for debugging.
 * [Input System](https://github.com/UQdeco2800/game-engine/wiki/Input-System): Handling user input.
