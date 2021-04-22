@@ -94,6 +94,15 @@ public class MusicComponent extends Component {
 }
 ```
 
-# Further Reading
+# Behind the Scenes
+## Why isn't the job system used in the base game?
+Despite the enormous performance benefits, the base game and underlying engine don't make use of the job system or any other multi-threading. Doing so would require anyone making changes to the game to write only thread-safe code. An understanding of concurrency/threading is not a prerequisite to working with this engine, and concurrency bugs are very difficult to track down and fix. If you are interested in learning how concurrency is integrated into AAA game engines, check out the recommended resources!
+
+## What's the benefit of using a job system over just creating threads?
+Creating and destroying threads is a computationally expensive operation. When this is done every frame of the game (roughly 16ms) for potentially many entities, that overhead can significantly affect performance. This is why in pratice, game engines and most other multi-threaded programs use thread pools instead. On game launch, we create a pool of threads that don't get destroyed until the game ends. When a new thread is requested, we just re-use a thread from the pool, circumventing the creation/deletion cost. 
+
+There may also be many more jobs than physical CPU cores, but there is no performance benefit to having more threads than CPU cores (and context switching between threads also takes time). This is why many languages support [virtual threads](https://en.wikipedia.org/wiki/Green_threads) or some other form of user-space concurrency like coroutines. Unfortunately Java does not have native support for this, but does provide similar functionality in [`ForkJoinPool`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/ForkJoinPool.html), which spawns one thread per CPU core. Tasks are added to a queue, threads take tasks from that queue and run them. The game engine's job system uses this internally for non-blocking jobs.
+
+# Further Resources
 * **Introduction to Concurrency:** Chapter 4, _Game Engine Architecture (3rd Edition)_
-* **Concurrency in Game Engines:** [Parallelizing the Naughty Dog Engine](https://www.gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine) or Chapter 8.6, _Game Engine Architecture (3rd Edition)_
+* **Concurrency in Game Engines:** [Parallelizing the Naughty Dog Engine](https://www.gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine) and Chapter 8.6, _Game Engine Architecture (3rd Edition)_
