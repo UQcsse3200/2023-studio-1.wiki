@@ -22,7 +22,7 @@ sound.play();
 private static final String[] musicToLoad = {"sounds/music.mp3"};
 resourceService.loadMusic(musicToLoad );
 ```
-2. **Play music:** Retrieve the music from the `Resource Service` using `getAsset()`. Configure the playback settings, then use `play()` to play the music.
+2. **Play music:** Retrieve the music from the `Resource Service` using `getAsset()`. Configure the playback settings, then use `play()` to play the music.  The following example is set to loop, and to play with volume at 30%.
 ```
 Music music = ServiceLocator.getResourceService().getAsset("sounds/music.mp3", Music.class);
 music.setLooping(true);
