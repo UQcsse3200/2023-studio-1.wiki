@@ -7,3 +7,4 @@ Welcome to the game-engine wiki!
 * [Entity Configuration System](TBA): Loading entity properties from config files.
 * [Input System](https://github.com/UQdeco2800/game-engine/wiki/Input-System): Handling user input through the Input Service.
 * [Resource System](TBA): Batch loading game resources through the Resource Service.
+* [UI](TBA): Rendering UI elements on the game screen.
