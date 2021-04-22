@@ -13,8 +13,9 @@ The Input System is used to process inputs from the user, e.g. mouse movements, 
 The Input System uses the Abstract Factory pattern to create input handlers that can process the received input. For example, if the user is using a keyboard and mouse, then the active input handlers should be able to process keyboard and mouse input; or, if the user is using a game controller, then the active input handlers should be able to process game controller input. The Abstract Factory pattern is quite a complex pattern, but is necessary for ensuring our code remains modular each time a new input-type.
 
 ### Architecture 
-
+<p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML.jpg" width="300">
+</p>
 
 ## Processing Input
 
@@ -84,4 +85,6 @@ Currently the Input System only supports mouse and keyboard input, but can be ex
 
 This is an example of how you might extend the code architecture to support touch gestures:
 
+<p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML_extended.jpg" width="600">
+</p>
