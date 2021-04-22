@@ -20,11 +20,12 @@ public static Entity createTree() {
 A simple player entity might look like:
 ```java
 public static Entity createPlayer()
-  Entity player = new Entity()
+  return new Entity()
     .addComponent(new TextureRenderComponent("images/tree.png"))
     .addComponent(new PlayerMovementComponent())
     .addComponent(new InventoryComponent())
     .addComponent(new CombatComponent());
+}
 ```
 We can reuse the same texture render component that we used for the tree, but also add player-specific components to control movement, give the player an inventory, and give them combat capabilities (e.g. health and attack damage).
 
