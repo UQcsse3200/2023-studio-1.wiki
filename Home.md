@@ -4,4 +4,5 @@ Welcome to the game-engine wiki!
 * [Audio System](https://github.com/UQdeco2800/game-engine/wiki/Audio-System): Playing audio.
 * [Concurrency & Threading](https://github.com/UQdeco2800/game-engine/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Debug Terminal](https://github.com/UQdeco2800/game-engine/wiki/Debug-Terminal): In-game terminal for debugging.
+* [Entity Configuration System](TBA): Loading entity properties from config files.
 * [Input System](https://github.com/UQdeco2800/game-engine/wiki/Input-System): Handling user input.
