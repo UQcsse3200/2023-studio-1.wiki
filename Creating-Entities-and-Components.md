@@ -17,3 +17,13 @@ public static Entity createTree() {
 3. We add a `PhysicsComponent` which lets the tree use game physics 
 4. We add a `ColliderComponent` which adds a rectangular collider around the tree, so other physics entities can't walk through it.
 
+A simple player entity might look like:
+```java
+public static Entity createPlayer()
+  Entity player = new Entity()
+    .addComponent(new TextureRenderComponent("images/tree.png"))
+    .addComponent(new PlayerMovementComponent())
+    .addComponent(new InventoryComponent())
+    .addComponent(new CombatComponent());
+```
+We can reuse the same texture render component that we used for the tree, but also add player-specific components to control movement, give the player an inventory, and give them combat capabilities (e.g. health and attack damage).
