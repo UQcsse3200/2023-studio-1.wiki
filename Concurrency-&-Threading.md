@@ -25,6 +25,7 @@ class PrintComponent extends Component {
 
 # Usage
 It's important to consider whether your job is **blocking** or **non-blocking**. A blocking job is one that stops execution while waiting on something, such as a delay (`Thread.sleep()`) or an I/O operation (accessing a file, user input, networking). 
+
 ## Non-blocking jobs
 Below is an example of creating a job that performs an expensive path-finding calculation for an NPC.
 
@@ -55,6 +56,40 @@ public class PathFindComponent extends Component {
     // This method is running on a separate thread, be careful 
     // about accessing class variables!
     return expensivePathCalculation();
+  }
+}
+```
+## Blocking jobs
+Blocking jobs have significantly more overhead than non-blocking jobs since they need a dedicated thread per job. Launching blocking jobs should not be done frequently, such as on each update() call or in many entities. However, using a blocking job is preferable to blocking in the main thread which would block the entire game. Below is an example of loading a large music file asynchronously, then playing it once it's loaded.
+
+```java
+public class MusicComponent extends Component {
+  private CompletableFuture<Music> musicFuture;
+  private Music music;
+
+  @Override
+  public void create() {
+    // Start reading the file in a blocking job
+    musicFuture = JobSystem.launchBlocking(() -> this.readMusic("beats.wav"));
+  }
+
+  @Override
+  public void update() {
+    if (music == null && musicFuture.isDone()) {
+      // Finished loading music from the job
+      music = musicFuture.join();
+    } else {
+      music.play();
+    }
+  }
+
+  Music readMusic(String filename) {
+    // Start loading a large music file
+    ResourceService resourceService = ServiceLocator.getResourceService();
+    resourceService.loadMusic(new String[] {filename});
+    // Block until fully loaded
+    resourceService.loadAll();
+    return resourceService.getAsset(filename, Music.class);
   }
 }
 ```
