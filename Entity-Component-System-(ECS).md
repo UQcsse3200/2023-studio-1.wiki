@@ -1,7 +1,8 @@
 # Introduction
-Almost everything that exists in the game is an **entity**, from the player and NPCs to the map terrain and UI. An entity doesn't do much on it's own, but acts as a container to add **components** to. This is a common pattern in game development called an **Entity Component System (ECS)**.
+Almost everything that exists in the game is an **entity**, from the player and NPCs to the map terrain and UI. An entity doesn't do much on it's own, but acts as a container to add **components** to. This is a common pattern in game development called an **Entity Component System (ECS)**. Each component is responsible for one piece of functionality. We can make an entity do something interesting with the right combination of components. 
 
-Each component is responsible for one piece of functionality. We can make an entity do something interesting with the right combination of components. For example, to create a tree:
+## Example: Tree Entity
+For example, to create a tree:
 
 ```java
 public static Entity createTree() {
@@ -17,6 +18,11 @@ public static Entity createTree() {
 3. We add a `PhysicsComponent` which lets the tree use game physics 
 4. We add a `ColliderComponent` which adds a rectangular collider around the tree, so other physics entities can't walk through it.
 
+The tree would look like this in the game (green border indicates physics collider):
+
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/tree.PNG" width="200" />
+
+## Example: Player Entity
 A simple player entity might look like:
 ```java
 public static Entity createPlayer()
