@@ -8,14 +8,14 @@
   * [Entity Component System (ECS)](./Entity-Component-System-(ECS))
   * [Entities](./Entities)
   * [Components](./Components)
-  * [Configuring Entities](./Configuring-Entities)
+  * [Configuring Entities](Configuring-Entities)
 </details>
 
-[Audio](./Audio-System)
+[Audio](Audio)
 
-[Input](./Input-System)
+[Input Handling](Input-Handling)
 
-[Resource Management](./Resource-Management-System)
+[Loading Resources](Loading-Resources)
 
 [Debug Terminal](./Debug-Terminal)
 
