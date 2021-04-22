@@ -6,5 +6,5 @@ Welcome to the game-engine wiki!
 * [Debug Terminal](Debug-Terminal): In-game terminal for debugging.
 * [Entity Configuration System](TBA): Loading entity properties from config files.
 * [Input System](Input-System): Handling user input through the Input Service.
-* [Resource System](Resource-Management-System): Batch loading game resources through the Resource Service.
+* [Resource Management System](Resource-Management-System): Batch loading game resources through the Resource Service.
 * [UI](TBA): Rendering UI elements on the game screen.
