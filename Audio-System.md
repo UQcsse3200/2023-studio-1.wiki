@@ -1,6 +1,8 @@
-# Overview
+# Introduction
 
-Audio, e.g. Sounds and music files, can be easily added into the game. There is no single audio service, instead audio can be played when and where needed when loaded by the `ResourceService`.
+Audio, e.g. Sounds and music files, can be easily added into the game. There is no single audio service, instead audio can be played when and where needed once loaded by the `ResourceService`.
+
+# Usage
 
 ## Example: Sound Effect
 
