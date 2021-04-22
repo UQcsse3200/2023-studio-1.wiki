@@ -8,7 +8,7 @@ An entity without components doesn't do much, but has some important functionali
 # Entity lifecycle
 The entity lifecycle can be seen in the figure below. 
 
-![Entity Lifecycle](https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/Entity%20Lifecycle.png)
+<div align="center"> <img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/Entity%20Lifecycle.png" width="550" /> </div>
 
 Note that create() is not called when the entity is instantiated through `new Entity()`, but when the entity is added into the world. This means we know that an entity doesn't do anything while we are still adding components to it, or before we've placed it in the game.
 
