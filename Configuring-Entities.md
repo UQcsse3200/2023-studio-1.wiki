@@ -28,7 +28,7 @@ In this example, we're going to look at how to use properties stored in the play
 }
 ```
 
-**Config Class: **
+**Config Class:**
 ```
 public class PlayerConfig {
   public int health = 1;
@@ -76,7 +76,7 @@ public class NPCConfigs {
 }
 ```
 
-**Config Classes: **
+**Config Classes:**
 ```
 public class GhostConfig {
   public int health = 1;
