@@ -1,6 +1,6 @@
 # Introduction
 
-Audio, e.g. Sounds and music files, can be easily added into the game. There is no single audio service, instead audio can be played when and where needed once loaded by the `ResourceService`.
+Audio, e.g. Sounds and music files, can be easily added into the game using libgdx [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html) and [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html). There is no single audio service, instead audio can be played when and where needed once loaded by the `ResourceService`.
 
 # Usage
 
@@ -31,5 +31,3 @@ music.setLooping(true);
 music.setVolume(0.3f);
 music.play();
 ```
-
-See the libgdx [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html) and [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html) docs for more information.
