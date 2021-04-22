@@ -105,6 +105,6 @@ There may also be many more jobs than physical CPU cores, but there is no perfor
 
 # Further Resources
 * **Introduction to Concurrency:** Chapter 4, _Game Engine Architecture (3rd Edition)_
+* [Parallelizing the Naughty Dog Engine (Video)](https://www.gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine) 
+* [Parallel Game Engine Design (Video)](https://www.youtube.com/watch?v=JpmK0zu4Mts)
 * **Concurrency in Game Engines:** Chapter 8.6, _Game Engine Architecture (3rd Edition)_
-* [Parallelizing the Naughty Dog Engine](https://www.gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine) 
-* [Parallel Game Engine Design (YouTube talk)](https://www.youtube.com/watch?v=JpmK0zu4Mts)
