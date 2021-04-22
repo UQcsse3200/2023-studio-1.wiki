@@ -1,4 +1,3 @@
-# Introduction
 First see [Entity Component System](./Entity-Component-System-(ECS)). 
 
 An entity without components doesn't do much, but has some important functionality:
