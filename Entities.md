@@ -1,8 +1,9 @@
 First see [Entity Component System](./Entity-Component-System-(ECS)). 
 
 An entity without components doesn't do much, but has some important functionality:
-* Every entity has a **position** in the world, which is measured in metres. This is used for rendering and physics.
-* Every entity also has a **scale** which determines its size. This is used for rendering and physics.
+* Entities have a **position** in the world, which is measured in metres. This is used for rendering and physics.
+* Entities have a **scale** which determines its size. This is used for rendering and physics.
+* Entities have an event system to communicate between components and entities. See [Event System](./Event-System).
 
 # Entity lifecycle
 The entity lifecycle can be seen in the figure below. 
