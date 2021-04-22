@@ -18,7 +18,7 @@ The Input System uses the Abstract Factory pattern to create input handlers that
 
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML.jpg" width="300">
 
-## Processing Input With the Input Service
+## Processing Input
 
 The Input Service is set as the game's input processer which means it will receive all user input. All active input handlers must register themselves with the Input Service and provide a priority level. The Input Service maintains a list of the registered input handlers, sorted by ascending priority. When input is received, the input service iterates through the list of input handlers until the input is processed.
 
