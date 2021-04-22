@@ -1,4 +1,4 @@
-# Overview
+# Introduction
 The Input System is used to process inputs from the user, e.g. mouse movements, keyboard presses, touch interactions, etc.
 
 ## Key System Components
@@ -7,8 +7,6 @@ The Input System is used to process inputs from the user, e.g. mouse movements, 
 2. **Type-specific Input Factory** - Creates input handlers of the matching input type, for example: `KeyboardInputFactory`.
 3. **Input Handler** - Components that can process given inputs, for example: `KeyboardPlayerInputComponent`, `KeyboardTerminalInputComponent`.
 4. **Input Service** - Iterates through registered input handlers until the input is processed: `InputService`.
-
-# How does it work?
 
 ## Creating Input Handlers
 
@@ -87,7 +85,3 @@ Currently the Input System only supports mouse and keyboard input, but can be ex
 This is an example of how you might extend the code architecture to support touch gestures:
 
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML_extended.jpg" width="600">
-
-## Patterns Used
-
-- Abstract factory pattern
