@@ -34,7 +34,7 @@ Input handler 1 cannot process the input, so it is passed to input handler 2. Th
 
 # Usage
 
-The input type is set in `InputService`. This will determine the type of input factory created. The following is for keyboard and mouse input.
+The input type is set in `InputService`. This will determine the type of input factory created. The following is an example for keyboard and mouse input.
 ```
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
