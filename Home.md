@@ -7,4 +7,4 @@ Welcome to the game-engine wiki!
 * [Configuring Entities](Configuring-Entities): Loading entity properties from config files.
 * [Input Handling](Input-Handling): Handling user input through the Input Service.
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
-* [UI](TBA): Rendering UI elements on the game screen.
+* [UI](UI): Rendering UI elements on the game screen.
