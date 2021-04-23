@@ -52,4 +52,7 @@ If the scope of the project changes, and we now want to add a `FlyingRangedEnemy
 ECS can be considered as simply the bridge pattern taken one step further, where entity behaviour is defined completely by composition. The core entity class only contains functionality that is required for every entity in the game, and is never extended from. In general, it is recommended to keep inheritance trees wide rather than deep, and use composition where possible. 
 
 # Further Reading
-TODO
+* [Article explaining ECS](https://medium.com/ingeniouslysimple/entities-components-and-systems-89c31464240d)
+* _Game Engine Architecture_, 3rd Edition, Chapter 16.2
+* [Famous talk on Data-Oriented Programming](https://www.youtube.com/watch?v=rX0ItVEVjHc): One step beyond ECS, we can throw away the idea of representing data as objects. Data-Oriented programming can create very performant code and is gaining traction in game development.
+* [Unity Engine's Data-Oriented Implementation](https://unity.com/dots)
