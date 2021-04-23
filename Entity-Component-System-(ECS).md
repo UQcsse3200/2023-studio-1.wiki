@@ -43,7 +43,9 @@ We can reuse the same texture render component that we used for the tree, but al
 ## Why use ECS over inheritance?
 Inheritance has some strong limitations, both in game development and general software development. Inheritance only allows for change along one axis. This [explanation of the bridge pattern](https://refactoring.guru/design-patterns/bridge) has a great explanation of how this leads to problems. For an example that relates to game development, consider this inheritance tree for enemies:
 
-<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/inheritance bad.png" width="200" />
+<br>
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/inheritance bad.png" width="400" />
+<br>
 
 If the scope of the project changes, and we now want to add a `FlyingRangedEnemy`, we are in trouble. The flying code exists in an entirely different part of the inheritance tree! In this case, **composition** (e.g. the bridge pattern) can be used to extract the flight code into a separate class, which both `FlyingRangedEnemy` and `FlyingMeleeEnemy` can use. 
 
