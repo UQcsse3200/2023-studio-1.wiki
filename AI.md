@@ -1,4 +1,4 @@
-Some in-built support for writing game AIs is given in the engine. The `AITaskComponent` [(code)]](/blob/main/source/core/src/main/com/deco2800/game/ai/tasks/AITaskComponent.java) can be given a list of **priority tasks**. Every frame, it calculates the priority of each task, and runs the highest priority one. A task should be able to be started and stopped at any time, and can succeed, fail, or run forever. The power of this task-based system is that a task can be made up of smaller sub-tasks. 
+Some in-built support for writing game AIs is given in the engine. The `AITaskComponent` [(code)](./blob/main/source/core/src/main/com/deco2800/game/ai/tasks/AITaskComponent.java) can be given a list of **priority tasks**. Every frame, it calculates the priority of each task, and runs the highest priority one. A task should be able to be started and stopped at any time, and can succeed, fail, or run forever. The power of this task-based system is that a task can be made up of smaller sub-tasks. 
 
 For example, the ghost enemy AI has the following tasks:
 
