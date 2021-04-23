@@ -11,7 +11,7 @@ The game engine makes use of libgdx's Scene2D class to render UI elements such a
 
 # Usage
 
-Create a UI entity and add UI Components to it. Entities can have multiple UI components as long as there's only one of each type.
+Create a UI entity and add UI Components to it (entities can have multiple UI components as long as there's only one of each type):
 ```
 Entity UI = new Entity();
 UI.addComponent(new GameAreaDisplay("Box Forest"));
