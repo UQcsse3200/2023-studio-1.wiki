@@ -15,5 +15,5 @@ Alternatively from a terminal inside the **source** directory, you can run:
 
 Dependending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
 
-# Running the tests
+# Code Layout
 TODO
