@@ -14,6 +14,14 @@ Accessible services are:
 * **Input Service**: Provides access to user input.
 * **Time Source**: The recommended way to get the current time or calculate how much time has passed. The time source can be mocked for unit tests to prevent tests being time-dependant.
 
+## Adding new Services
+**Read this before you make changes to the service locator!** 
+
+Most access problems ("how do I get access to this instance?") can be easily solved with global access, but this is rarely the correct solution, and has been used sparingly in the game engine. Only add a new service if you answer **no** to all of these statements:
+* **My service is connected to a single game screen or game area**. If so, consider initialising your instance inside that class instead. For example, the player entity in the provided code is connected only to the `ForestGameArea` class. It wouldn't make sense to have this be accessible globally, since we don't need a player entity on the main menu screen, settings screen, etc.
+* **The classes that need my service are instantiated in a single place.** If all the classes that need this service are created in one place, such as a game area or factory, consider attaching the service to that area or factory instead. 
+* **I may need more than one of these sometime in the future**. Providing global access to the service means locking yourself into always having that single instance of the service. Think carefully about future game features that may break this assumption. For example: What if we added local multiplayer? What if we added popup menus? What if we added more game areas?
+
 # Behind the Scenes
 ## Why not just use singletons?
 Singletons are generally advised again and considered as anti-patterns, due to their drawbacks:
