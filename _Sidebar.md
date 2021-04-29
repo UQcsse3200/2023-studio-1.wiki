@@ -17,15 +17,19 @@
 
 [Loading Resources](Loading-Resources)
 
-[Debug Terminal](Debug-Terminal)
+[Logging](Logging)
 
 [Unit Testing](Unit-Testing)
 
-[Audio](Audio)
-
 [Input Handling](Input-Handling)
 
+[UI](UI)
+
+[Debug Terminal](Debug-Terminal)
+
 [Animations](Animations)
+
+[Audio](Audio)
 
 [AI](AI)
 
