@@ -7,7 +7,7 @@ Currently, the Resource Service supports `Textures`, `Texture Atlases`, `Music` 
 # Usage
 
 Resources should be loaded and unloaded into `ResourceService` using the corresponding load method. The following example is for textures.
-```
+```java
 private static final String[] forestTextures = {
   "images/grass_1.png",
   "images/grass_2.png",
