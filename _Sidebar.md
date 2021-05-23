@@ -7,10 +7,11 @@
 <details>
   <summary>Entities and Components</summary>
 
-  * [Entity Component System (ECS)](./Entity-Component-System-(ECS))
-  * [Entities](./Entities)
-  * [Components](./Components)
+  * [Entity Component System (ECS)](Entity-Component-System-(ECS))
+  * [Entities](Entities)
+  * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
+  * [Events](Events)
 </details>
 
 [Service Locator](Service-Locator)
@@ -21,11 +22,11 @@
 
 [Unit Testing](Unit-Testing)
 
+[Debug Terminal](Debug-Terminal)
+
 [Input Handling](Input-Handling)
 
 [UI](UI)
-
-[Debug Terminal](Debug-Terminal)
 
 [Animations](Animations)
 
