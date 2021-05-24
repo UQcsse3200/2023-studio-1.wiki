@@ -11,7 +11,7 @@
   * [Entities](Entities)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
-  * [Events](Event System)
+  * [Events](Event-System)
 </details>
 
 [Service Locator](Service-Locator)
