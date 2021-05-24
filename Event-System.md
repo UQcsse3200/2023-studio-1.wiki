@@ -30,9 +30,10 @@ player.getEvents().trigger("playerDeath", enemy, false);
 
 # Behind the Scenes
 ## Common Terminology
-You might recognise events by one of their other names:
+You might recognise event systems by one of their other names:
 - Publish / subscribe pattern
 - Observer pattern
+
 The idea is the same, it just depends who you ask!
 
 ## What's the point of events?
