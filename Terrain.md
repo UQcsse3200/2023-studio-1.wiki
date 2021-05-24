@@ -7,13 +7,13 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 
 ## Orientations
 ### Orthogonal
-TODO: Image
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/orthogonal.png" width="500"/>
 
 ### Isometric
-TODO: Image
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/isometric.png" width="500"/>
 
 ### Hexagonal 
-TODO: Image
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/hexagonal.png" width="500"/>
 
 ### How to change
 To change the orientation, you need to:
