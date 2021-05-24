@@ -41,3 +41,5 @@
 [Terrain](Terrain)
 
 [Concurrency & Threading](Concurrency-&-Threading)
+
+[Settings](Settings)
