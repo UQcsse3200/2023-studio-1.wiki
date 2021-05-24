@@ -26,7 +26,7 @@ player.getEvents().trigger("attack", 10f);
 // Trigger a player death event with two arguments. Any listeners must
 // accept these both as parameters!
 player.getEvents().trigger("playerDeath", enemy, false);
-``
+```
 
 # Behind the Scenes
 ## Common Terminology
