@@ -1,4 +1,7 @@
 # Introduction
+
+_Note: This page only includes the Introduction and Behind the Scenes for input Handling. The 'Usage' section can be viewed in [Using the Input System](Using-the-Input-System)._
+
 The Input System is used to process inputs from the user, e.g. mouse movements, keyboard presses, touch interactions, etc.
 
 Currently there are two input types recognised within the game: `KEYBOARD` and `TOUCH`. Both use keyboard and mouse input, however, if you'd like to also support more input types, for example touch gestures or remote controller input, then this should provide a good foundation. 
@@ -60,7 +63,8 @@ if (keycode == Input.Keys.W) {
   player.moveDown();
 } 
 ```
-If we now want to support a game controller we would have to extend it like so:
+
+If we now want to support a game controller, we would have to extend it like so:
 ```
 if (inputType == KEYBOARD) {
   if (input == 'W') {
@@ -78,12 +82,15 @@ if (inputType == KEYBOARD) {
 ```
 You can see how the code will grow very quickly as soon as we try to add more functionality or more input types.
 
-The Abstract Factory pattern allows us abstract away input-specific code into the different type-specific InputComponent files. 
+The Abstract Factory pattern allows us to abstract away input-specific code into the different type-specific InputComponent files. 
 This means for every input handler we write we only have to worry about one input type, making each input handler's code much simpler.
 
-The abstract factory pattern also means that when we can write any code interacting with input handler's to be type agnostic.
+The abstract factory pattern also allows us to write any code interacting with input handler's to be type agnostic. Let's consider the player as an example.
 
-Let's consider the player as an example.
+When we create the player's input component, we use the `InputFactory` stored within the `InputService`.
+```
+ InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
+```
+Notice that we don't need to declare whether we want the `KeyboardPlayerInputComponent` or the `TouchPlayerInputComponent`. This is already done for us behind the scenes.
 
-When adding an input handler ... TODO
-
+Furthermore, by adding an action component to the player: `PlayerActions` which has the logic to move, attack, etc., we can further abstract away the player logic into its own component. This means that regardless of which input type we are using, the player can act consistently.
