@@ -25,8 +25,6 @@ addCommand("debug", new DebugCommand());
 ```
 When the name of the command followed by valid arguments is entered into the terminal, the command is actioned. As an example, the "debug" command accepts the arguments "on" and "off". So `debug on` or `debug off` would be valid commands.
 
-# Behind the Scenes
-
 
 
 
