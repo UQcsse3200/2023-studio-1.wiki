@@ -14,7 +14,7 @@ The `Forest Game Area` within the `Main Game Screen` is an example of a game are
 
 Assets can be loaded/unloaded at both the screen and game area levels.
 
-In the example game there is only one game area, however, it is very straight forward to add a new game area. This is an example of what it would look like if we added another game area.
+In the example game there is only one game area, however, it is very straight forward to add a new game area. This is an example of what it would look like if we added a new (made-up) game area called `Forest2GameArea`.
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/e4d8a0a4a92da42d1583efae8810bb17e3b75a1c/assets/wiki/game%20areas%20example.PNG" width="800">
@@ -25,7 +25,7 @@ These would be loaded in the screen using the `Resource Service`.
 
 Whereas assets that are only needed for a single game area, e.g. the `Game Area Display` which displays the game area's name, can be loaded by the game area using the `Resource Service`.
 
-This is what asset loading and unloading would look like for a screen which started with a `Forest Game Area` then transition to a new game area called  `Forest 2 Game Area`.
+This is what asset loading and unloading would look like for a screen which started with a `ForestGameArea` then transition to a `Forest2GameArea`.
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/e4d8a0a4a92da42d1583efae8810bb17e3b75a1c/assets/wiki/game%20area%20resources.PNG" width="800">
