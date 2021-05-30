@@ -36,7 +36,13 @@
 
 [Physics](Physics)
 
-[Game Screens](Game-Screens)
+<details>
+  <summary>Game Screens and Areas</summary>
+
+  * [Game Screens](Game-Screens)
+  * [Game Area](Game-Area)
+</details>
+
 
 [Terrain](Terrain)
 
