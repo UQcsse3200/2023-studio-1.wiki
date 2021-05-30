@@ -15,9 +15,9 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 Create a new class which implements `ScreenAdaptor`, e.g. NewScreen.
 
 ```
-public class NewScreen extends ScreenAdapter {
-...
-}
+  public class NewScreen extends ScreenAdapter {
+    ...
+  }
 ```
 
 Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `ScreenType` and modifying `newScreen`:
