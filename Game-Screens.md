@@ -9,6 +9,8 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 <img src="https://github.com/UQdeco2800/game-engine/blob/c2f88416b6713d2c7059dcdafedd404cd2576a60/assets/wiki/Screens.PNG" width="1000">
 </p>
 
+Screens can also be split into different Game Areas which can be used to create different levels and areas. Read more [here](./Game-Areas)!
+
 # Usage
 
 ## Add a new screen 
