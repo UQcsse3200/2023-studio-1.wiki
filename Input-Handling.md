@@ -4,8 +4,8 @@ The Input System is used to process inputs from the user, e.g. mouse movements, 
 ## Key System Components
 
 1. **Input Factory** - Implements the 'Abstract Factory Pattern' to create type-specific input factories: `InputFactory`.
-2. **Type-specific Input Factory** - Creates input handlers of the matching input type, for example: `KeyboardInputFactory`.
-3. **Input Handler** - Components that can process given inputs, for example: `KeyboardPlayerInputComponent`, `KeyboardTerminalInputComponent`.
+2. **Type-specific Input Factory** - Creates input handlers of the matching input type, for example: `KeyboardInputFactory`, `TouchInputFactory`.
+3. **Input Handler** - Components that can process given inputs, for example: `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`.
 4. **Input Service** - Iterates through registered input handlers until the input is processed: `InputService`.
 
 ## Creating Input Handlers
