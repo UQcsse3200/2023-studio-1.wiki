@@ -17,23 +17,29 @@ Dependending on your OS, you may need to substitute `./gradlew` with `gradlew.ba
 
 # Game Introduction
 
-The example game provided is called **Box Boy**. It is a simple game with a player that runs around a forest filled with ghosts. There is also a main menu and settings screen.
+The example game provided is called **Box Boy**. It is a simple game with a player that runs around a forest filled with ghosts.
+The following sections will give a light overview on how the game is put together.
 
-## Screens & Game Areas
+## Screens and Game Areas
+
+The game is composed of a number of screens and can only display one screen at a time. Within Box Boy there are 3 screens:
+- [Main Menu Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainGameScreen.java)
+- [Main Game Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainMenuScreen.java)
+- [Settings Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/SettingsScreen.java)
+
+The screens are managed by [GDXGame](https://github.com/UQdeco2800/game-engine/tree/main/source/core/src/main/com/deco2800/game/screens), which makes it easy to move between them like a state machine.
+
+When you run the game, you'll first come to the **Main Menu Screen**. From here you'll see the main menu, where the 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/assets/wiki/ScreenManagement.png" width="800">
 </p>
 
-When you run the game, you'll first come to the **Main Menu Screen**. The 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
+Screen are responsible for initiating important game services, drawing the background and UI, rendering the entities and handling input.
 
-The game always displays one screen at a time and can move between them like a state machine.
+Screens can also contain game areas which makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
 
-Screens can be split into game areas. This makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
-
-In the example game
-
-The Screen is responsible for initiating important game services, drawing the background, rendering the entities and handling input. When using game areas, some of these responsibilities can be delegated to the game areas.
+When using game areas, some of the screen's responsibilities can be delegated to the game areas. In the game, the Main Game Screen intialises important services such as the Physics Service, Input Service, Entity Service, etc., as well as loads assets and creates the UI for the screen. The Forest Game Area is then responsible for loading game area-specific assets, drawing the background tiles, drawing game area-specific UI, creating the trees, player and ghosts, and playing the background music.
 
 Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens).
 
