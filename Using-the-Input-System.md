@@ -3,12 +3,12 @@
 This page provides details on how to tuse the Input System, and is a follow on page to [Input Handling Overview](Input-Handling-Overview).
 
 Overview:
-- Setting the Game's Input Type
-- Making Input Handlers
-- Creating New Input Handlers
-- Using Action Components
-- Adding New Input Types
-- Implementing a New Input Interface
+1. Setting the Game's Input Type
+2. Making Input Handlers
+3. Creating New Input Handlers
+4. Using Action Components
+5. Adding New Input Types
+6. Implementing a New Input Interface
 
 # Usage
 
