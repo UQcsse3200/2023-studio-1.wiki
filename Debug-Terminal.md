@@ -6,7 +6,7 @@ The debug terminal is for developers to run commands while the game is running. 
 <img src="https://github.com/UQdeco2800/game-engine/blob/68d5ac7b1224717259ad97152c951fe4121c3626/assets/wiki/terminal.PNG" width="500">
 </p>
 
-The terminal uses the Command Pattern to action commands entered into the terminal.
+The terminal uses the Command Pattern to action entered commands.
 
 ## Key Components
 1. **Terminal** - Maintains the state of the terminal and actions commands: `Terminal`.
