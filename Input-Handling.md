@@ -42,22 +42,71 @@ The input type is set in `InputService`. This will determine the type of input f
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
 
-## Creating New Input Handlers
+## Using Input Handlers
+
 Input handlers can be created using the Input Factory. The following is an example to create a type-agnostic input handler for the player:
 ```
-InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
+  InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
+```
+
+## Creating New Input Handlers
+
+Create a new input handler which extends `InputComponent`. `InputComponent` registers itself with the `InputService` on creation with the default priority of `0`. To set a custom priority level, the input handler's constructor should call `super({ priority-level })`.
+
+This is an example of creating a new input handler for the tree with a priority level to 5. 
+```
+public class NewInputComponent extends InputComponent {
+  public NewInputComponent() {
+    super(5);
+  }
+  ...
+}
 ```
 
 `InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.) and by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
-Input handlers extend `InputComponent` which registers itself with the `InputService` on creation. 
-
-To set a custom priority level, the input handler's constructor should call `super({ priority-level })`.
-This is an example of setting the priority level to 5. 
+As an example, let's extend the input handler to handle typing the character `a`.
 ```
-  public KeyboardPlayerInputComponent() {
+public class NewInputComponent extends InputComponent {
+  public NewInputComponent() {
     super(5);
   }
+  
+  @Override
+  public boolean keyTyped(char character) {
+    if (character == 'a') {
+      // handle input here
+      return true;
+    } 
+    return false;
+  }
+}
+```
+
+Note that as the game supports both `KEYBOARD` and `TOUCH` input types, you will need to create input handlers for each of these, i.e. `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
+
+To register the new input handlers with the input factories, add an abstract method for creating the input handler to `InputFactory`.
+```
+public abstract InputComponent createForPlayer();
+```
+
+Then implement these methods within the input type-specific factories.
+```
+public class KeyboardInputFactory extends InputFactory {
+    ...
+    @Override
+    public InputComponent createForExample() {
+        return new KeyboardNewInputComponent();
+    }
+}
+
+public class TouchInputFactory extends InputFactory {
+    ...
+    @Override
+    public InputComponent createForExample() {
+        return new TouchNewInputComponent();
+    }
+}
 ```
 
 ## Adding New Input Types
