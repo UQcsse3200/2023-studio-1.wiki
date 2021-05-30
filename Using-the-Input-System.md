@@ -83,6 +83,81 @@ Within `TouchInputFactory `:
   }
 ```
 
+## Using Action Components
+
+By adding action components to entities, we can ensure that the entity acts consistently regardless of the input type that the game is receiving. We do this by abstracting away the entity's action logic into its own component and having the input component's call this functionality directly or through the events system.  This avoids us having to write out the action code within each of the entity's input components, reducing code duplication and the chance of having inconsistent entity behaviour across input types.
+
+Let's compare the code to make the player attack with and without the action component, `PlayerAction`.
+
+**Without the action component**
+
+Within `KeyboardPlayerInputComponent`:
+```
+ @Override
+  public boolean keyDown(int keycode) {
+    switch (keycode) {
+      case Keys.SPACE:
+        Sound attackSound = ServiceLocator.getResourceService().getAsset("sounds/Impact4.ogg", Sound.class);
+        attackSound.play();
+        return true;
+      default:
+        return false;
+    }
+  }
+```
+
+Within `TouchPlayerInputComponent`:
+```
+@Override
+  public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+    Sound attackSound = ServiceLocator.getResourceService().getAsset("sounds/Impact4.ogg", Sound.class);
+    attackSound.play();
+    return true;
+  }
+```
+
+**With the action component**
+
+Within `PlayerAction`:
+```
+  @Override
+  public void create() {
+    // add 'player attack' event listener
+    entity.getEvents().addListener("attack", this::attack);
+  }
+
+  void attack() {
+    Sound attackSound = ServiceLocator.getResourceService().getAsset("sounds/Impact4.ogg", Sound.class);
+    attackSound.play();
+  }
+```
+
+Within `KeyboardPlayerInputComponent`:
+```
+ @Override
+  public boolean keyDown(int keycode) {
+    switch (keycode) {
+      case Keys.SPACE:
+        // trigger 'player attack' event
+        entity.getEvents().trigger("attack");
+        return true;
+      default:
+        return false;
+    }
+  }
+```
+
+Within `TouchPlayerInputComponent`:
+```
+@Override
+  public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+    // trigger 'player attack' event
+    entity.getEvents().trigger("attack");    return true;
+  }
+```
+
+You can see that the code is cleaner and less prone to errors as if the player's actions change, we only need to update it in one place.
+
 ## Adding New Input Types
 
 `InputComponent` currently implements the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface".
