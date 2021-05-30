@@ -23,15 +23,15 @@ The following sections will give a light overview on how the game is put togethe
 ## Screens and Game Areas
 
 The game is composed of a number of screens and can only display one screen at a time. Within Box Boy there are 3 screens:
-- [Main Menu Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainGameScreen.java)
-- [Main Game Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainMenuScreen.java)
-- [Settings Screen](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/SettingsScreen.java)
+- Main Menu Screen: [`/screens/MainGameScreen.java`](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainGameScreen.java)
+- Main Game Screen: [`/screens/MainMenuScreen.java`](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/MainMenuScreen.java)
+- Settings Screen: [`/screens/SettingsScreen.java`](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/screens/SettingsScreen.java)
 
-The screens are managed by [GDXGame](https://github.com/UQdeco2800/game-engine/tree/main/source/core/src/main/com/deco2800/game/screens), which makes it easy to move between them like a state machine.
+The screens are managed by GDX Game: [`/GdxGame.java`](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/GdxGame.java), which makes it easy to move between them like a state machine.
 
 When you run the game, you'll first come to the **Main Menu Screen**. From here you'll see the main menu, where the 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
 
-Screens can also contain game areas which makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
+Screens can also contain game areas which makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. The Forest Game Area is a good place to get started within the code:  [`/areas/ForestGameArea.java`](https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/source/core/src/main/com/deco2800/game/areas/ForestGameArea.java).
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/98dbafe8e19a2b359bc70694a5fe08bf22ec73e0/assets/wiki/ScreenManagement.png" width="600">
