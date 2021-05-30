@@ -12,7 +12,7 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 # Usage
 
 ## Add a new screen 
-Create a new class which implements `ScreenAdaptor`, e.g. NewScreen.
+Create a new screen class, e.g. NewScreen.
 
 ```
   public class NewScreen extends ScreenAdapter {
