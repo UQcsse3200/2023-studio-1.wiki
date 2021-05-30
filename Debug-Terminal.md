@@ -18,12 +18,12 @@ The terminal uses the Command Pattern to action commands entered into the termin
 
 The terminal can be toggled in and out of view using the `F1` key.
 
-Commands are composed of a name and an instance of `Command` and must be added to the commands map in `Terminal.java` using `addCommand()`.
-The following is an example for adding a debug command: 
+Commands can be triggered by typing into the terminal. When the name of the command followed by valid arguments is entered, the command is actioned. As an example, the "debug" command accepts the arguments "on" and "off". So `debug on` or `debug off` would be valid commands.
+
+Commands must be added to the commands map in `Terminal.java` using `addCommand()`. They are composed of a name and an instance of the `Command` interface.  The following is an example for adding the debug command: 
 ```
 addCommand("debug", new DebugCommand());
 ```
-When the name of the command followed by valid arguments is entered into the terminal, the command is actioned. As an example, the "debug" command accepts the arguments "on" and "off". So `debug on` or `debug off` would be valid commands.
 
 
 
