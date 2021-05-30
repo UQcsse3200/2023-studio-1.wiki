@@ -40,7 +40,7 @@
   <summary>Game Screens and Areas</summary>
 
   * [Game Screens](Game-Screens)
-  * [Game Area](Game-Area)
+  * [Game Area](Game-Areas)
 </details>
 
 
