@@ -1,6 +1,8 @@
 # Introduction
 The Input System is used to process inputs from the user, e.g. mouse movements, keyboard presses, touch interactions, etc.
 
+Currently there are two input types recognised within the game: `KEYBOARD` and `TOUCH`. Both use keyboard and mouse input, however, if you'd like to also support more input types, for example touch gestures or remote controller input, then this should provide a good foundation. 
+
 ## Key System Components
 
 1. **Input Factory** - Implements the 'Abstract Factory Pattern' to create type-specific input factories: `InputFactory`.
@@ -34,11 +36,13 @@ Input handler 1 cannot process the input, so it is passed to input handler 2. Th
 
 # Usage
 
+## Set the Game's Input Type
 The input type is set in `InputService`. This will determine the type of input factory created. The following is an example for keyboard and mouse input.
 ```
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
 
+## Create a New Input Handler
 Input handlers can be created using the Input Factory. The following is an example to create an input handler for the player:
 ```
 InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
@@ -46,7 +50,59 @@ InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory
 
 `InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.); by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
-Input handlers extends `InputComponent` which registers itself on creation. However, the input handler must set its priority in its constructor using `this.setPriority({priority_level})`. 
+Input handlers extends `InputComponent` which registers itself with the `InputService` on creation. 
+
+To set a custom priority level, the input handler's constructor should call `super({priority level})`. 
+
+## Adding Input Types
+
+`InputComponent` currently extends the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. 
+
+For the purpose of explaining how to add a new input type into the game, we will pretend that the game does not yet support Touch Gesture input and will thus going through the steps of adding it.
+
+Set `InputComponent` and `InputService` to extend the new input interface. 
+```
+public abstract class InputComponent extends Component implements InputProcessor, GestureDetector.GestureListener { ...
+public class InputService implements InputProcessor, GestureDetector.GestureListener { ...
+```
+
+Add methods to `InputComponent` which return `false` for each new input methods. By default `InputComponent` will not handle any input, as these methods will be overridden by the actual input handlers.
+```
+  @Override
+  public boolean fling(float velocityX, float velocityY, int button) {
+    return false;
+  }
+
+  @Override
+  public boolean longPress(float x, float y) {
+    return false;
+  }
+  ...
+```
+Add methods to `InputService` which iterate through the registered input handlers for each of the new input methods.
+
+```
+  @Override
+  public boolean fling(float velocityX, float velocityY, int button) {
+    for (InputComponent inputHandler : inputHandlers) {
+      if (inputHandler.fling(velocityX, velocityY, button)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  @Override
+  public boolean longPress(float x, float y) {
+    for (InputComponent inputHandler : inputHandlers) {
+      if (inputHandler.longPress(x, y)) {
+        return true;
+      }
+    }
+    return false;
+  }
+  ...
+```
 
 # Behind the Scenes
 
@@ -80,13 +136,3 @@ You can see how the code will grow very quickly as soon as we try to add more fu
 
 The Abstract Factory pattern allows us ... TO DO
 
-
-## Supported Input Types
-
-Currently the Input System only supports mouse and keyboard input, but can be extended to support more input types. Starting code to support touch gestures using libgdx's `GestureDetector` interface is viewable in `InputService` and `InputComponent`.
-
-This is an example of how you might extend the code architecture to support touch gestures:
-
-<p align="center">
-<img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML_extended.jpg" width="600">
-</p>
