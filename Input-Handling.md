@@ -60,10 +60,12 @@ To set a custom priority level, the input handler's constructor should call `sup
 
 For the purpose of explaining how to add a new input type into the game, we will pretend that the game does not yet support Touch Gesture input and will thus going through the steps of adding it.
 
-Set `InputComponent` and `InputService` to extend the new input interface. 
+Set `InputComponent` and `InputService` to implement the new input interface. 
 ```
-public abstract class InputComponent extends Component implements InputProcessor, GestureDetector.GestureListener { ...
-public class InputService implements InputProcessor, GestureDetector.GestureListener { ...
+public abstract class InputComponent extends Component
+    implements InputProcessor, GestureDetector.GestureListener {
+
+public class InputService implements InputProcessor, GestureDetector.GestureListener {
 ```
 
 Add methods to `InputComponent` which return `false` for each new input methods. By default `InputComponent` will not handle any input, as these methods will be overridden by the actual input handlers.
