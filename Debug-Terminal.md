@@ -3,7 +3,7 @@
 The debug terminal is for developers to run commands while the game is running. When visible, the terminal is displayed in the bottom-left of the screen and commands can be typed into the terminal using the keyboard.
 
 <p align="center">
-<img src="https://github.com/UQdeco2800/game-engine/blob/0d216735be949720762f62fa4eb3dfc3d77ddacf/assets/wiki/terminal.PNG" width="400">
+<img src="https://github.com/UQdeco2800/game-engine/blob/68d5ac7b1224717259ad97152c951fe4121c3626/assets/wiki/terminal.PNG" width="500">
 </p>
 
 The terminal uses the Command Pattern to action commands entered into the terminal.
