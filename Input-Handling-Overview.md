@@ -85,12 +85,10 @@ You can see how the code will grow very quickly as soon as we try to add more fu
 The Abstract Factory pattern allows us to abstract away input-specific code into the different type-specific InputComponent files. 
 This means for every input handler we write we only have to worry about one input type, making each input handler's code much simpler.
 
-Another benefit of the Abstract Factory pattern is that it allows us to write any code interacting with input handler's to be type agnostic. Let's consider the player as an example.
+Another benefit of the Abstract Factory pattern is that it allows us to write any code interacting with input handler's to be input type agnostic. Let's consider the player as an example.
 
-When we create the player's input component, we use the `InputFactory` stored within the `InputService`.
+As an example, when we create the player's input component, we use the `InputFactory` stored within the `InputService`.
 ```
  InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
 ```
 Notice that we don't need to declare whether we want the `KeyboardPlayerInputComponent` or the `TouchPlayerInputComponent`. This is already done for us behind the scenes.
-
-Furthermore, by adding an action component to the player: `PlayerActions` which has the logic to move, attack, etc., we can further abstract away the player logic into its own component. This means that regardless of which input type we are using, the player can act consistently.
