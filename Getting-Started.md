@@ -31,15 +31,15 @@ The screens are managed by [GDXGame](https://github.com/UQdeco2800/game-engine/t
 
 When you run the game, you'll first come to the **Main Menu Screen**. From here you'll see the main menu, where the 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
 
+Screens can also contain game areas which makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
+
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/98dbafe8e19a2b359bc70694a5fe08bf22ec73e0/assets/wiki/ScreenManagement.png" width="600">
 </p>
 
-Screen are responsible for initiating important game services, drawing the background and UI, rendering the entities and handling input.
+Screen are responsible for initiating important game services, drawing the background and UI, rendering the entities and handling input. When using game areas, some of the screen's responsibilities can be delegated to the game areas. 
 
-Screens can also contain game areas which makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
-
-When using game areas, some of the screen's responsibilities can be delegated to the game areas. In the game, the Main Game Screen intialises important services such as the Physics Service, Input Service, Entity Service, etc., as well as loads assets and creates the UI for the screen. The Forest Game Area is then responsible for loading game area-specific assets, drawing the background tiles, drawing game area-specific UI, creating the trees, player and ghosts, and playing the background music.
+In the game, the Main Game Screen intialises important services such as the Physics Service, Input Service, Entity Service, etc., as well as loads assets and creates the UI for the screen. The Forest Game Area is then responsible for loading game area-specific assets, drawing the background tiles, drawing game area-specific UI, creating the trees, player and ghosts, and playing the background music.
 
 Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens).
 
