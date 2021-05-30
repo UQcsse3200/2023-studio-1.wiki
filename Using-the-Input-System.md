@@ -6,8 +6,9 @@ Overview:
 - Setting the Game's Input Type
 - Making Input Handlers
 - Creating New Input Handlers
+- Using Action Components
 - Adding New Input Types
-  - Implementing a New Input Interface
+- Implementing a New Input Interface
 
 # Usage
 
@@ -160,7 +161,7 @@ You can see that the code is cleaner and less prone to errors as if the player's
 
 ## Adding New Input Types
 
-`InputComponent` currently implements the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface".
+`InputComponent` currently implements the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface" before coming back to this section.
 
 For the purpose of explaining how to add a new input type, we will look at how `TOUCH` was added into the game.
 
@@ -231,7 +232,7 @@ For `TOUCH`, within `TouchPlayerInputComponent` the player attack is triggered b
   }
 ```
 
-### Implementing a New Input Interface
+## Implementing a New Input Interface
 
 For the purpose of explaining how to support a new input interface, we will pretend that the game does not yet support Touch Gesture input and will thus will go through the steps of adding it.
 
