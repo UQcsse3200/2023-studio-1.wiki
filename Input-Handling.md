@@ -42,7 +42,7 @@ The input type is set in `InputService`. This will determine the type of input f
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
 
-## Using Input Handlers
+## Making Input Handlers
 
 Input handlers can be created using the Input Factory. The following is an example to create a type-agnostic input handler for the player:
 ```
@@ -83,7 +83,7 @@ public class NewInputComponent extends InputComponent {
 }
 ```
 
-Note that as the game supports both `KEYBOARD` and `TOUCH` input types, you will need to create input handlers for each of these, i.e. `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
+Note that you will need to create a type-specific input handler for each input type that the game supports. For example, the base game supports  `KEYBOARD` and `TOUCH`, so you would need to create `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
 
 To register the new input handlers with the input factories, add an abstract method for creating the input handler to `InputFactory`.
 ```
