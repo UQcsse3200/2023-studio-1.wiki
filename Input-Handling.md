@@ -36,29 +36,104 @@ Input handler 1 cannot process the input, so it is passed to input handler 2. Th
 
 # Usage
 
-## Set the Game's Input Type
+## Setting the Game's Input Type
 The input type is set in `InputService`. This will determine the type of input factory created. The following is an example for keyboard and mouse input.
 ```
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
 
-## Create a New Input Handler
-Input handlers can be created using the Input Factory. The following is an example to create an input handler for the player:
+## Creating New Input Handlers
+Input handlers can be created using the Input Factory. The following is an example to create a type-agnostic input handler for the player:
 ```
 InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
 ```
 
-`InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.); by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
+`InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.) and by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
 Input handlers extends `InputComponent` which registers itself with the `InputService` on creation. 
 
 To set a custom priority level, the input handler's constructor should call `super({priority level})`. 
 
-## Adding Input Types
+## Adding New Input Types
 
-`InputComponent` currently extends the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. 
+`InputComponent` currently extends the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface".
 
-For the purpose of explaining how to add a new input type into the game, we will pretend that the game does not yet support Touch Gesture input and will thus going through the steps of adding it.
+For the purpose of explaining how to add a new input type, we will look at how `TOUCH` was added into the game.
+
+Within `InputFactory`:
+Add the new input type to `InputType`.
+```
+  public enum InputType {
+    KEYBOARD,
+    TOUCH
+  }
+```
+
+Add the option to create a Touch InputFactory in `createFromInputType()`.
+```
+  public static InputFactory createFromInputType(InputType inputType) {
+    ...
+
+    if (inputType == InputType.KEYBOARD) {
+      return new KeyboardInputFactory();
+    } else if (inputType == InputType.TOUCH) {
+      return new TouchInputFactory();
+    }
+    ...
+  }
+```
+
+Create a touch input factory which returns touch-specific input components.
+It should have methods for all the entity's within the game with custom input components, i.e. for the starting game this means the player and debug terminal.
+```
+public class TouchInputFactory extends InputFactory{
+  @Override
+  public InputComponent createForPlayer() {
+    return new TouchPlayerInputComponent();
+  }
+
+  @Override
+  public InputComponent createForTerminal() {
+    return new TouchTerminalInputComponent();
+  }
+}
+```
+
+Create touch-specific input components for all the entity's within the game with custom input components.
+As an example we will look at how the `KEYBOARD` input component `KeyboardPlayerInputComponent` handles the player attack differently to the `TOUCH` input component `TouchPlayerInputComponent`.
+
+For `KEYBOARD`, the player attack is triggered by pressing `space`:
+```
+public class KeyboardPlayerInputComponent extends InputComponent {
+ @Override
+  public boolean keyDown(int keycode) {
+    switch (keycode) {
+      ...
+      case Keys.SPACE:
+        // player attack
+        entity.getEvents().trigger("attack");
+        return true;
+      ...
+    }
+  }
+}
+```
+
+For `TOUCH`, the player attack is triggered by touching down on the game (with a mouse or via a touch device):
+```
+public class TouchPlayerInputComponent extends InputComponent {
+  @Override
+  public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+    // player attack
+    entity.getEvents().trigger("attack");
+    return true;
+  }
+}
+```
+
+### Implementing a New Input Interface
+
+For the purpose of explaining how to support a new input interface, we will pretend that the game does not yet support Touch Gesture input and will thus going through the steps of adding it.
 
 Set `InputComponent` and `InputService` to implement the new input interface. 
 ```
