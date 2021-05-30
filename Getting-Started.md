@@ -15,5 +15,19 @@ Alternatively from a terminal inside the **source** directory, you can run:
 
 Dependending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
 
-# Code Layout
-TODO
+# Game Summary
+
+## Screens & Game Areas
+
+**Image HERE**
+
+When you run the game, you'll first come to the **Main Menu Screen**. The 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
+
+The game always displays one screen at a time and can move between them like a state machine.
+
+Screens can be split into game areas. This makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
+
+Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens)
+
+## Entities
+Within screens and game areas, there are a number of entities including the player, ghosts and trees.
