@@ -16,7 +16,7 @@ The Input System uses the Abstract Factory pattern to create input handlers that
 
 ### Architecture 
 <p align="center">
-<img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemUML.jpg" width="300">
+<img src="https://github.com/UQdeco2800/game-engine/blob/68d5ac7b1224717259ad97152c951fe4121c3626/assets/wiki/input_updated.png" width="600">
 </p>
 
 ## Processing Input
@@ -33,6 +33,20 @@ There are three input handlers 1, 2 and 3, with priority orders 10, 5 and 1, res
 The user has pressed down a key. The Input Service sends the input to the input handlers ascending priority order. 
 
 Input handler 1 cannot process the input, so it is passed to input handler 2. The input is processed by input handler 2, and therefore is not passed on to input handler 3.
+
+### Why do we want this?
+It is important that we are able to control the order in which input handlers are called in and stop calling input handlers when the input is handled. 
+
+Let's consider the case where we have our input type set to `KEYBAORD` and we press the 'w' key within our game. The 'w' key currently has two uses, firstly it can be typed into the terminal, and secondly it can be used to move our player up. 
+
+If the terminal is open, we want 'w' to be typed into the terminal, and if the terminal is closed, we want 'w' to control the player movement.
+Based on this logic, we want the terminal to have a higher priority than the player so that it gets to choose whether it handles the input or not based on its state, and if it doesn't then the player can attempt to.
+
+This explains why we need input handler ordering, but why do we need a way to stop passing the input to input handlers?
+
+Consider the case where we've just typed 'w' and it's appeared in the terminal. If this input was then also handled by the player, as we typed, we'd see the player in the background moving around too. This is not intended behaviour, so we need a way to prevent handled input from being passed to any other input handlers.
+
+To do this, we make each input handler return a `boolean`: `true`, if the input has been handled, and `false` if it hasn't. Now the `InputService` which is passing the input to the input handlers, knows when to stop.
 
 # Usage
 
@@ -182,7 +196,7 @@ For `TOUCH`, within `TouchPlayerInputComponent` the player attack is triggered b
 
 ### Implementing a New Input Interface
 
-For the purpose of explaining how to support a new input interface, we will pretend that the game does not yet support Touch Gesture input and will thus going through the steps of adding it.
+For the purpose of explaining how to support a new input interface, we will pretend that the game does not yet support Touch Gesture input and will thus will go through the steps of adding it.
 
 Set `InputComponent` and `InputService` to implement the new input interface. 
 ```
@@ -260,5 +274,12 @@ if (inputType == KEYBOARD) {
 ```
 You can see how the code will grow very quickly as soon as we try to add more functionality or more input types.
 
-The Abstract Factory pattern allows us ... TO DO
+The Abstract Factory pattern allows us abstract away input-specific code into the different type-specific InputComponent files. 
+This means for every input handler we write we only have to worry about one input type, making each input handler's code much simpler.
+
+The abstract factory pattern also means that when we can write any code interacting with input handler's to be type agnostic.
+
+Let's consider the player as an example.
+
+When adding an input handler ... TODO
 
