@@ -32,7 +32,7 @@ The screens are managed by [GDXGame](https://github.com/UQdeco2800/game-engine/t
 When you run the game, you'll first come to the **Main Menu Screen**. From here you'll see the main menu, where the 'Settings' button will take you to the **Settings Screen**, and the 'Start' button will take you to the **Main Game Screen**. 
 
 <p align="center">
-<img src="https://github.com/UQdeco2800/game-engine/blob/58489b78ca29faa72ad87ceaeedaca666d30cea0/assets/wiki/ScreenManagement.png" width="800">
+<img src="https://github.com/UQdeco2800/game-engine/blob/98dbafe8e19a2b359bc70694a5fe08bf22ec73e0/assets/wiki/ScreenManagement.png" width="800">
 </p>
 
 Screen are responsible for initiating important game services, drawing the background and UI, rendering the entities and handling input.
