@@ -37,7 +37,7 @@ Input handler 1 cannot process the input, so it is passed to input handler 2. Th
 # Usage
 
 ## Setting the Game's Input Type
-The input type is set in `InputService`. This will determine the type of input factory created. The following is an example for keyboard and mouse input.
+The input type is set in `InputService`. This will determine the type of input factory created. The following is an example of setting the input type to `KEYBOARD`.
 ```
 private static final InputFactory.InputType inputType = InputFactory.InputType.KEYBOARD;
 ```
@@ -50,13 +50,19 @@ InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory
 
 `InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.) and by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
-Input handlers extends `InputComponent` which registers itself with the `InputService` on creation. 
+Input handlers extend `InputComponent` which registers itself with the `InputService` on creation. 
 
-To set a custom priority level, the input handler's constructor should call `super({priority level})`. 
+To set a custom priority level, the input handler's constructor should call `super({ priority-level })`.
+This is an example of setting the priority level to 5. 
+```
+  public KeyboardPlayerInputComponent() {
+    super(5);
+  }
+```
 
 ## Adding New Input Types
 
-`InputComponent` currently extends the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface".
+`InputComponent` currently implements the libgdx `InputProcessor` and `GestureDetector.GestureListener` interfaces. This means that it can support any input handlers that use only keyboard, mouse and touch gesture input. If the input type you are looking to create is not supported by these two interfaces, first follow the steps in "Implementing a New Input Interface".
 
 For the purpose of explaining how to add a new input type, we will look at how `TOUCH` was added into the game.
 
