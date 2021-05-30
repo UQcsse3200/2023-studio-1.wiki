@@ -19,10 +19,10 @@ The Input System uses the Abstract Factory pattern to create input handlers that
 
 ## Processing Input
 
-The Input Service is set as the game's input processer which means it will receive all user input. All active input handlers must register themselves with the Input Service and provide a priority level. The Input Service maintains a list of the registered input handlers, sorted by ascending priority. When input is received, the input service iterates through the list of input handlers until the input is processed.
+The Input Service is set as the game's input processer which means it will receive all user input. All active input handlers must register themselves with the Input Service and provide a priority level. The Input Service maintains a list of the registered input handlers, sorted by descending priority. When input is received, the input service iterates through the list of input handlers until the input is processed.
 
 ### Example
-There are three input handlers 1, 2 and 3, with priority orders 1, 2 and 3, respectively. The input can be handled by input handlers 2 and 3. 
+There are three input handlers 1, 2 and 3, with priority orders 10, 5 and 1, respectively. The input can be handled by input handlers 2 and 3. 
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/84a5d0c7f49d0ea98d0825cceb1a2b1b5a2a6e67/assets/wiki/InputSystemSequence.jpg" width="800">
