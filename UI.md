@@ -19,31 +19,56 @@ UI.addComponent(new GameAreaDisplay("Box Forest"));
 
 The UI component should extend `UIComponent`:
 ```
-public class GameAreaDisplay extends UIComponent {
-  private Label title;
-```
-Create actors and add them to the stage in `create()`:
-```
+public class UIDisplay extends UIComponent {
+  private Label label;
+
   @Override
   public void create() {
     super.create();
     addActors();
   }
+```
 
+Create actors and add them to the stage in `create()`. Anything that isn't automatically rendered by the stage should be added to `draw()`. 
+
+- Example without using libgdx [`Table`](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/Table.html):
+```
   private void addActors() {
-    title = new Label("Forest Area", skin);
-    title.setFontScale(2f);
+    label = new Label("Hello World", skin);
+    label.setFontScale(2f);
     stage.addActor(title);
   }
-```
-Any dynamic properties such as an actor's position should be set in `draw()`:
-```
+
   @Override
   public void draw(SpriteBatch batch)  {
+    // change position in case of window resize
     int screenHeight = Gdx.graphics.getHeight();
     float offsetX = 10f;
     float offsetY = 30f;
-    title.setPosition(offsetX, screenHeight - offsetY);
+    label.setPosition(offsetX, screenHeight - offsetY);
+  }
+```
+
+- Example with libgdx [`Table`](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/Table.html):
+```
+private void addActors() {
+    // Create table
+    table = new Table();
+    table.top().left();
+    table.setFillParent(true);
+    table.padTop(30f).padLeft(10f);
+    
+    // Add an image
+    label = new Label("Hello World", skin);
+    label.setFontScale(2f);
+
+    table.add(label).pad(5);
+    stage.addActor(table);
+  }
+
+  @Override
+  public void draw(SpriteBatch batch)  {
+    // changing position on window resizing is handled by the stage
   }
 ```
 
