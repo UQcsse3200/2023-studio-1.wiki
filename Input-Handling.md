@@ -83,7 +83,7 @@ public class NewInputComponent extends InputComponent {
 }
 ```
 
-Note that you will need to create a type-specific input handler for each input type that the game supports. For example, the base game supports  `KEYBOARD` and `TOUCH`, so you would need to create `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
+**Note:** For games supporting multiple input types, you will need to create a type-specific input handler for each input type. For example, if your game supports `KEYBOARD` and `TOUCH`, you would need to create `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
 
 To register the new input handlers with the input factories, add an abstract method for creating the input handler to `InputFactory`.
 ```
@@ -91,22 +91,20 @@ public abstract InputComponent createForPlayer();
 ```
 
 Then implement these methods within the input type-specific factories.
+Within `KeyboardInputFactory `:
 ```
-public class KeyboardInputFactory extends InputFactory {
-    ...
-    @Override
-    public InputComponent createForExample() {
-        return new KeyboardNewInputComponent();
-    }
-}
+  @Override
+  public InputComponent createForExample() {
+    return new KeyboardNewInputComponent();
+  }
+```
 
-public class TouchInputFactory extends InputFactory {
-    ...
-    @Override
-    public InputComponent createForExample() {
-        return new TouchNewInputComponent();
-    }
-}
+Within `TouchInputFactory `:
+```
+  @Override
+  public InputComponent createForExample() {
+     return new TouchNewInputComponent();
+  }
 ```
 
 ## Adding New Input Types
@@ -140,8 +138,9 @@ Add the option to create a Touch InputFactory in `createFromInputType()`.
 
 Create a touch input factory which returns touch-specific input components.
 It should have methods for all the entity's within the game with custom input components, i.e. for the starting game this means the player and debug terminal.
+
+Within `TouchInputFactory `:
 ```
-public class TouchInputFactory extends InputFactory{
   @Override
   public InputComponent createForPlayer() {
     return new TouchPlayerInputComponent();
@@ -151,15 +150,13 @@ public class TouchInputFactory extends InputFactory{
   public InputComponent createForTerminal() {
     return new TouchTerminalInputComponent();
   }
-}
 ```
 
 Create touch-specific input components for all the entity's within the game with custom input components.
 As an example we will look at how the `KEYBOARD` input component `KeyboardPlayerInputComponent` handles the player attack differently to the `TOUCH` input component `TouchPlayerInputComponent`.
 
-For `KEYBOARD`, the player attack is triggered by pressing `space`:
+For `KEYBOARD`, within `KeyboardPlayerInputComponent` the player attack is triggered by pressing `space`:
 ```
-public class KeyboardPlayerInputComponent extends InputComponent {
  @Override
   public boolean keyDown(int keycode) {
     switch (keycode) {
@@ -171,19 +168,16 @@ public class KeyboardPlayerInputComponent extends InputComponent {
       ...
     }
   }
-}
 ```
 
-For `TOUCH`, the player attack is triggered by touching down on the game (with a mouse or via a touch device):
+For `TOUCH`, within `TouchPlayerInputComponent` the player attack is triggered by touching down on the game (with a mouse or via a touch device):
 ```
-public class TouchPlayerInputComponent extends InputComponent {
   @Override
   public boolean touchDown(int screenX, int screenY, int pointer, int button) {
     // player attack
     entity.getEvents().trigger("attack");
     return true;
   }
-}
 ```
 
 ### Implementing a New Input Interface
