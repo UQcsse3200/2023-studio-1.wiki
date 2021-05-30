@@ -154,7 +154,8 @@ Within `TouchPlayerInputComponent`:
 @Override
   public boolean touchDown(int screenX, int screenY, int pointer, int button) {
     // trigger 'player attack' event
-    entity.getEvents().trigger("attack");    return true;
+    entity.getEvents().trigger("attack");
+    return true;
   }
 ```
 
