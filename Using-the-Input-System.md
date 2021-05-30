@@ -1,8 +1,9 @@
 # Introduction
 
-This page provides details on how to tuse the Input System, and is a follow on page to [Input Handling Overview](Input-Handling-Overview).
+This page provides details on how to use the Input System, and is a follow on page to [Input Handling Overview](Input-Handling-Overview).
 
-Overview:
+**Page Overview:**
+
 1. Setting the Game's Input Type
 2. Making Input Handlers
 3. Creating New Input Handlers
