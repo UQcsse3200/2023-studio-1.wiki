@@ -41,7 +41,7 @@ Screen are responsible for initiating important game services, drawing the backg
 
 In the game, the Main Game Screen intialises important services such as the Physics Service, Input Service, Entity Service, etc., as well as loads assets and creates the UI for the screen. The Forest Game Area is then responsible for loading game area-specific assets, drawing the background tiles, drawing game area-specific UI, creating the trees, player and ghosts, and playing the background music.
 
-Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens).
+Learn more about screens and game areas in [Game Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens).
 
 ## Entities
 
