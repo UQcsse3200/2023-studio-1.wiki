@@ -27,7 +27,12 @@ The game always displays one screen at a time and can move between them like a s
 
 Screens can be split into game areas. This makes it easy to create different levels or areas within a screen. An example in the game of this is in the **Main Game Screen**, which currently has a **Forest Game Area**. 
 
-Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens)
+Learn more about screens and game areas in [Screens](https://github.com/UQdeco2800/game-engine/wiki/Game-Screens).
 
 ## Entities
-Within screens and game areas, there are a number of entities including the player, ghosts and trees.
+
+**Image HERE**
+
+There are a number of entities within the game including the player, ghosts and trees.
+
+Learn more about entities in [Entity Component System (ECS)](https://github.com/UQdeco2800/game-engine/wiki/Entity-Component-System-(ECS)).
