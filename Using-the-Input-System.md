@@ -44,7 +44,7 @@ public class NewInputComponent extends InputComponent {
 `InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.) and by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
 As an example, let's extend the input handler to handle typing the character `a`.
-```
+```java
 public class NewInputComponent extends InputComponent {
   public NewInputComponent() {
     super(5);
