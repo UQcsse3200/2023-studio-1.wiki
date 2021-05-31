@@ -5,8 +5,15 @@
 # Running the Game
 The game uses the [Gradle](https://gradle.org/) build tool. Open the **source** directory with IntelliJ or another IDE with Gradle support to automatically install dependencies. Alternatively, Gradle will install dependencies when you first run the game.
 
-A pre-setup Intellij project is provided which contains tasks to run, test, and build the game. This can be selected from the drop-down in the top right of the editor.
+## From IntelliJ
+A pre-setup Intellij project is provided which contains tasks to run and test the game.
+1. Create a new directory **.idea** under **source**, so that the path of this folder is **deco2800-engine/source/.idea**\
+2. Copy the contents of **.idea.template** into **.idea**
+3. Open the **source** directory in IntelliJ as an existing project. Say yes to importing Gradle settings.
+4. Under project settings (File > Project Structure > Project), select version 11 as the project SDK and language level.
+5. Run or edit the game using the provided build tasks.
 
+## From command-line
 Alternatively from a terminal inside the **source** directory, you can run:
 * `./gradlew run` to run the game.
 * `./gradlew test` to run the unit tests.
