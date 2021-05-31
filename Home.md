@@ -1,12 +1,32 @@
-Welcome to the game-engine wiki! You can use the navigation bar on the right to find the page you're looking for.
+# Welcome to the game-engine wiki!
+You can use the navigation bar on the right to find the page you're looking for.
 
-A recommended starting place is [Getting Started](Getting-Started).
+**A recommended starting place is [Getting Started](Getting-Started).**
 
-# Game Engine Links:
-* [Audio](Audio-System): Playing audio.
-* [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
-* [Debug Terminal](Debug-Terminal): In-game terminal for debugging.
-* [Configuring Entities](Configuring-Entities): Loading entity properties from config files.
-* [Input Handling](Input-Handling-Overview): Handling user input through the Input Service.
+## Game Engine Links:
+* Entities and Components
+  * [Entity Component System (ECS)](Entity-Component-System-(ECS))
+  * [Entities](Entities)
+  * [Components](Components)
+  * [Configuring Entities](Configuring-Entities)
+  * [Events](Event-System)
+* [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
+* [Logging](Logging): 
+* [Unit Testing](Unit-Testing)
+* [Debug Terminal](Debug-Terminal)
+* Input Handling
+  * [Input Handling Overview](Input-Handling-Overview)
+  * [Using the Input System](Using-the-Input-System)
 * [UI](UI): Rendering UI elements on the game screen.
+* [Animations](Animations): Adding animations to entities.
+* [Audio](Audio-System): Playing audio.
+* [AI](AI): Adding AI to entities.
+* [Physics](Physics): The physics Engine.
+* Game Screens and Areas
+  * [Game Screens](Game-Screens)
+  * [Game Area](Game-Areas)
+* [Terrain](Terrain)
+* [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
+* [Settings](Settings): The Settings Screen.
+
