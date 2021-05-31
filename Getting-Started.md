@@ -8,10 +8,16 @@ The game uses the [Gradle](https://gradle.org/) build tool. Open the **source** 
 ## From IntelliJ
 A pre-setup Intellij project is provided which contains tasks to run and test the game.
 1. Create a new directory **.idea** under **source**, so that the path of this folder is **deco2800-engine/source/.idea**\
+
 2. Copy the contents of **.idea.template** into **.idea**
+
 3. Open the **source** directory in IntelliJ as an existing project. Say yes to importing Gradle settings.
+
 4. Under project settings (File > Project Structure > Project), select version 11 as the project SDK and language level.
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_version.png" width="800"/>
+
 5. Run or edit the game using the provided build tasks.
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_run.png" width="500"/>
 
 ## From command-line
 Alternatively from a terminal inside the **source** directory, you can run:
