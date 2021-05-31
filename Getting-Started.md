@@ -9,7 +9,7 @@ The game uses the [Gradle](https://gradle.org/) build tool. Open the **source** 
 A pre-setup Intellij project is provided which contains tasks to run and test the game.
 1. Create a new directory **.idea** under **source/**, so that the path of this folder is **game-engine/source/.idea/**
 
-2. Copy the contents of **.idea.template** into **.idea**
+2. Copy the contents of **.idea.template** into **.idea**. You should now have the path **game-engine/source/.idea/workspace.xml**
 
 3. Open the **source** directory in IntelliJ as an existing project. Say yes to importing Gradle settings.
 
