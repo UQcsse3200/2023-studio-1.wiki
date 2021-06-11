@@ -56,7 +56,7 @@ To do this, we make each input handler return a `boolean`: `true`, if the input 
 ## Why the Abstract Factory pattern?
 
 To understand why this pattern is necessary, let's consider some the most basic way we could write code for moving the player up and down with a keyboard:
-```
+``` Java
 if (keycode == Input.Keys.W) {
   player.moveUp();
 } else if (keycode == Input.Keys.S) {
@@ -65,7 +65,7 @@ if (keycode == Input.Keys.W) {
 ```
 
 If we now want to support a game controller, we would have to extend it like so:
-```
+``` Java
 if (inputType == KEYBOARD) {
   if (input == 'W') {
     player.moveUp();
@@ -88,7 +88,7 @@ This means for every input handler we write we only have to worry about one inpu
 Another benefit of the Abstract Factory pattern is that it allows us to write any code interacting with input handler's to be input type agnostic. Let's consider the player as an example.
 
 As an example, when we create the player's input component, we use the `InputFactory` stored within the `InputService`.
-```
+``` Java
  InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
 ```
 Notice that we don't need to declare whether we want the `KeyboardPlayerInputComponent` or the `TouchPlayerInputComponent`. This is already done for us behind the scenes.
