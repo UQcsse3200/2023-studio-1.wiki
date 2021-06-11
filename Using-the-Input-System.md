@@ -23,7 +23,7 @@ private static final InputFactory.InputType inputType = InputFactory.InputType.K
 ## Making Input Handlers
 
 Input handlers can be created using the Input Factory. The following is an example to create a type-agnostic input handler for the player:
-```
+``` Java
   InputComponent inputComponent = ServiceLocator.getInputService().getInputFactory().createForPlayer();
 ```
 
@@ -32,7 +32,7 @@ Input handlers can be created using the Input Factory. The following is an examp
 Create a new input handler which extends `InputComponent`. `InputComponent` registers itself with the `InputService` on creation with the default priority of `0`. To set a custom priority level, the input handler's constructor should call `super({ priority-level })`.
 
 This is an example of creating a new input handler for the tree with a priority level to 5. 
-```
+``` Java
 public class NewInputComponent extends InputComponent {
   public NewInputComponent() {
     super(5);
@@ -44,7 +44,7 @@ public class NewInputComponent extends InputComponent {
 `InputComponent` has methods to handle each type of input event (e.g. keyDown, scrolled, etc.) and by default these methods do not process the input. Therefore, input handlers should override all relevant input handling methods. 
 
 As an example, let's extend the input handler to handle typing the character `a`.
-```java
+``` Java
 public class NewInputComponent extends InputComponent {
   public NewInputComponent() {
     super(5);
@@ -64,13 +64,13 @@ public class NewInputComponent extends InputComponent {
 **Note:** For games supporting multiple input types, you will need to create a type-specific input handler for each input type. For example, if your game supports `KEYBOARD` and `TOUCH`, you would need to create `KeyboardNewInputComponent` and `TouchNewInputComponent`. 
 
 To register the new input handlers with the input factories, add an abstract method for creating the input handler to `InputFactory`.
-```
+``` Java
 public abstract InputComponent createForPlayer();
 ```
 
 Then implement these methods within the input type-specific factories.
 Within `KeyboardInputFactory `:
-```
+``` Java
   @Override
   public InputComponent createForExample() {
     return new KeyboardNewInputComponent();
@@ -78,7 +78,7 @@ Within `KeyboardInputFactory `:
 ```
 
 Within `TouchInputFactory `:
-```
+``` Java
   @Override
   public InputComponent createForExample() {
      return new TouchNewInputComponent();
@@ -94,7 +94,7 @@ Let's compare the code to make the player attack with and without the action com
 **Without the action component**
 
 Within `KeyboardPlayerInputComponent`:
-```
+``` Java
  @Override
   public boolean keyDown(int keycode) {
     switch (keycode) {
@@ -109,7 +109,7 @@ Within `KeyboardPlayerInputComponent`:
 ```
 
 Within `TouchPlayerInputComponent`:
-```
+``` Java
 @Override
   public boolean touchDown(int screenX, int screenY, int pointer, int button) {
     Sound attackSound = ServiceLocator.getResourceService().getAsset("sounds/Impact4.ogg", Sound.class);
@@ -121,7 +121,7 @@ Within `TouchPlayerInputComponent`:
 **With the action component**
 
 Within `PlayerAction`:
-```
+``` Java
   @Override
   public void create() {
     // add 'player attack' event listener
@@ -135,7 +135,7 @@ Within `PlayerAction`:
 ```
 
 Within `KeyboardPlayerInputComponent`:
-```
+``` Java
  @Override
   public boolean keyDown(int keycode) {
     switch (keycode) {
@@ -150,7 +150,7 @@ Within `KeyboardPlayerInputComponent`:
 ```
 
 Within `TouchPlayerInputComponent`:
-```
+``` Java
 @Override
   public boolean touchDown(int screenX, int screenY, int pointer, int button) {
     // trigger 'player attack' event
@@ -169,7 +169,7 @@ For the purpose of explaining how to add a new input type, we will look at how `
 
 Within `InputFactory`:
 Add the new input type to `InputType`.
-```
+``` Java
   public enum InputType {
     KEYBOARD,
     TOUCH
@@ -177,7 +177,7 @@ Add the new input type to `InputType`.
 ```
 
 Add the option to create a Touch InputFactory in `createFromInputType()`.
-```
+``` Java
   public static InputFactory createFromInputType(InputType inputType) {
     ...
 
@@ -194,7 +194,7 @@ Create a touch input factory which returns touch-specific input components.
 It should have methods for all the entity's within the game with custom input components, i.e. for the starting game this means the player and debug terminal.
 
 Within `TouchInputFactory `:
-```
+``` Java
   @Override
   public InputComponent createForPlayer() {
     return new TouchPlayerInputComponent();
@@ -210,7 +210,7 @@ Create touch-specific input components for all the entity's within the game with
 As an example we will look at how the `KEYBOARD` input component `KeyboardPlayerInputComponent` handles the player attack differently to the `TOUCH` input component `TouchPlayerInputComponent`.
 
 For `KEYBOARD`, within `KeyboardPlayerInputComponent` the player attack is triggered by pressing `space`:
-```
+``` Java
  @Override
   public boolean keyDown(int keycode) {
     switch (keycode) {
@@ -225,7 +225,7 @@ For `KEYBOARD`, within `KeyboardPlayerInputComponent` the player attack is trigg
 ```
 
 For `TOUCH`, within `TouchPlayerInputComponent` the player attack is triggered by touching down on the game (with a mouse or via a touch device):
-```
+``` Java
   @Override
   public boolean touchDown(int screenX, int screenY, int pointer, int button) {
     // player attack
@@ -239,7 +239,7 @@ For `TOUCH`, within `TouchPlayerInputComponent` the player attack is triggered b
 For the purpose of explaining how to support a new input interface, we will pretend that the game does not yet support Touch Gesture input and will thus will go through the steps of adding it.
 
 Set `InputComponent` and `InputService` to implement the new input interface. 
-```
+``` Java
 public abstract class InputComponent extends Component
     implements InputProcessor, GestureDetector.GestureListener {
 
@@ -247,7 +247,7 @@ public class InputService implements InputProcessor, GestureDetector.GestureList
 ```
 
 Add methods to `InputComponent` which return `false` for each new input methods. By default `InputComponent` will not handle any input, as these methods will be overridden by the actual input handlers.
-```
+``` Java
   @Override
   public boolean fling(float velocityX, float velocityY, int button) {
     return false;
@@ -261,7 +261,7 @@ Add methods to `InputComponent` which return `false` for each new input methods.
 ```
 Add methods to `InputService` which iterate through the registered input handlers for each of the new input methods.
 
-```
+``` Java
   @Override
   public boolean fling(float velocityX, float velocityY, int button) {
     for (InputComponent inputHandler : inputHandlers) {
