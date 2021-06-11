@@ -16,14 +16,14 @@ Screens can also be split into different Game Areas which can be used to create 
 ## Add a new screen 
 Create a new screen class, e.g. NewScreen.
 
-```
+``` Java
   public class NewScreen extends ScreenAdapter {
     ...
   }
 ```
 
 Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `ScreenType` and modifying `newScreen`:
-```
+``` Java
   private Screen newScreen(ScreenType screenType) {
     switch (screenType) {
       ...
@@ -39,7 +39,7 @@ Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `Scree
 ```
 
 ## Switch screen
-```
+``` Java
   private void switchScreen(GdxGame game, ScreenType screenType) {
     game.setScreen(screenType);
   }
