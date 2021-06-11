@@ -12,13 +12,13 @@ The game engine makes use of libgdx's Scene2D class to render UI elements such a
 # Usage
 
 Create a UI entity and add UI Components to it (entities can have multiple UI components as long as there's only one of each type):
-```
+``` Java
 Entity UI = new Entity();
 UI.addComponent(new GameAreaDisplay("Box Forest"));
 ```
 
 The UI component should extend `UIComponent`:
-```
+``` Java
 public class UIDisplay extends UIComponent {
   private Label label;
 
@@ -32,7 +32,7 @@ public class UIDisplay extends UIComponent {
 Create actors and add them to the stage in `create()`. Anything that isn't automatically rendered by the stage should be added to `draw()`. 
 
 - Example without using libgdx [`Table`](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/Table.html):
-```
+``` Java
   private void addActors() {
     label = new Label("Hello World", skin);
     label.setFontScale(2f);
@@ -50,7 +50,7 @@ Create actors and add them to the stage in `create()`. Anything that isn't autom
 ```
 
 - Example with libgdx [`Table`](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/Table.html):
-```
+``` Java
 private void addActors() {
     // Create table
     table = new Table();
@@ -73,7 +73,7 @@ private void addActors() {
 ```
 
 Remove actors from the stage in `dispose()`: 
-```
+``` Java
   @Override
   public void dispose() {
     super.dispose();
