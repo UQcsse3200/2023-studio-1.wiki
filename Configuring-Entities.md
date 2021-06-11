@@ -19,7 +19,7 @@ The core idea is that the `FileLoader` reads JSON config files which store entit
 In this example, we're going to look at how to use properties stored in the player's config file.
 
 **Config File** - "configs/player.json": 
-```
+``` Java
 {
   "health": 100,
   "baseAttack": 10
@@ -29,7 +29,7 @@ In this example, we're going to look at how to use properties stored in the play
 ```
 
 **Config Class:**
-```
+``` Java
 public class PlayerConfig {
   public int health = 1;
   public int baseAttack = 0;
@@ -39,7 +39,7 @@ public class PlayerConfig {
 ```
 
 **Load config** using the `FileLoader`:
-```
+``` Java
 private static final PlayerConfig stats = FileLoader.loadClass(PlayerConfig.class, "configs/player.json");
 
 int health = stats.health;
@@ -54,7 +54,7 @@ When we have multiple entities with similar properties, it is useful to be able 
 The following is an example of this for multiple NPC entities.
 
 **Config File** - "configs/NPCs.json": 
-```
+``` Java
 {
   "ghost": {
     "health": 40,
@@ -69,7 +69,7 @@ The following is an example of this for multiple NPC entities.
 ```
 
 **Group Config Class:**
-```
+``` Java
 public class NPCConfigs {
   public GhostConfigghost = new GhostConfig();
   public GhostKingConfig ghostKing = new GhostKingConfig();
@@ -77,7 +77,7 @@ public class NPCConfigs {
 ```
 
 **Config Classes:**
-```
+``` Java
 public class GhostConfig {
   public int health = 1;
   public int baseAttack = 0;
@@ -89,7 +89,7 @@ public class GhostKingConfig extends GhostConfig {
 ```
 
 **Load configs** using the `FileLoader`:
-```
+``` Java
 private static final NPCConfigs configs = FileLoader.loadClass(NPCConfigs.class, "configs/NPCs.json");
 
 GhostConfig ghostConfig = configs.ghost;
