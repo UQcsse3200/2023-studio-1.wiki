@@ -9,7 +9,7 @@ There are several debugging levels which filter the type of logs you see.
 Set logging preferences in `logging.properties`.
 
 Add logging to a class:
-```
+``` Java
 public class ExampleClass {
   private static final Logger logger = LoggerFactory.getLogger(ExampleClass.class);
 
