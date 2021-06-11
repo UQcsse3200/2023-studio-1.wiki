@@ -36,7 +36,7 @@ This is what asset loading and unloading would look like for a screen which star
 ## Initialising and Moving Between Game Areas
 
 Intialise a game area within the screen: 
-```
+``` Java
 TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
 
 ForestGameArea forestGameArea = new ForestGameArea(terrainFactory);
@@ -44,7 +44,7 @@ forestGameArea.create();
 ```
 
 Transition to a new game area within the same screen:
-```
+``` Java
 forestGameArea.dispose();
 ForestGameArea2 forestGameArea2 = new ForestGameArea2(terrainFactory);
 forestGameArea2.create();
