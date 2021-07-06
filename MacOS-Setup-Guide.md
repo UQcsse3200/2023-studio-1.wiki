@@ -1,4 +1,4 @@
-# Running the game and other tools on MacOS
+# Running the game engine and LibGDX-based tools on MacOS
 
 There’s a few quirks that you’ll run into with the game engine if you are working on a Mac. Hopefully this wiki will help resolve some of the most likely issues you could run into while working during the sprints.
 
@@ -11,6 +11,6 @@ It should look something like this now: `jvmArgs = ["-Djava.util.logging.config.
 Running the game again should show the application window properly.
 
 ### I want to use the sprite sheet GUI. Nothing opens up!
-Guess what? Same issue. Add the JVM argument. Once you’ve installed it, run the following: `java -jar -XstartOnFirstThread /Applications/GDX\ Texture\ Packer.app/Contents/java/desktop.jar`
+Guess what? Same issue. Add the JVM argument. Once you’ve installed it, run the following: `java -jar -XstartOnFirstThread /Applications/GDX\ Texture\ Packer.app/Contents/java/desktop.jar`. This will launch the application with the additional JVM argument, and the interface should appear now.
 
-If you are still struggling to use it, I would encourage you to use the `runnable-texturepacker.jar` application from [https://libgdx.badlogicgames.com/ci/nightlies/runnables/] via the Terminal. This is the official LibGDX tool. You can run it via the following command: `java -cp ~/Downloads/runnable-texturepacker.jar com.badlogic.gdx.tools.texturepacker.TexturePacker [source directory] [output directory] [atlas name]`, replacing the arguments as required.
+If you are still struggling to use it, I would encourage you to try using the `runnable-texturepacker.jar` application from (LibGDX)[https://libgdx.badlogicgames.com/ci/nightlies/runnables/] via the Terminal. This is the official LibGDX tool. You can run it using the following command: `java -cp [location of runnable-texturepacker.jar] com.badlogic.gdx.tools.texturepacker.TexturePacker [source directory of sprites] [desired output directory of atlas] [atlas name]`, replacing the arguments as required.
