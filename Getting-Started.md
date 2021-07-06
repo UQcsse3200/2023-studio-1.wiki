@@ -28,6 +28,9 @@ Alternatively from a terminal inside the **source** directory, you can run:
 
 Dependending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
 
+## On MacOS
+Depending on your version of MacOS, you may encounter an issue with the game launching but no screen appearing. Make sure you check the [MacOS Setup Guide](https://github.com/UQdeco2800/game-engine/wiki/MacOS-Setup-Guide) to troubleshoot this issue and get the game running.
+
 # Game Introduction
 
 The example game provided is called **Box Boy**. It is a simple game with a player that runs around a forest filled with ghosts.
