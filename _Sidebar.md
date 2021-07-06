@@ -55,3 +55,7 @@
 [Concurrency & Threading](Concurrency-&-Threading)
 
 [Settings](Settings)
+
+## Troubleshooting
+
+[MacOS Setup Guide](MacOS-Setup-Guide)
