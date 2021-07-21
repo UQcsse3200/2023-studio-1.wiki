@@ -6,7 +6,7 @@ There’s a few quirks that you’ll run into with the game engine if you are wo
 
 ### I run the game and no window opens!
 You’ll probably see that the game is running, but no window has actually opened up. This is a strange issue with the latest versions of LibGDX on MacOS.
-To fix this issue, open up the `source/desktop/build.gradle` file  ([build.gradle]) in your IDE of choice. Under the `run` task (line 7), add the following argument to the `jvmArgs` list: `"-XstartOnFirstThread`.
+To fix this issue, open up the `source/desktop/build.gradle` file  ([build.gradle]) in your IDE of choice. Under the `run` task (line 7), add the following argument to the `jvmArgs` list: `"-XstartOnFirstThread"`.
 It should look something like this now: `jvmArgs = ["-Djava.util.logging.config.file=../../logging.properties", "-XstartOnFirstThread"]`.
 Running the game again should show the application window properly.
 
