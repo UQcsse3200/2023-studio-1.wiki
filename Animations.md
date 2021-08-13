@@ -1,4 +1,4 @@
-The game engine has a pre-made `AnimationRenderComponent` [(code)]() which can be used to show animations on entities. This is a thin wrapper around [libGDX's animation system](https://github.com/libgdx/libgdx/wiki/2D-Animation), so it is recommended to read that before using animations.
+The game engine has a pre-made `AnimationRenderComponent` [(code)](https://github.com/UQdeco2800/game-engine/blob/main/source/core/src/main/com/deco2800/game/rendering/AnimationRenderComponent.java) which can be used to show animations on entities. This is a thin wrapper around [libGDX's animation system](https://github.com/libgdx/libgdx/wiki/2D-Animation), so it is recommended to read that before using animations.
 
 # Usage
 ## Creating animations
