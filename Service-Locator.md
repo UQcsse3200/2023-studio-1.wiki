@@ -24,10 +24,10 @@ Most access problems ("how do I get access to this instance?") can be easily sol
 
 # Behind the Scenes
 ## Why not just use singletons?
-Singletons are generally advised again and considered as anti-patterns, due to their drawbacks:
-* Providing global access to classes around the code base decreases readability and leads to bugs. Any function can have the side effect of modifying external state. Service locator still has this problem, but limits which classes are globally accessible and restricts access through 1 place.
+Singletons are generally advised against and considered as anti-patterns, due to their drawbacks:
+* Providing global access to classes around the code base decreases readability and often leads to bugs. Any function can have the side effect of modifying external state. Service locator still has this problem, but limits which classes are globally accessible and restricts access through one place.
 * Singletons encourage excessive coupling to global components.
-* We don't necessarily want to restrict ourselves to a single instance of a class. For example, we might be tempted to use a singleton for the game's input. If we then want to add support for local multi-player, we have to refactor code all over the code base where the singleton was used.
+* We do not necessarily want to restrict ourselves to a single instance of a class. For example, we might be tempted to use a singleton for the game's input. If we then want to add support for local multi-player, we have to refactor code all over the code base where the singleton was used.
 * When 'lazy-loaded' (i.e. instantiated on first access rather than at the start of application), we give up some control of the lifecycle of that class. Service locator instead lets us choose exactly when we want to initialize our services.
 
 ## Why not use dependency injection?
