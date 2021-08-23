@@ -1,4 +1,4 @@
-This game uses the **Service Locator** pattern to provide global access to some key services. `ServiceLocator` [(code)](../blob/main/source/core/src/main/com/deco2800/game/services/ServiceLocator.java) itself is a static class which can be accessed directly. For example:
+This game uses the [**Service Locator** pattern](https://gameprogrammingpatterns.com/service-locator.html) to provide global access to some key services. `ServiceLocator` [(code)](../blob/main/source/core/src/main/com/deco2800/game/services/ServiceLocator.java) itself is a static class which can be accessed directly. For example:
 
 ```java
 GameTime gameTime = ServiceLocator.getTimeSource();
