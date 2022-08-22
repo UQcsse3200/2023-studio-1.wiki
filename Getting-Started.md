@@ -40,10 +40,11 @@ Without the `XstartOnFirstThread` JVM argument on macOS, the game may launch but
 The [MacOS Setup Guide](https://github.com/UQdeco2800/game-engine/wiki/MacOS-Setup-Guide) discusses this issue in more detail.
 It also discusses a similar issue with running the libGDX TexturePacker GUI to generate sprite sheets on macOS.
 
-To run the DesktopLauncher from IntelliJ on macOS, you need to add the `XstartOnFirstThread` JVM argument to its Run/Debug Configuration.
-Select the `source\desktop\src\com\deco2800\game\desktop\DesktopLauncher.java` file in IntelliJ and then select the Run -> Edit Configurations... menu item.
-If the VM Options text field isn't visible, press `Alt+V` to display it.
+To run the game's DesktopLauncher from IntelliJ on macOS, you need to add the `XstartOnFirstThread` JVM argument to its Run/Debug Configuration.
+Select the `source\desktop\src\com\deco2800\game\desktop\DesktopLauncher.java` file in IntelliJ and then select the "Run -> Edit Configurations..." menu item.
+If the VM Options text field is not visible, press `Alt+V` to display it.
 Enter `-XstartOnFirstThread` into the VM Options text field.
+
 <img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/Mac-IntelliJ-DesktopLauncher-Config.png" width="850"/>
 
 # Game Introduction
