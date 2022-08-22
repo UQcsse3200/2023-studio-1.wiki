@@ -13,11 +13,11 @@ A pre-setup Intellij project is provided which contains tasks to run and test th
 
 3. Open the **source** directory in IntelliJ as an existing project. Say yes to importing Gradle settings.
 
-4. Under project settings (File > Project Structure > Project), select version 11 as the project SDK and language level.
-<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_version.png" width="800"/>
+4. Under project settings (File > Project Structure > Project), select version 17 as the project SDK and language level.
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_version.png" width="850"/>
 
 5. Run or edit the game using the provided build tasks.
-<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_run.png" width="500"/>
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/intellij_run.png" width="350"/>
 
 ## From command-line
 Alternatively from a terminal inside the **source** directory, you can run:
@@ -26,7 +26,7 @@ Alternatively from a terminal inside the **source** directory, you can run:
 * `./gradlew build` to build a release version of the game.
 * `./gradlew clean` to delete the generated output directory.
 
-Dependending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
+Depending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
 
 ## On MacOS
 Depending on your version of MacOS, you may encounter an issue with the game launching but no screen appearing. Make sure you check the [MacOS Setup Guide](https://github.com/UQdeco2800/game-engine/wiki/MacOS-Setup-Guide) to troubleshoot this issue and get the game running.
