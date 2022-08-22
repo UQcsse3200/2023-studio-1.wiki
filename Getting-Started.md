@@ -26,10 +26,25 @@ Alternatively from a terminal inside the **source** directory, you can run:
 * `./gradlew build` to build a release version of the game.
 * `./gradlew clean` to delete the generated output directory.
 
-Depending on your OS, you may need to substitute `./gradlew` with `gradlew.bat` or `gradle` (if globally installed).
+If Gradle is globally installed on your system, you can use substitute `./gradlew` with `gradle`.
 
-## On MacOS
-Depending on your version of MacOS, you may encounter an issue with the game launching but no screen appearing. Make sure you check the [MacOS Setup Guide](https://github.com/UQdeco2800/game-engine/wiki/MacOS-Setup-Guide) to troubleshoot this issue and get the game running.
+## Windows
+Substitute `./gradlew` with `.\gradlew`. The `.\` is required for PowerShell or in IntelliJ's terminal, it is optional for a Command Prompt.
+
+## macOS
+On macOS or Mac OS X, the application needs to use the JVM argument `XstartOnFirstThread`.
+The [`source/desktop/build.gradle`](https://github.com/UQdeco2800/game-engine/blob/main/source/desktop/build.gradle) file includes a test to determine if you are running on macOS or Mac OS X and then initialises the JVM arguments to include `XstartOnFirstThread`.
+This allows Gradle to correctly launch the game on most platforms.
+
+Without the `XstartOnFirstThread` JVM argument on macOS, the game may launch but not display the game window or it may generate a Java error message.
+The [MacOS Setup Guide](https://github.com/UQdeco2800/game-engine/wiki/MacOS-Setup-Guide) discusses this issue in more detail.
+It also discusses a similar issue with running the libGDX TexturePacker GUI to generate sprite sheets on macOS.
+
+To run the DesktopLauncher from IntelliJ on macOS, you need to add the `XstartOnFirstThread` JVM argument to its Run/Debug Configuration.
+Select the `source\desktop\src\com\deco2800\game\desktop\DesktopLauncher.java` file in IntelliJ and then select the Run -> Edit Configurations... menu item.
+If the VM Options text field isn't visible, press `Alt+V` to display it.
+Enter `-XstartOnFirstThread` into the VM Options text field.
+<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/Mac-IntelliJ-DesktopLauncher-Config.png" width="850"/>
 
 # Game Introduction
 
