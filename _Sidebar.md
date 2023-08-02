@@ -4,6 +4,8 @@
 ## Design
 [Art Influences](Art-Influences)
 
+[Audio Influences](Audio-Influences)
+
 [Storyline](Storyline)
 
 ## Game Engine
