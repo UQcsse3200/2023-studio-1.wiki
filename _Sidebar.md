@@ -3,6 +3,7 @@
 
 ## Design
 [Art Influences](Art-Influences)
+[Storyline](Storyline)
 
 ## Game Engine
 [Getting Started](Getting-Started)
