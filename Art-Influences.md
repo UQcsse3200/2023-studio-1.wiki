@@ -1,1 +1,1 @@
-Design here
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/b34a47c3-00e7-42ab-98e2-9ed4c7eb53b4) - Moon Hunters
