@@ -2,7 +2,7 @@
 [Home](./)
 
 ## Design
-[Design](Art-Influences)
+[Art Influences](Art-Influences)
 
 ## Game Engine
 [Getting Started](Getting-Started)
