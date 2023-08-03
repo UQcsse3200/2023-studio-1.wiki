@@ -2,6 +2,8 @@
 [Home](./)
 
 ## Design
+[Design Introduction](Design-Introduction)
+
 [Art Influences](Art-Influences)
 
 [Audio Influences](Audio-Influences)
