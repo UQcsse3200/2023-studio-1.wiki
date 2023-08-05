@@ -4,7 +4,7 @@
 
 ## Storyline
 
-(We are aiming to develop a deep law for this game. As that develops the storyline will become more fleshed out)
+(We are aiming to develop a deep lore for this game. As that develops the storyline will become more fleshed out)
 
 You have left earth and made some new alien friends. These friends need your expert gardening skills to help them terraform a new planet for you to co-exist on! They will help and guide you along the way as you work together growing and caring for new plants or maybe even discovering new plant species.
 
