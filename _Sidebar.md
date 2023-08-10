@@ -10,6 +10,9 @@
 
 [Storyline](Storyline)
 
+## Game Features
+[Tile System](Tile-System)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
