@@ -13,6 +13,8 @@
 ## Game Features
 [Tile System](Tile-System)
 
+[Inventory](Inventory)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
