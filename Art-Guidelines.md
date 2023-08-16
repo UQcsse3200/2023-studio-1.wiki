@@ -3,7 +3,7 @@ The game will be in a simple pixel art style. Overall, the following guidelines 
 ## Proportions/Size
 Each floor tile will be 16x16 pixels, and considered roughly equivalent to 1mx1m. The player, plants and all other sprites will be proportional to this. E.g. the player is 16x32.
 ## Shading
-Each sprite will have a darker outline that matches its colours. The sprits will have minimal shading, with one base colour, one shadow colour and one highlight colour.
+Each sprite will have a darker outline that matches its colours. The sprites will have minimal shading, with one base colour, one shadow colour and one highlight colour.
 ### Colours
 [COLOUR PALETTE WILL GO HERE]
 To communicate that the game is not set on Earth, the primary colours used will be oranges, purples, and blues.
