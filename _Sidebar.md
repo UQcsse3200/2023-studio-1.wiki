@@ -6,6 +6,8 @@
 
 [Art Influences](Art-Influences)
 
+[Art Guidelines](Art-Guidelines)
+
 [Audio Influences](Audio-Influences)
 
 [Storyline](Storyline)
