@@ -3,6 +3,10 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 **A recommended starting place is [Getting Started](Getting-Started).**
 
+## Game Feature Links:
+* [Tile System](https://github.com/UQcsse3200/2023-studio-1/wiki/Tile-System)
+* [Inventory](https://github.com/UQcsse3200/2023-studio-1/wiki/Inventory)
+
 ## Game Engine Links:
 * Entities and Components
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
