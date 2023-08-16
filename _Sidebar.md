@@ -4,9 +4,9 @@
 ## Design
 [Design Introduction](Design-Introduction)
 
-[Art Influences](Art-Influences)
-
 [Art Guidelines](Art-Guidelines)
+
+[Art Influences](Art-Influences)
 
 [Audio Influences](Audio-Influences)
 
