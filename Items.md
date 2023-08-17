@@ -10,7 +10,5 @@ To make items using the ECS approach, components are added to the entity. This m
 
 From the itemFactory.java
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/2916aeb9-80db-4f3c-8c9a-c04cedd868d0)
-The constructor for ItemComponent is below (note 3 different constructors)
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/d37feb40-0d36-42e5-a520-374b6424cc25)
 
 To add functionality to the item, go to the itemFactory.java and add the relevant component. if the component does not exist you will need to create your own. 
