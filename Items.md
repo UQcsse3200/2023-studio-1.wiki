@@ -1,4 +1,4 @@
-# Items
+# Items (DRAFT)
 ## Overview
 The ItemFactory is a crucial part of the Entity-Component-System (ECS) architecture within our game. It represents the properties and behaviour of an in-game item. Items can be anything from weapons, tools, plants, to any other interactable objects that players can use or manipulate.
 
