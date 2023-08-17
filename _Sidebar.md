@@ -50,7 +50,12 @@
 
 [UI](UI)
 
-[Animations](Animations)
+<details>
+  <summary>Animations</summary>
+
+  * [Animations](Animations)
+  * [Player Animations](Player-Animations)
+</details>
 
 [Audio](Audio)
 
