@@ -13,6 +13,7 @@
 [Storyline](Storyline)
 
 ## Game Features
+[Items](Items)
 [Tile System](Tile-System)
 
 [Inventory](Inventory)
