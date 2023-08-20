@@ -8,12 +8,10 @@ To make items using the ECS approach, components are added to the entity. This m
 ## How to create your own custom items
 ### HOE 
 
-From the itemFactory.java
+In the itemFactory.java a base item is shown below. With the default components added shown in green.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/4c255193-2ac2-42c9-a74b-8cbdf2156112)
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/0e3c77c1-f1bd-45c4-b4f7-2c38d3c342a7)
+To extend this base item into a hoe, we need to add the relevant components to this Entity to make it a hoe. For example a hoe would have the following  added components.
 
-As seen above, all items have the above base components. To extend the functionality and create a hoe, refer to the below image
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/b84e1b92-2206-4b67-ba2d-5dcb2f846061)
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/73672cb7-0587-4161-b0c1-0dd8561d9c69)
-
-To add functionality to a tool or item in the game, just add the relevant Component to the entity. 
