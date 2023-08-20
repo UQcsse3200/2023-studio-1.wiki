@@ -19,6 +19,10 @@
 
 [Inventory](Inventory)
 
+<details>
+  <summary>Tools</summary>
+</details>
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
