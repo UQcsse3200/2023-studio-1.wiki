@@ -15,3 +15,8 @@ To extend this base item into a hoe, we need to add the relevant components to t
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/b84e1b92-2206-4b67-ba2d-5dcb2f846061)
 
+
+## Summary
+In summary, the ItemFactory is a crucial part of our game's design, defining how in-game items work. These items can be things like weapons, tools, or plants that players can use. The factory uses a smart way of organizing things, making the game's code easier to manage.
+
+To create new items, like a hoe, we start with a basic item and then add specific features to it, like making it work as a hoe. This way of building items lets us create a lot of different things in the game without making the code overly complicated. This makes the game development process smoother and gives designers the flexibility to create a variety of items for players to interact with.
