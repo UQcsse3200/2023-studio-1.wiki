@@ -7,6 +7,8 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Tile System](https://github.com/UQcsse3200/2023-studio-1/wiki/Tile-System)
 * [Inventory](https://github.com/UQcsse3200/2023-studio-1/wiki/Inventory)
 * [Items](https://github.com/UQcsse3200/2023-studio-1/wiki/Items)
+* Tools
+  * [Tractor](Tractor)
 
 
 ## Game Engine Links:
