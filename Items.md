@@ -6,7 +6,7 @@ To make items using the ECS approach, components are added to the entity. This m
 
 
 ## How to create your own custom items
-### HOE 
+### Example - Hoe
 
 In the itemFactory.java a base item is shown below. With the default components added shown in green.
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/4c255193-2ac2-42c9-a74b-8cbdf2156112)
