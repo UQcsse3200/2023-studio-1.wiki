@@ -7,7 +7,11 @@ Some entities that the player creates or modifies will be arranged in a tesselat
 
 ## Process Flow
 
+There are a number of ways in which other features can implement this tile system. The two main ways that were considered are shown in the following sequence diagrams:
+
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Tile%20System%20Sequence%20Diagram.png" width="800" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Tile%20System%20Sequence%20Diagram%20V2.png" width="800" />
 
 ### Terrain Entities
 Certain entities, such as trees, boulders, plots of land meant for planting crops, etc, are unmoving in the scene, while other entities, such as the player or npcs, are able to move freely through the game area. To simplify the farming and building processes, the placement of unmoving entities are bound to one or more square ‘cells’ within the terrain (these entities will be referred to as ‘terrain entities’).
