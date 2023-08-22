@@ -13,7 +13,7 @@ Tractor good, tractor move
 * 3 - Tilling mode (Tills the ground in a 3x1 from the back of the tractor)
 
 ## Programming Decisions
-Used an ECS approach that works in a way similar to the player entity, having an actions, animation Controller and input controllers.
+Used an ECS approach that works in a way similar to the player entity, having components that handle actions, animations and inputs.
 
 ## Design Decisions
 Make it look like tractor
