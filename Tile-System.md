@@ -9,8 +9,6 @@ Some entities that the player creates or modifies will be arranged in a tesselat
 
 There are a number of ways in which other features can implement this tile system. The two main ways that were considered are shown in the following sequence diagrams:
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Tile%20System%20Sequence%20Diagram.png" width="800" />
-
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Tile%20System%20Sequence%20Diagram%20V2.png" width="800" />
 
 ### Terrain Entities
