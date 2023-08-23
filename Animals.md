@@ -1,4 +1,4 @@
-Animals are passive NPCs which do not attack the player. Different animals have different behaviours and interact with the player differently. 
+Animals are NPCs which do not attack the player. Different animals have different behaviours and interact with the player differently. 
 
 # Usage
 
