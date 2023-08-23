@@ -12,7 +12,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Tools
   * [Tractor](Tractor)
 * [NPCs]
-  * [Animals] (https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
+  * [Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
 
 
 ## Game Engine Links:
