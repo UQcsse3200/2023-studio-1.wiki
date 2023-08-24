@@ -1,5 +1,7 @@
 There will be many types of plants in the game which can be harvested. Once harvested plants will drop items that a player can pick up and add to their inventory, which can later be consumed or used to aid them in other areas of the game.
 
+# Plant Properties
+
 Plants will have each of the following properties:
 ##  Health
 Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
@@ -29,6 +31,8 @@ Growth will be determined by the type of plant and the state of the tile at whic
 
 ## Harvest Drops
 When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
+
+# Plant Types
 
 
 ## Cosmic Cob
