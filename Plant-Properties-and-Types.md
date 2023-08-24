@@ -27,13 +27,15 @@ A plant has 7 stages of growth each represented by an integer. At each stage the
 
 **6 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
 
+**7 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile.
+
 Growth will be determined by the type of plant and the state of the tile at which it is placed.
 
 ## Harvest Drops
 When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
 
 ## Adult Lifespan
-An integer representing the number of cycles a plant can exist at the Adult growth stage before 
+An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
 
 # Plant Types
 
