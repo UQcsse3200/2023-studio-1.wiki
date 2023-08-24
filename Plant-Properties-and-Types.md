@@ -7,6 +7,7 @@ Plants will have each of the following properties:
 Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
 
 ## Maximum Health
+An integer representing the maximum health that a plant has at each stage of growth. 
 
 ##  Ideal Water Level
 Represented as a float between 0 and 2. The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on.
