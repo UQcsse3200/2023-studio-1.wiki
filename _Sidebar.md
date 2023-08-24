@@ -13,6 +13,7 @@
 [Storyline](Storyline)
 
 ## Game Features
+[Animals](Animals)
 
 [Plant Properties and Types](Plant-Properties-and-Types)
 
