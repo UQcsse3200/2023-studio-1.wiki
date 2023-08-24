@@ -45,31 +45,58 @@ An integer representing the number of cycles a plant can exist at the Adult Grow
 ## Cosmic Cob
 
 Ideal water level:
+
 Harvest drops:
+
 Adult lifespan:
+
 Maximum health:
+
+
 
 ## Heirloom Mars Tomatoes
 
+
 Ideal water level:
+
 Harvest drops:
+
 Adult lifespan:
+
 Maximum health:
+
+
 
 ## Omicron Fire Breather
 
 Ideal water level:
+
+
 Harvest drops:
+
+
 Adult lifespan:
+
+
 Maximum health:
+
+
 
 
 ## Barry the Barbed Bush
 
 Ideal water level:
+
+
 Harvest drops:
+
+
 Adult lifespan:
+
+
 Maximum health:
+
+
 
 
 ##
