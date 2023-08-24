@@ -34,7 +34,7 @@ The _ is the most generic animal species found on the planet.
 * Interested
 * Panic
 
-**Favourite Food**
+**Favourite Food**:
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
 
 ### Space Chicken
@@ -46,7 +46,7 @@ The _ is the other common animal species found on the planet.
 * Interested
 * Panic
 
-**Favourite Food**
+**Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
 
 ### Space Dog
