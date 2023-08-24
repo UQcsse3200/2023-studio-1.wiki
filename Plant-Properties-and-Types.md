@@ -6,6 +6,8 @@ Plants will have each of the following properties:
 ##  Health
 Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
 
+## Maximum Health
+
 ##  Ideal Water Level
 Represented as a float between 0 and 2. The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on.
 
@@ -42,10 +44,32 @@ An integer representing the number of cycles a plant can exist at the Adult Grow
 
 ## Cosmic Cob
 
+Ideal water level:
+Harvest drops:
+Adult lifespan:
+Maximum health:
+
 ## Heirloom Mars Tomatoes
+
+Ideal water level:
+Harvest drops:
+Adult lifespan:
+Maximum health:
 
 ## Omicron Fire Breather
 
+Ideal water level:
+Harvest drops:
+Adult lifespan:
+Maximum health:
+
+
 ## Barry the Barbed Bush
+
+Ideal water level:
+Harvest drops:
+Adult lifespan:
+Maximum health:
+
 
 ##
