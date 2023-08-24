@@ -23,7 +23,7 @@ A plant has 7 stages of growth each represented by an integer. At each stage the
 
 **4 Producing**: the plant is starting to grow its produce and can soon be harvested. 60% maximum health.
 
-**5 Adult**: the plant is fully grown and is harvestable. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
+**5 Adult**: the plant is fully grown and is harvestable. The plant will no longer grow at this stage. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
 
 **6 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
 
@@ -31,6 +31,9 @@ Growth will be determined by the type of plant and the state of the tile at whic
 
 ## Harvest Drops
 When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
+
+## Adult Lifespan
+An integer representing the number of cycles a plant can exist at the Adult growth stage before 
 
 # Plant Types
 
