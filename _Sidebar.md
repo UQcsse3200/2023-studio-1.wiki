@@ -14,7 +14,7 @@
 
 ## Game Features
 
-[Plant Types](Plant-Properties-and-Types)
+[Plant Properties and Types](Plant-Properties-and-Types)
 
 [Items](Items)
 
