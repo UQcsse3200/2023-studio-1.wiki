@@ -13,6 +13,9 @@
 [Storyline](Storyline)
 
 ## Game Features
+
+[Plant Types](Plant-Types)
+
 [Items](Items)
 
 [Tile System](Tile-System)
