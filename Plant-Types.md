@@ -1,0 +1,35 @@
+There will be many types of plants in the game which can be harvested. Once harvested plants will drop items that a player can pick up and add to their inventory, which can later be consumed or used to aid them in other areas of the game.
+
+Plants will have each of the following properties:
+##  Health
+Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
+
+##  Ideal Water Level
+Represented as a float between 0 and 2. The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on.
+
+##  Current Age
+Represented as a float. Starts at 0 when a seedling is first planted onto a tile on the map. Every 6 minutes (half day) the age is incremented by 0.5. The age will be used to .....
+
+## Growth Stage
+A plant has 7 stages of growth each represented by an integer. At each stage the plant has a percentage of the maximum health of the fully grown plant.
+**1 Seedling**: initial stage of a plant. Can be planted on the tile. 5% maximum health.
+**2 Sprout**: a plant in the first stages of growth. Not harvestable. 10% maximum health.
+**3 Juvenile**: the plant is showing signs of growth. Has 30% maximum health.
+**4 Producing**: the plant is starting to grow its produce and can soon be harvested. 60% maximum health.
+**5 Adult**: the plant is fully grown and is harvestable. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
+**6 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
+Growth will be determined by the type of plant and the state of the tile at which it is placed.
+
+## Harvest Drops
+When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
+
+
+## Cosmic Cob
+
+## Heirloom Mars Tomatoes
+
+## Omicron Fire Breather
+
+## Barry the Barbed Bush
+
+##
