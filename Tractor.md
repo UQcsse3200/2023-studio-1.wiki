@@ -18,4 +18,4 @@ Used an ECS approach that works in a way similar to the player entity, having co
 ## Design Decisions
 Make it look like tractor
 
-*DJ Khalid was here*
+**DJ Khalid was here**
