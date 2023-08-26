@@ -10,6 +10,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Menu Screens](https://github.com/UQcsse3200/2023-studio-1/wiki/Menu-Screens)
 * [Time System](https://github.com/UQcsse3200/2023-studio-1/wiki/Time-System)
 * Tools
+  * [Tool Types](Tool-Types)
   * [Tractor](Tractor)
 * [Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
 
