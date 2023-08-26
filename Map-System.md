@@ -1,1 +1,18 @@
-To Do
+Information about map entity to go here
+
+##  `TerrainTile`
+
+The map is made up of TerrainTiles. Each `TerrainTile` represents a single tile on the map. The `TerrainTile` class was a pre-existing class which was included in the base game engine. It has been modified to include several new properties/class variables that represent the `TerrainTile`'s state as well as new methods which can be used by the map entity to retrieve/modify its state.
+
+The `TerrainTile` clas## s has the following class variables along with their associated class methods for modifying/retrieving these values. All of the methods and class variables are defined in the javadocs which can be found here. NEED LINK
+####  `terrainCategory`
+This variable is used to store the terrain type of the tile as defined by the `public enum TerrainCategory` included in the `TerrainTile` class. The `terrainCategory` value that a `TerrainTile` has is used to determine the values of some of the other class variables upon instantiation. It also determines the sprite used to represent the TerrainTile in the the game area. There are two methods associated with the `terrainCategory` class variable, `getTerrainCategory` and `setTerrainCategory` which both retrieve and set the variable value respectively.
+####  `isTraversable`
+This class variable is used to store whether a `TerrainTile` is traversable by any player/NPC entity. It is defined during the `TerrainTile` initialisation based on the `terrainCategory` value. There is only one method associated with the `isTraversable` class variable and it is the `isTraversable` which returns the variable value.
+####  `isOccupied`
+This class variable is used to store whether there is a stationary entity (such as a crop tile) that is located in the same grid position as the `TerrainTile`. Note that this variable is only a `boolean` and does not store or reference the entity which is located at the same position if the tile is occupied. There are three methods associated with this class variable, `isOccupied`, `setOccupied`, and `setUnOccupied` which return the value of the variable, set it to true and set it to false respectively.
+####  `isTillable`
+This class variable is used to store whether a tile is tillable or not (can be used to plant crops). This is also defined during the `TerrainTile` initialisation based on the `terrainCategory` value. It has one associated method, `isTillable`, which returns the variable value.
+
+## `TerrainTile` Sprites
+To do - add sprites here
