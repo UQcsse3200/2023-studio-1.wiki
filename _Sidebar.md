@@ -26,7 +26,7 @@
 <details>
   <summary>Tools</summary>
 
-  * [Tool Types](Tool Types)
+  * [Tool Types](Tool-Types)
   * [Tractor](Tractor)
 </details>
 
