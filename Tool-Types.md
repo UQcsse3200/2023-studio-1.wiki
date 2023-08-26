@@ -1,8 +1,38 @@
 ## Shovel
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/tool_shovel.png" width="800" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/tool_shovel.png" width="100" />
+
+Purpose:
+- Used by the player to move soil game tiles around
+
+Usage:
+- While holding the shovel, press the action key next to the soil tile to "dig" it up
+
 
 ## Hoe
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/tool_hoe.png" width="100" />
+
+Purpose:
+- Used by the player to prepare the soil for planting
+
+Usage:
+- While holding the hoe, press the action key next to the soil tile to "prepare" the ground for planting
+- The soil will change colour to indicate it has been prepped
 
 ## Watering Can
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/tool_watering_can.png" width="100" />
+
+Purpose:
+- Used by the player to water the plants
+
+Usage:
+- Fill the watering can up by pressing the action key near the tap
+- Press the action key next to the desired plant
 
 ## Scythe
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/tool_scythe.png" width="100" />
+
+Purpose:
+- Used by the player to harvest plants
+
+Usage:
+- Press the action key next to the ready plant and it will be chopped and ready for collection
