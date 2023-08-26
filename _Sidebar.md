@@ -19,7 +19,12 @@
 
 [Items](Items)
 
-[Tile System](Tile-System)
+<details>
+<summary>Tile System</summary>
+
+* [Overview](Tile-System)
+* [Crop Tiles](Crop-Tiles)
+</details>
 
 [Inventory](Inventory)
 
