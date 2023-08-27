@@ -5,3 +5,5 @@
 ##  Design Iterations 
 
 ##  Functionality 
+### Display
+### Implementation
