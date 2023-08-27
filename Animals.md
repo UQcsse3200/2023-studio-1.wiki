@@ -32,6 +32,8 @@ Some behaviours of the animal after being tamed include:
 ### Space Cow
 The Space Cow is the most common animal species found on the planet.
 
+<img width="237" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7b86c09e-8846-407a-9117-e02ce3b54766">
+
 **Behaviours**
 * Wander
 * Tameable
