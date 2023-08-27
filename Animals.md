@@ -33,6 +33,7 @@ Some behaviours of the animal after being tamed include:
 The Space Cow is the most common animal species found on the planet.
 
 <img width="237" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7b86c09e-8846-407a-9117-e02ce3b54766">
+[Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
 **Behaviours**
 * Wander
@@ -46,6 +47,7 @@ The Space Cow is the most common animal species found on the planet.
 The Space Chicken is the other common animal species found on the planet. Chickens are skittish and will run from you.
 
 <img width="178" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/aaf77ab3-ba84-47b0-87d1-3e2a0213e674">
+[Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
 **Behaviours**
 * Wander
@@ -60,6 +62,7 @@ The Space Chicken is the other common animal species found on the planet. Chicke
 The Astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
 
 <img width="176" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/57bdfa44-ad0a-4a78-b750-4934e06f5195">
+[Source of pre-edited sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
 
 **Behaviours**
 * Wander
