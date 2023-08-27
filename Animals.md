@@ -98,7 +98,7 @@ public void create() {
     }
 ```
 
-In our code, each animation has both a left and right version to match the direction the animal is walking. To account for this in the code, each animation follows the naming scheme `<animation_name>_<direction>` where direction is left or right e.g., 'walk_right'. The animate methods that call the `startAnimation` on the AnimationRenderComponent in the AnimalAnimationController follows a certain pattern to accomodate this.
+In our code, each animation has both a left and right version to match the direction the animal is walking. To account for this in the code, each animation follows the naming scheme <animation_name>_<direction> where direction is left or right e.g., 'walk_right'. The animate methods that call the `startAnimation` on the AnimationRenderComponent in the AnimalAnimationController follow a certain pattern to accomodate this.
 
 Here is the `animateRun` method.
 ```java
