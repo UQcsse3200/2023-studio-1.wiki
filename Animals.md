@@ -24,6 +24,12 @@ An animal can be tamed by feeding them their **favourite food**. The player will
 
 Certain animals are more difficult to tame. The taming mechanic uses a randomiser to determine if an animal gets tamed. However, to prevent unnecessary frustration due to bad luck, a hidden maximum feeding threshold is set. When this threshold is met, the animal is tamed regardless of the probability result.
 
+Some behaviours of the animal after being tamed include: 
+* Staying within a certain radius of the player.
+* Potentially protecting the player from any thing that dares harms it. 
+* Be a loyal companion to the player as the player embarks on different journeys throughout the game. 
+
+
 ## Animal Species
 TO BE RENAMED -
 ### Space Cow
