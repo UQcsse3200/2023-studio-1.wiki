@@ -85,7 +85,7 @@ The purple sprite variant was chosen as to match the player character and make i
 
 The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, first [add the animation to the AnimationRenderComponent](Animations#adding-animations-to-the-game), then add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
 
-Here is an example of what a AnimalAnimationController's `create` method could look like with an accompanying `animateWalk` method.
+Here is an **example** of what a AnimalAnimationController's `create` method could look like with an accompanying `animateWalk` method.
 
 ```java
 @Override
@@ -98,7 +98,7 @@ public void create() {
     }
 ```
 
-Each animation has both a left and right version to match the direction the animal is walking. To account for this in the code, each animation follows the naming scheme `<animation_name>_<direction>` where direction is left or right e.g., 'walk_right'. The animate methods that call the `startAnimation` on the AnimationRenderComponent in the AnimalAnimationController follows a certain pattern to accomodate this.
+In our code, each animation has both a left and right version to match the direction the animal is walking. To account for this in the code, each animation follows the naming scheme `<animation_name>_<direction>` where direction is left or right e.g., 'walk_right'. The animate methods that call the `startAnimation` on the AnimationRenderComponent in the AnimalAnimationController follows a certain pattern to accomodate this.
 
 Here is the `animateRun` method.
 ```java
