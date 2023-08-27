@@ -6,7 +6,7 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 
 At the core of the inventory lies an ensemble of compelling features. Our hotbar selection mechanism grants players swift access to their most crucial tools and items using efficient hotkeys, enabling them to respond promptly to changing situations. Additionally, the inventory system embraces the idea of item stacking, allowing players to efficiently manage and conserve space by stacking multiple identical items within a single inventory slot. This feature enhances player engagement and streamlines inventory management. Moreover, the inventory can house a diverse array of item types, ranging from indispensable tools to precious crops and enigmatic alien flora, thereby creating a multifaceted gameplay experience. The system's versatility extends to item interactions, enabling players to deploy items, equip gear, consume resources, and strategically drop items, fostering dynamic decision-making within the game's ecosystem. Furthermore, the ability to sort and rearrange items in the inventory fosters a sense of organization and empowers players to tailor their inventory layout to their individual preferences. Lastly, crafting and combining mechanics intertwine seamlessly with the inventory, unlocking a realm of possibilities for players to experiment, create, and discover new synergies.
 
-- add the UML diagrams for how the inventory component and UI and keyboard inputs interact 
+- add the UML diagrams for how the inventory component and UI and keyboard inputs interact here is example syntax to place it here after added to assets("![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/b84e1b92-2206-4b67-ba2d-5dcb2f846061"))
 
 # UI Design Inspirations
 
