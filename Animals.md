@@ -34,6 +34,8 @@ The Space Cow is the most common animal species found on the planet.
 
 <img width="237" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7b86c09e-8846-407a-9117-e02ce3b54766">
 
+Duller colours were chosen for the cow's sprite to not distract the player as it will be the most common animal.
+
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
 **Behaviours**
@@ -48,6 +50,8 @@ The Space Cow is the most common animal species found on the planet.
 The Space Chicken is the other common animal species found on the planet. Chickens are skittish and will run from you.
 
 <img width="178" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/aaf77ab3-ba84-47b0-87d1-3e2a0213e674">
+
+Bright colours were chosen for the chicken as to make it easy to see when it is running away from the player. It also matches the primary colour palette of the game to ensure aesthetic cohesion.
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
@@ -66,6 +70,7 @@ The Astrolotl is the player's primary companion and is the easiest animal to tam
 <img width="176" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/57bdfa44-ad0a-4a78-b750-4934e06f5195">
 
 The purple sprite variant was chosen as to match the player character and make it evident to the player that the astrolotl is a friend.
+
 [Source of sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
 
 **Behaviours**
