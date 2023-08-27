@@ -1,17 +1,31 @@
 # Introduction
-Crop tiles are a type of terrain entity that facilitates the growth of crops in the world.
+Crop Tiles are a type of tile which store information about tilled soil on which plants and crops can be planted. Crop tiles are entities containing a `CropTileComponent`, a `TextureRendererComponent`, and a `PhysicsComponent` and `ColliderComponent` (set to be a sensor). Crop tile entities are created through a `TerrainCropTileFactory` class, containing a `createTerrainEntity()` method to instantiate a crop tile at the specified `position` (or specified `x` and `y` coordinates). In future sprints, an additional parameter will be provided to allow different types of Crop Tile to be instantiated depending on the `TerrainCategory` (see [Map System](https://github.com/UQcsse3200/2023-studio-1/wiki/Map-System)) of the underlying map tile on which the Crop Tile was placed (this could affect the parameter `soilQuality` or `waterDecreaseRate` of the `CropTileComponent`), although this is not yet implemented as of Sprint 1.
+# CropTileComponent
+Most of the entity’s primary functionality is provided through the usage of an attached `CropTileComponent`. This component stores important information about the state of the tile, including soil quality, water content, whether the soil has been fertilised, and a reference to the plant entity which is currently occupying the tile (`null` if tile is unoccupied). These properties are largely inaccessible to other classes, but can be used to calculate a growth rate, which can be accessed via a public method `getGrowthRate()`. On update, the tile’s water content decreases at a constant rate. In future sprints, the decrease rate of water content could depend on whether a plant is on the tile, the quality of the soil, or the `TerrainCategory` on which the crop tile was spawned.
 
-## Planting on a crop tile
+On `create()`, the `CropTileComponent` will tell the entity it is attached to to begin listening to various player interaction events. These include:
+- “water” - this event increases the water content in the tile by a float parameter provided as an argument
+- “fertilise” - this event notifies the Crop Tile that it is now fertilised
+- “plant” - this event, if the tile is unoccupied, will create a plant entity using a factory method provided (of type `Function<CropTileComponent, Entity>`) as an argument, and register it to the entity service (nothing will happen if the tile is occupied by a plant)
+- “destroy” - this event will destroy the Crop Tile entity (and all attached components) if it is unoccupied, otherwise, it will destroy the plant entity currently occupying the tile, and notify the tile that it is no longer occupied
+## Architecture & Interface of CropTileComponents with other systems
+### With Tool System
+Interaction between the player and the Crop Tiles/Plants is facilitated through the tool system. Different tools will interact with Crop Tiles, Plants and the Map to achieve various outcomes.
+### With Map System
+To create a Crop Tile, a player will interact with the Map class using some tool. The `createTerrainEntity()` method in the `TerrainCropTileFactory` will then be called to create a Crop Tile at the provided location in the game world.
+### With Plant System
+Plants and Crop Tiles have various interactions which affect the states of both entities. It was decided that plants would have a reference to the `CropTileComponent` of the Crop Tile on which it is planted. This way, they can access the growth rate of the `CropTileComponent` through `getGrowthRate()`, and `setUnoccupied()` (to notify the `CropTileComponent` that the plant is no longer planted on the crop tile). The `CropTileComponent` has a reference to a plant entity, and only uses it to determine whether it is currently occupied, and to destroy it on the case the `CropTileComponent` hears a “destroy” event while occupied.
+## Internal Functionality Details
+### Growth Rate Calculations
+The `CropTileComponent` provides a `getGrowthRate()` method which can be accessed by plants to affect the rate at which they grow. This method returns a `double` value, where higher values represent quicker growth and a value of 0 indicates no growth is occurring. If a negative growth rate is returned, this indicates the conditions are inhospitable for the plant (the precise value of the growth rate is meaningless if it is negative - `-1` will always be returned if the growth rate is to be negative).
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Sequence%20Diagram%20-%20Planting%20on%20a%20crop%20tile.png" width="800" />
+The growth rate provided by the Crop Tiles is dependent on a number of factors, most notably the water content of the tile. `waterContent` is a float value between 0 and 2 inclusive. 0 indicates that the tile is bone-dry, while 2 indicates that the tile is flooded with water. Both of these extremes are considered unideal for plant growth.
 
-## Harvesting a plant
+The `getGrowthRate()` method accepts a single parameter, a float representing the water content which should produce the maximum possible growth rate. If no parameter is specified, a `getGrowthRate()` method override is provided, with an ideal water content value of `1.0f` (this is considered the “default” ideal water content). The growth rate will be less than the maximum growth rate if and only if the current water content of the tile is greater than or less than this ideal amount.
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Sequence%20Diagram%20-%20Harvesting%20a%20plant.png" width="800" />
+If the soil is fertilised, then the growth rate is doubled. The growth rate is also multiplied by the soil quality, which will range from 0 upwards (higher soil quality then means plants will grow quicker). There are additional private parameters that statically affect the shape of the growth rate curve with respect to the water content. These are summarised below:
+- `idealWaterFalloffSharpness` - affects how quickly the growth rate decreases as water content differs from ideal water content
+- `idealWaterFalloffTolerance` - affects how tolerant the soil is to unideal water content (i.e., how much unideal water content reduces the growth rate of the plant)
+- `waterDamageThreshold` - affects how close the water content needs to be from the extremes (0 and 2) before it returns a negative growth rate
 
-Not sure if this will go here, or with plants?
-
-## Destroying crop tile/plant
-
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Sequence%20Diagram%20-%20destroying%20a%20plant%20or%20tile.png" width="800" />
-
+A Desmos file has been created for other members of the studio to play around with the growth rate function (see the [Desmos file](https://www.desmos.com/calculator/ed5vwpwdxd)).
