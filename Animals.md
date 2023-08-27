@@ -1,7 +1,7 @@
 Animals were added to the game to flesh out the farming theme and add an extra layer of complexity to achieving the win condition e.g., taming, breeding, killing animals to get resources to further oxygenate the planet. Animals are NPCs which do not attack the player and exhibit different behaviours. Animals can produce resources and do work for the player while they're alive and will drop resources on death.
 
 ## Behaviours
-To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
+To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as either components or as tasks that can be added to the AITaskComponent. The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
 
 ### Wandering
 Wandering is the most basic type of behaviour animals may exhibit, animals in a wandering state move around a certain position at a regular speed with no clear goal.
