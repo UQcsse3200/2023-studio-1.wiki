@@ -88,6 +88,7 @@ The animations for all the animals currently are handled by the AnimalAnimationC
 
 Here is an example of what the `create` method looks like and what the `animateWalk` method looks like.
 
+```java
 @Override
 public void create() {
         animator = this.entity.getComponent(AnimationRenderComponent.class);
@@ -106,4 +107,5 @@ public void create() {
     void animateWalk() {
         animator.startAnimation(WALK_PREFIX + "_" + direction);
         currentAnimation = WALK_PREFIX;
-    }`
+    }
+```
