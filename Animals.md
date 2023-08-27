@@ -1,6 +1,4 @@
-Animals were a feature added to the game to add a layer of complexity and depth by contributing directly to the farming theme.
-
-Animals are NPCs which do not attack the player. Animals exhibit different behaviours and players are able to tame animals. Animals also produce resources while alive and if the player chooses to kill an animal, they will drop other resources.
+Animals were added to the game to flesh out the farming theme and add an extra layer of complexity to achieving the win condition e.g., taming, breeding, killing animals to get resources to further oxygenate the planet. Animals are NPCs which do not attack the player and exhibit different behaviours. Animals can produce resources while they're alive and will drop resources on death.
 
 ## Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
