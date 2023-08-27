@@ -38,9 +38,9 @@ Duller colours were chosen for the cow's sprite as to not distract the player as
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
-**Behaviours**
-* Wander
-* Tameable
+**Characteristics**
+* Wanders
+* Is tameable
 
 **Favourite Food**:
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
@@ -55,10 +55,10 @@ Bright colours were chosen for the chicken as to make it easy to see when it is 
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
-**Behaviours**
-* Wander
-* Tameable
-* Runaway from player
+**Characteristics**
+* Wanders
+* Is tameable
+* Runs away from player
 
 **Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
@@ -74,9 +74,9 @@ The purple sprite variant was chosen as to match the player character and make i
 [Source of sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
 
 **Behaviours**
-* Wander
-* Follow
-* Tameable
+* Wanders
+* Follows the player
+* Is tameable
 
 **Favourite Food**:
 [Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
