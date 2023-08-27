@@ -34,7 +34,7 @@ The Space Cow is the most common animal species found on the planet.
 
 <img width="237" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7b86c09e-8846-407a-9117-e02ce3b54766">
 
-Duller colours were chosen for the cow's sprite to not distract the player as it will be the most common animal.
+Duller colours were chosen for the cow's sprite as to not distract the player as it will be the most common animal.
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
