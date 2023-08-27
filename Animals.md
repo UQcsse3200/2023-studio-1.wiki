@@ -53,6 +53,8 @@ The Space Chicken is the other common animal species found on the planet. Chicke
 ### Astrolotl
 The Astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
 
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/44b5caec-9b69-4278-ab99-03eb3d55e630)
+
 **Behaviours**
 * Wander
 * Follow
