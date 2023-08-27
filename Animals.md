@@ -86,26 +86,16 @@ The purple sprite variant was chosen as to match the player character and make i
 
 The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, first follow [this](Animations#adding-animations-to-the-game), then add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
 
-Here is an example of what the `create` method looks like and what the `animateWalk` method looks like.
+Here is an example of what a `create` method looks like and what a `animateWalk` method could look like.
 
 ```java
 @Override
 public void create() {
         animator = this.entity.getComponent(AnimationRenderComponent.class);
-        this.direction = DirectionUtils.RIGHT;
-        this.currentAnimation = IDLE_PREFIX;
-
-        entity.getEvents().addListener("directionChange", this::changeDirection);
         entity.getEvents().addListener("walkStart", this::animateWalk);
-        entity.getEvents().addListener("runStart", this::animateRun);
-        entity.getEvents().addListener("idleStart", this::animateIdle);
-        entity.getEvents().addListener("followStart", this::animateWalk);
-
-        animateIdle();
     }
 
     void animateWalk() {
-        animator.startAnimation(WALK_PREFIX + "_" + direction);
-        currentAnimation = WALK_PREFIX;
+        animator.startAnimation("walk");
     }
 ```
