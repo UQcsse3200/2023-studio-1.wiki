@@ -41,6 +41,7 @@ The Space Cow is the most common animal species found on the planet.
 **Favourite Food**:
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
 
+
 ### Space Chicken
 The Space Chicken is the other common animal species found on the planet. Chickens are skittish and will run from you.
 
@@ -53,6 +54,7 @@ The Space Chicken is the other common animal species found on the planet. Chicke
 
 **Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
+
 
 ### Astrolotl
 The Astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
