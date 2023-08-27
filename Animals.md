@@ -44,6 +44,8 @@ The Space Cow is the most common animal species found on the planet.
 ### Space Chicken
 The Space Chicken is the other common animal species found on the planet. Chickens are skittish and will run from you.
 
+<img width="178" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/aaf77ab3-ba84-47b0-87d1-3e2a0213e674">
+
 **Behaviours**
 * Wander
 * Tameable
