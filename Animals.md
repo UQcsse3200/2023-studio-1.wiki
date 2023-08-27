@@ -82,10 +82,13 @@ The purple sprite variant was chosen as to match the player character and make i
 [Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
 
 ##Animations
+
 The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
 
 Here is an example of what the `create` method looks like and what the `animateWalk` method looks like.
-`    @Override
+
+`    
+@Override
     public void create() {
         animator = this.entity.getComponent(AnimationRenderComponent.class);
         this.direction = DirectionUtils.RIGHT;
