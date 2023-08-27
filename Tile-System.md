@@ -4,6 +4,7 @@ As this is a farming game, players must be able to change the game world around 
 
 Some entities that the player creates or modifies will be arranged in a tesselating square-grid pattern. The tile system provides the factories and components of such entities, and is intended to work seamlessly with map generation, player tools, and plant behaviors.
 
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/Tile%20System%20UML.png">
 
 ## Process Flow
 ### Terrain Entities
