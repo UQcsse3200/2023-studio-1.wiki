@@ -18,6 +18,16 @@ These terrain entities will share a common abstract base factory class, which is
 
 Since terrain entities are bound to one or more grid cells in the game area, the `Map` (see [Map Generation](https://github.com/UQcsse3200/2023-studio-1/issues/11)) will need to know which cells of the map are occupied by terrain entities. When a terrain entity is spawned, the grid cells it occupies are marked as such. Likewise, before spawning a terrain entity, the map’s grids need to be checked to see if they are occupied.
 
+### Usage
+
+To create a `CropTile` at position (x,y), use the following:
+
+```Java
+TerrainCropTileFactory.createTerrainEntity(x,y);
+```
+
+This will create and register the Crop Tile entity.
+
 ### Factory Design
 
 As this game engine uses [ECS](../wiki/Entity-Component-System-(ECS)), almost every game object is an `Entity`, which has components added to it that add functionality. As most entities have several components attached to them, [the factory design pattern](https://docs.oracle.com/javase/jndi/tutorial/objects/factory/interface.html) is used to collect all relevant information and return a single instance of a class. This significantly simplifies our methods as classes that require the creation of entities only need to provide simple arguments (eg: x and y position) without worrying about ECS related tasks (eg: registering the entity with the `EntityService`.
