@@ -90,7 +90,6 @@ Here is an example of what a AnimalAnimationController's `create` method could l
 ```java
 @Override
 public void create() {
-        animator = this.entity.getComponent(AnimationRenderComponent.class);
         entity.getEvents().addListener("walkStart", this::animateWalk);
     }
 
