@@ -83,7 +83,7 @@ The purple sprite variant was chosen as to match the player character and make i
 
 ## Animations
 
-The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, first follow [this](Animations#adding-animations-to-the-game), then add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
+The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, first [add the animation to the AnimationRenderComponent](Animations#adding-animations-to-the-game), then add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
 
 Here is an example of what a AnimalAnimationController's `create` method could look like with an accompanying `animateWalk` method.
 
