@@ -65,7 +65,7 @@ The Astrolotl is the player's primary companion and is the easiest animal to tam
 
 <img width="176" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/57bdfa44-ad0a-4a78-b750-4934e06f5195">
 
-[Source of pre-edited sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
+[Source of sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
 
 **Behaviours**
 * Wander
