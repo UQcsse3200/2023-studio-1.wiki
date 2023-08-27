@@ -29,26 +29,34 @@ Some behaviours of the animal after being tamed include:
 
 
 ## Animal Species
-TO BE RENAMED -
 ### Space Cow
-The _ is the most generic animal species found on the planet.
+The Space Cow is the most common animal species found on the planet.
 
 **Behaviours**
-* Wandering
-* Interested
-* Panic
+* Wander
+* Tameable
 
 **Favourite Food**:
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
 
 ### Space Chicken
-The space is the other common animal species found on the planet.
+The Space Chicken is the other common animal species found on the planet. Chickens are skittish and will run from you.
+
+**Behaviours**
+* Wander
+* Tameable
+* Runaway from player
 
 **Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
 
 ### Astrolotl
-The astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
+The Astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
+
+**Behaviours**
+* Wander
+* Follow
+* Tameable
 
 **Favourite Food**:
 [Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
