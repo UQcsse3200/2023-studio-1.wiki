@@ -87,8 +87,7 @@ The animations for all the animals currently are handled by the AnimalAnimationC
 
 Here is an example of what the `create` method looks like and what the `animateWalk` method looks like.
 
-`    
-@Override
+`@Override
     public void create() {
         animator = this.entity.getComponent(AnimationRenderComponent.class);
         this.direction = DirectionUtils.RIGHT;
@@ -106,5 +105,4 @@ Here is an example of what the `create` method looks like and what the `animateW
     void animateWalk() {
         animator.startAnimation(WALK_PREFIX + "_" + direction);
         currentAnimation = WALK_PREFIX;
-    }
-`
+    }`
