@@ -25,6 +25,17 @@ Commands must be added to the commands map in `Terminal.java` using `addCommand(
 addCommand("debug", new DebugCommand());
 ```
 
+# Game Commands
+
+
+## Commands
+
+These are the following commands that are available in the game.
+
+| Game Command           | Description                                               | Parameters                      |
+| ---------------------- | --------------------------------------------------------- | ------------------------------- |
+| `setTime <time>` | This command will set the game time to the specified time |<ul> <li>`time`: game time to be set (0-23)</li></ul>|
+
 
 
 
