@@ -24,7 +24,7 @@ Certain animals are more difficult to tame. The taming mechanic uses a randomise
 
 Some behaviours of the animal after being tamed include: 
 * Staying within a certain radius of the player.
-* Potentially protecting the player from any thing that dares harms it. 
+* Potentially protecting the player from any hostile entities by either shielding the player or dealing damage to the hostile. 
 * Be a loyal companion to the player as the player embarks on different journeys throughout the game. 
 
 
@@ -42,15 +42,13 @@ The _ is the most generic animal species found on the planet.
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
 
 ### Space Chicken
-The _ is the other common animal species found on the planet.
-
-**Behaviours**
-* Wandering
-* Running Away
-* Interested
-* Panic
+The space is the other common animal species found on the planet.
 
 **Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
 
-### Space Dog
+### Astrolotl
+The astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
+
+**Favourite Food**:
+[Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
