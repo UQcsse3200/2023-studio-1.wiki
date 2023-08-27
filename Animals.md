@@ -81,12 +81,11 @@ The purple sprite variant was chosen as to match the player character and make i
 **Favourite Food**:
 [Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
 
-
-##Animations
+## Animations
 
 The animations for all the animals currently are handled by the AnimalAnimationController. To add an animation to an animal using this controller, first follow [this](Animations#adding-animations-to-the-game), then add an event listener for it in the `create` method and then create an accompanying method that calls `startAnimation` on the AnimationRenderComponent.
 
-Here is an example of what a `create` method looks like and what a `animateWalk` method could look like.
+Here is an example of what a AnimalAnimationController's `create` method could look like with an accompanying `animateWalk` method.
 
 ```java
 @Override
