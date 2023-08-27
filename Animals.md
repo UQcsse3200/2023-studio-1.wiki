@@ -107,4 +107,4 @@ Here is the `animateRun` method.
         currentAnimation = RUN_PREFIX;
     }
 ```
-A prefix, RUN_PREFIX, is defined here as is the case cross all animation methods.`direction` is a variable that is set according to the direction the animal is walking and will update as needed. This design pattern was chosen as it reduces duplication and is simple to understand.
+A prefix, RUN_PREFIX, is defined here as is the case cross all animation methods.`direction` is a variable that is set according to the direction the animal is walking and will update as needed. This design pattern was chosen as it reduces duplication and is simple to understand and replicate.
