@@ -98,3 +98,14 @@ public void create() {
         animator.startAnimation("walk");
     }
 ```
+
+Each animation has both a left and right version to match the direction the animal is walking. To account for this in the code, each animation follows the naming scheme `<animation_name>_<direction>` where direction is left or right e.g., 'walk_right'. The animate methods that call the `startAnimation` on the AnimationRenderComponent in the AnimalAnimationController follow a certain pattern to accomodate this.
+
+Here is the `animateRun` method.
+```java
+    void animateRun() {
+        animator.startAnimation(RUN_PREFIX + "_" + direction);
+        currentAnimation = RUN_PREFIX;
+    }
+```
+A prefix, RUN_PREFIX, is defined here as is the case cross all animation methods.`direction` is a variable that is set according to the direction the animal is walking and will update as needed. This design pattern was chosen as it reduces duplication and is simple to understand.
