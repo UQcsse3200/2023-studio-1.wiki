@@ -15,6 +15,6 @@ The implementation is centred in `GameTime`, `GameTimeDisplay` and `TimeControll
 ### Display
 rer
 ### Implementation
-The logic of the time-system revolves around the `GameTime` and `TimeController` classes and follows an observer design pattern. 'GameTimeDisplay' is registered in the `TimeController` using 'setGameDisplay()',
+The `TimeController` class serves as the control centre for all things that are dependent on the time. `TimeController timeController` is initialised in the constructor for `GameTime` and is stored within the current instance of GameTime, so when a new `GameTime` service is created, a new `TimeController` service will be created as well. This ensures that each new game will have a clean TimeController.
 
 ##  Future Development
