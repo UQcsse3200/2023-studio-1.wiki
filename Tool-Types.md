@@ -6,6 +6,12 @@ All art below was made by Team 1. They all fit size constraints set by the desig
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel.gif" width="100" />
 
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel1.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel2.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel3.gif" width="100" />
+
 Purpose:
 - Used by the player to undo actions done on the ground, i.e. remove the hoed ground or remove a plant
 
@@ -17,6 +23,12 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Hoe-export.png" width="100" />
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/hoe.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/hoe1.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/hoe2.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/hoe3.gif" width="100" />
 
 Purpose:
 - Used by the player to prepare the soil for planting
@@ -30,6 +42,12 @@ Usage:
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/water.gif" width="100" />
 
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/water1.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/water2.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/water3.gif" width="100" />
+
 Purpose:
 - Used by the player to water the plants
 
@@ -41,6 +59,12 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe-export.png" width="100" />
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe1gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe2.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe3.gif" width="100" />
 
 Purpose:
 - Used by the player to harvest plants
