@@ -15,6 +15,6 @@ The implementation is centred in `GameTime`, `GameTimeDisplay` and `TimeControll
 ### Display
 rer
 ### Implementation
-re
+The logic of the time-system revolves around the `GameTime` and `TimeController` classes and follows an observer design pattern. 
 
 ##  Future Development
