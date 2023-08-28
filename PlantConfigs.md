@@ -1,5 +1,5 @@
 # PlantConfigs.java - Wiki Page
-Welcome to the documentation page for the PlantConfigs.java file in our GitHub project! This file is a part of our game's entity configuration system and is responsible for defining various plant configurations that are used by the PlantFactory.
+Welcome to the documentation page for the PlantConfigs.java file in our project! This file is a part of our game's entity configuration system and is responsible for defining various plant configurations that are used by the PlantFactory.
 
 # Table of Contents
 * Introduction
