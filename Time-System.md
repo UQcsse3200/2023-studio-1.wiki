@@ -4,9 +4,8 @@ This implementation of the time system provides working in-game time, where each
 
 # Display
 ## UI Design
-(include image of frame, a few indicators for hours to show the change, and then an image of everything together)
 The game time display is composed of three objects, which are a clock frame, a planet image, and a text label with the time.
-### Clock frame
+### Clock Frame
 The clock frame appears at the back, and the planet and text are overlayed on top of it.
 
 ![clock_frame](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/2b64b828-5e57-4d96-86a9-2c175c69ae39)
