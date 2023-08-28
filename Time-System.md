@@ -38,13 +38,13 @@ The `pause()` and `unpause()` function will allow for support for a pause menu, 
 `ServiceLocator.getTimeSource().getTimeController()`
 
 ### Register, Remove and Update Entities
-* `ServiceLocator.getTimeSource().getTimeController().register('Entity')
-* `ServiceLocator.getTimeSource().getTimeController().remove('Entity')
-* `ServiceLocator.getTimeSource().getTimeController().update()
+* `ServiceLocator.getTimeSource().getTimeController().register('Entity')`
+* `ServiceLocator.getTimeSource().getTimeController().remove('Entity')`
+* `ServiceLocator.getTimeSource().getTimeController().update()`
 
 ### Get Time, ActiveTime
-* `ServiceLocator.getTimeSource().getTime() - time since the start of the game including paused periods
-* `ServiceLocator.getTimeSource().getActiveTime() - time since the start of the game including paused periods
+* `ServiceLocator.getTimeSource().getTime()` - time since the start of the game including paused periods
+* `ServiceLocator.getTimeSource().getActiveTime()` - time since the start of the game excluding paused periods
 
 # Future Development
 A `setTime()` function is currently is works to assist in debugging and testing
