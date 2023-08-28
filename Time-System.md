@@ -13,8 +13,8 @@ This implementation of the time system provides working in-game time, where each
 The functionality is centred in `GameTime`, `GameTimeDisplay` and `TimeController` within `services`
 
 ## Implementation
-The `TimeController` class serves as the control centre for all things that are dependent on the time. It is initialised in the constructor for `GameTime` and is stored within the current instance of GameTime, so when a new `GameTime` service is created, a new `TimeController` service will be created as well. This ensures that each new game will have its own `TimeController`.
+The `TimeController` class serves as the control centre for all things that are dependent on the time. It is initialised in the constructor for `GameTime` and is stored within the current instance of GameTime, so when a new `GameTime` service is created at the start of a new game, a `TimeController` service will be created automatically. This ensures that each new game will have its own `TimeController`. 
 
-It follows an observer design pattern, where `TimeController` is the observable sending updates to the observers that are registered within the class.
+It follows an observer design pattern, where `TimeController` is the observable sending updates to the observers that are registered within the class. The class contains a private variable `List<Entity> entities`, which can be any form of entity such as a plant and can be registered or removed from the TimeController class.
 
 #Future Development
