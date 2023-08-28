@@ -1,0 +1,47 @@
+Welcome to the documentation page for the PlantComponent.java file for the project. This file is a core component of our game's plant system, responsible for managing various aspects of plants within the game.
+
+# Table of Contents
+* Introduction
+* Class Overview
+* Usage
+* Attributes and Methods
+
+## Introduction
+The PlantComponent.java file is a fundamental building block of our game's plant mechanics. It encapsulates the essential functionalities and properties of individual plants, including health, age, growth stages, and more. By utilizing this class, we create a flexible and organized structure for managing diverse plant types within the game.
+
+## Class Overview
+The **PlantComponent** class is derived from the base **Component** class, which is a common pattern in our game's entity framework. This class serves as the backbone for all plant-related operations and data management. It encompasses attributes that define the plant's health, type, age, and growth stages, among others.
+
+## Usage
+To incorporate the PlantComponent class into your game's plant system, follow these steps:
+
+**1. Import the necessary classes**
+``` Java
+import com.csse3200.game.components.plants.PlantComponent;
+```
+**2. Instantiate the PlantComponent class and configure it with relevant parameters**
+``` Java
+PlantComponent plant = new PlantComponent(health, name, plantType, plantDescription,
+                                          idealWaterLevel, adultLifeSpan, maxHealth);
+//It is not necessary to initiate all the parameter and they can be left blank as well
+```
+
+**3. Utilize the various methods provided by the PlantComponent class**
+
+## Attributes and Methods
+The PlantComponent class includes the following attributes and methods:
+
+* plantHealth: The current health of the plant.
+* maxHealth: The maximum health the plant can reach.
+* plantName: The user-facing name of the plant.
+* plantType: The type of the plant (e.g., food, health, defense).
+* plantDescription: A user-facing description of the plant.
+* plantAge: The age of the plant in days.
+* decay: A boolean indicating whether the plant is decaying.
+* idealWaterLevel: The ideal water level for the plant's growth.
+* currentAge: The current age of the plant.
+* growthStage: The current growth stage of the plant.
+* adultLifeSpan: The duration a crop plant lives before starting to decay from old age.
+* cropTile: The associated CropTileComponent where the plant is planted.
+
+For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
