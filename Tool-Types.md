@@ -1,5 +1,5 @@
 ## Shovel
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/wiki/Shovel-export.png" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Shovel-export.png" width="100" />
 
 Purpose:
 - Used by the player to move soil game tiles around
@@ -9,7 +9,7 @@ Usage:
 
 
 ## Hoe
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/wiki/Hoe-export.png" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Hoe-export.png" width="100" />
 
 Purpose:
 - Used by the player to prepare the soil for planting
@@ -19,7 +19,7 @@ Usage:
 - The soil will change colour to indicate it has been prepped
 
 ## Watering Can
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/wiki/Watering_Can-export.png" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Watering_Can-export.png" width="100" />
 
 Purpose:
 - Used by the player to water the plants
@@ -29,7 +29,7 @@ Usage:
 - Press the action key next to the desired plant
 
 ## Scythe
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/wiki/scythe-export.png" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe-export.png" width="100" />
 
 Purpose:
 - Used by the player to harvest plants
