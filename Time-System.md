@@ -4,9 +4,9 @@ This implementation of the time system provides working in-game time, where each
 
 ## Display
 ### UI Design
+### Implementation
 ### Inspirations
 (jsut atlk about pixel art theme or something lmao)
-### Implementation
 
 ##  Functionality 
 
