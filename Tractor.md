@@ -4,10 +4,13 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map.
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/c331fa5d-71b8-4073-9a91-3564f5c69b09)
 
 
-# Traktor™
 
 ## Keybinds
-* WASD - To move the tractor (when the player is in the tractor).
+* W - Traverse up (North)
+* A - Traverse left (West)
+* S - Traverse down (South)
+* D - Traverse right (East)
+
 * F - To get in / out of the tractor (To enter the tractor you need to be within 5 units of the tractor
 * Spacebar - to honk 
 * 1 - Normal mode (Does not interact with any tools)   //TO BE IMPLEMENTED
