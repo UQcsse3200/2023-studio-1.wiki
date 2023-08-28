@@ -24,11 +24,16 @@ The planet image and the time label correspond to the same game time, so only va
 ## Implementation
 The `GameTimeDisplay` class serves as the UI creator for the game time display on the main game screen. It relies on an instance from the `TimeController` class to update the display, which provides a time that the display should be updated to. 
 A `Group` is used to store the clock frame image and the planet image, which overlap perfectly when added to it. Depending on the number of digits of the time we want (i.e. 1 am vs 11 am), an offset is introduced to keep the text centred in the the bottom of the frame. This position is set relative to the coordinates of the clock image, to ensure that the text will be correctly located. This `Group` containing all of the images and text is then added to a `Table`, which is set for the top left corner and then added to the `Stage`.
-(how UI is constructed, frame stacked with indicator etc)"
-(uml diagram would be nice)
-(how animation works)
+
+## UML Diagram
+The UML diagram shows the interactions between `GameTime`, `GameTimeDisplay` and `TimeController`.
+
+![Sprint 1 Stuff](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/175233ff-f490-4b5a-a92a-288576b699f7)
+
+
+
 ## Inspirations
-The images were chosen to look similar to the rest of the game and the colour palette was complementary to the other aspects of the game. The simple design is representative of the lowly beginning of a farming simulation.
+The images were chosen to look similar to the rest of the game and the colour palette was complementary to the other aspects of the game. The simple design with the wooden clock frame is representative of the lowly beginning of a farming simulation.
 
 #  Functionality 
 
