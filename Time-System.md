@@ -35,7 +35,7 @@ The `pause()` and `unpause()` function will allow for support for a pause menu, 
 
 ## How To Use 
 ### Access The Time Controller
-`ServiceLocator.getTimeSource().getTimeController()`
+* `ServiceLocator.getTimeSource().getTimeController()`
 
 ### Register, Remove and Update Entities
 * `ServiceLocator.getTimeSource().getTimeController().register('Entity')`
