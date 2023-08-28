@@ -25,3 +25,8 @@ animator.startAnimation("walk");
 animator.startAnimation("jump");
 animator.stopAnimation();
 ```
+## Scaling Animations
+The `AnimationRenderComponent` can be initialised with a `scaleFactor` to scale each frame of the animation. This is useful to prevent warping when an animation contains inconsistent frame sizes.
+```java
+AnimationRenderComponent animator = new AnimationRenderComponent("player.atlas", 16f);
+```
