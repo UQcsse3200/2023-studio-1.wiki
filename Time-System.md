@@ -22,6 +22,8 @@ It follows an observer design pattern, where `TimeController` is the observable 
 
 `TimeController` also contains functions to improve ease of use for dependent classes. Since `GameTime` returns the time in **milliseconds**, `getTimeInSeconds()` returns the time in seconds to make it easier to understand. Functions `getTimeOfDay()` returns the current time of the day in milliseconds and `getHour()` returns the current hour as an integer.
 
+# Future Development
+A `setTime()' function is currently is works to assist in debugging and testing
 
 
 
