@@ -24,7 +24,13 @@ It follows an observer design pattern, where `TimeController` is the observable 
 `TimeController` also contains functions to improve ease of use for dependent classes. Since `GameTime` returns the time in **milliseconds**, `getTimeInSeconds()` returns the time in seconds to make it easier to understand. Functions `getTimeOfDay()` returns the current time of the day in milliseconds and `getHour()` returns the current hour as an integer.
 
 ### UpdateDisplay() Logic
-`UpdateDisplay()` calculates the current hour of the game, then calls `timeDisplay.update(hour)` with the hour that was just caluculated. This lets `GameTimeDisplay` know to update the text to the current hour and update the day-night indicator to the image for the given hour.
+`UpdateDisplay()` calculates the current hour of the game, then calls `timeDisplay.update(hour)` with the hour that was just caluculated. This lets `GameTimeDisplay` know to update the text to the current hour and update the day-night indicator to the image for the given hour. The current hour is calulated by:
+
+`int timeInDay = (int) timeSource.getActiveTime() % 720000` - this gets the current time of the day in milliseconds by using the modulus function. It divides it by 720000 as thats how many milliseconds are in 12 minutes which is the length of a day in the game. The remainder from the modulus operation is the current time of the day.
+
+`this.hour = (int) Math.floor(timeInDay / 30000)` - this then gets the current hour of the day as an integer, by dividing by 30000 which is 30 seconds or 1 hour in game. This value is floored as we are only interested in the hour.
+
+### Pause() Logic
 
 # Future Development
 A `setTime()` function is currently is works to assist in debugging and testing
