@@ -5,6 +5,29 @@ This implementation of the time system provides working in-game time, where each
 # Display
 ## UI Design
 (include image of frame, a few indicators for hours to show the change, and then an image of everything together)
+The game time display is composed of three objects, which are a clock frame, a planet image, and a text label with the time.
+### Clock frame
+The clock frame appears at the back, and the planet and text are overlayed on top of it.
+
+![clock_frame](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/2b64b828-5e57-4d96-86a9-2c175c69ae39)
+
+### Planet Image
+There are 24 planet images for the time, each representing a distinct hour of the day. These are cycled through dynamically depending on the current time, and change slightly from the previous one. A few images are selected to demonstrate the differences.
+
+![indicator_0](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/4bc389e9-ea31-4a1e-814a-684ef239541c)
+![indicator_12](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/85d089e6-459f-43f0-ad3b-2d4d40314f32)
+![indicator_7](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/6c9745bb-863a-4878-b500-816a4b2d84da)
+![indicator_20](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/f04ac9d5-207d-418d-be30-4e85343e35b7)
+
+### Time Display
+The planet image and the time label correspond to the same game time, so only valid combinations get displayed. A complete image is shown in the top left corner of the main game screen.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/772b4dfb-6d43-4318-87b9-2ac7fc87097a)
+
+
+
+
+ 
 ## Implementation
 (how UI is constructed, frame stacked with indicator etc)"
 (uml diagram would be nice)
