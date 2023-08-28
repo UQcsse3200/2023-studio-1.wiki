@@ -7,7 +7,7 @@ All art below was made by Team 1, all views (left, right and back) were also mad
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel.gif" width="100" />
 
 Purpose:
-- Used by the player to move soil game tiles around
+- Used by the player to undo actions done on the ground, i.e. remove the hoed ground or remove a plant
 
 Usage:
 - While holding the shovel, press the action key next to the soil tile to "dig" it up
