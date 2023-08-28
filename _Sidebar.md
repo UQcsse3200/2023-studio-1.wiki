@@ -6,11 +6,13 @@
 
 [Art Guidelines](Art-Guidelines)
 
+[Storyline](Storyline)
+
+[Player Design and Animation](Player-Design-And-Animation)
+
 [Art Influences](Art-Influences)
 
 [Audio Influences](Audio-Influences)
-
-[Storyline](Storyline)
 
 ## Game Features
 [Animals](Animals)
