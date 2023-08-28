@@ -6,15 +6,22 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 
 At the core of the inventory lies an ensemble of compelling features. Our hotbar selection mechanism grants players swift access to their most crucial tools and items using efficient hotkeys, enabling them to respond promptly to changing situations. Additionally, the inventory system embraces the idea of item stacking, allowing players to efficiently manage and conserve space by stacking multiple identical items within a single inventory slot. This feature enhances player engagement and streamlines inventory management. Moreover, the inventory can house a diverse array of item types, ranging from indispensable tools to precious crops and enigmatic alien flora, thereby creating a multifaceted gameplay experience. The system's versatility extends to item interactions, enabling players to deploy items, equip gear, consume resources, and strategically drop items, fostering dynamic decision-making within the game's ecosystem. Furthermore, the ability to sort and rearrange items in the inventory fosters a sense of organization and empowers players to tailor their inventory layout to their individual preferences. Lastly, crafting and combining mechanics intertwine seamlessly with the inventory, unlocking a realm of possibilities for players to experiment, create, and discover new synergies.
 
-- add the UML diagrams for how the inventory component and UI and keyboard inputs interact here is example syntax to place it here after added to assets("![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/b84e1b92-2206-4b67-ba2d-5dcb2f846061"))
 
 # UI Design Inspirations
 
+## Inventory UI 
+![Alt Text](URL)
+
+## Toolbar UI
+![Alt Text](URL)
+
 Our inventory's user interface (UI) design derives inspiration from minimalist aesthetics that underscore clarity and user-friendliness. Embracing the power of iconography, the UI employs a visually appealing array of icons to represent items, creating an intuitive visual language that enhances the player experience. To ensure immediate accessibility, the hotbar finds prominence through its strategic placement at the bottom or top of the screen, allowing players to swiftly discern and select desired items. A key element of the UI's design is the implementation of tooltips, offering players insightful information about an item upon hovering over it, creating an immersive and informed interaction. The inventory adopts a grid-based layout reminiscent of iconic games like Minecraft, where players can visualize and interact with their collection of items in an organized and structured manner.
 
-- Add the examples from minecraft and stardew valley for toolbar and inventory
+## Minecraft Inventory
+![Alt Text](URL)
 
-- Add our current designs for toolbar and inventory 
+## Star Dew Valley Inventory
+![Alt Text](URL)
 
 # Examples and Use Cases
 
