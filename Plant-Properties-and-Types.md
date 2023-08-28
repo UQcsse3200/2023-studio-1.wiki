@@ -40,6 +40,21 @@ When a grown plant is harvested it will drop items a player can add to their inv
 ## Adult Lifespan
 An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
 
+# How To Use
+
+## Instantiation
+
+New plants are created using the `PlantFactory`. Each factory method accepts a reference to the `CropTileComponent` that the plant is being planted on and returns a new plant entity. The `CropTileComponent` is required to be attached to an entity, since the factory method handles positioning the plant at the position of the crop tile entity. The plant entity returned by the factory needs to be registered to the entity service by the caller.
+
+## Interaction
+
+Plant entities (which have an attached `PlantComponent`) listen out for events triggered on the entity. Plant entities have a sensor collider component so that any object (such as a player or animal) wanting to interact with the plant can acquire a reference to the plant entity.
+
+Plants will listen out for three events:
+* `"harvest"` - Triggers harvesting of the plant (not yet implemented).
+* `"destroyPlant"` - Tells the plant to destroy itself. The plant will handle informing the `CropTileComponent` it is planted on that it has been destroyed.
+* `"attack"` - Applies damage to the plant. When triggered, expects an integer value containing how much damage to apply.
+
 # Plant Types
 
 
