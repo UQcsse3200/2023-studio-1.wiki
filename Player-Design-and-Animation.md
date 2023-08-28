@@ -4,6 +4,7 @@ The player's design is simple and gender-neutral, using a mostly purple colour s
 ## Design
 ### Draft
 The draft of the player was heavily influenced by Stardew Valley player character designs, and featured a tinted face shield that was later changed to clear for clarity.
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/ca6bee86-13df-465e-abe6-b76c02d8ca7d)
 
 ### Final
