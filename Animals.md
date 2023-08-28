@@ -15,7 +15,7 @@ Running Away is a behaviour in which the animal actively moves away from a playe
 Interested is a behaviour in which the animal is curious about the player or more specifically, the item they are holding. Players may use certain items to cause animals to approach them.
 
 ### Following player
-The behaviour entails the animal following the player if the player is within a specified distance and not obstructed. The animal will stop following and being wandering around the player once they reach a certain distance.
+The behaviour entails the animal following the player if the player is within a specified distance and not obstructed. The animal will stop following and begin wandering about the player once they reach a certain distance as to not crowd the player.
 
 ### Panic
 An animal enters a state of panic when they take damage. Animals run erratically for a certain duration and afterwards, they calm down and return to their default behaviour.
