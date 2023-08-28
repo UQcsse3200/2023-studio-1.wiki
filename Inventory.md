@@ -20,7 +20,7 @@ Our inventory's user interface (UI) design derives inspiration from minimalist a
 
 
 # Current User Interface 
-As seen below the current design for the inventory user interface implements individual inventory and toolbar components.  Building upon the inspirations discussed above in other similar games.  We have gone for a simple styling that blends in well with the overall style and feel of the faming simulation game.  
+As seen below the current design for the inventory user interface implements individual inventory and toolbar components.  Building upon the inspirations discussed above in other similar games.  We have gone for a simple styling that blends in well with the overall style and feel of the faming simulation games overall design.  The inventory shows the players available item slots (up to 30 items), this is toogleable from the game screen.  The toolbar on the other hand will be always visible from the main game screen allowing the player to use their hotkeys to quickly switch between different items.  
 
 **Inventory UI** 
 
