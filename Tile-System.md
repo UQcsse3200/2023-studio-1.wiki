@@ -15,8 +15,6 @@ Some entities that the player creates or modifies will be arranged in a tesselat
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tile-system/UML%20CropTileFactory.png">
 
 ## Process Flow
-
-## Process Flow
 ### Terrain Entities
 Certain entities, such as trees, boulders, plots of land meant for planting crops, etc, are unmoving in the scene, while other entities, such as the player or npcs, are able to move freely through the game area. To simplify the farming and building processes, the placement of unmoving entities are bound to one or more square ‘cells’ within the terrain (these entities will be referred to as ‘terrain entities’).
 
