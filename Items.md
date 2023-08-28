@@ -9,11 +9,11 @@ To make items using the ECS approach, components are added to the entity. This m
 ### Example - Hoe
 
 In the itemFactory.java a base item is shown below. With the default components added shown in green.
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/4c255193-2ac2-42c9-a74b-8cbdf2156112)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/a051d638-d53f-4327-b555-57f893beaa52)
 
 To extend this base item into a hoe, we need to add the relevant components to this Entity to make it a hoe. For example a hoe would have the following  added components.
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/b84e1b92-2206-4b67-ba2d-5dcb2f846061)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/11ea8f6e-3d21-4140-ad30-50b9c8222da3)
 
 
 ## Summary
