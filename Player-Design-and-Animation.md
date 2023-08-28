@@ -8,7 +8,7 @@ The draft of the player was heavily influenced by Stardew Valley player characte
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/ca6bee86-13df-465e-abe6-b76c02d8ca7d)
 
 ### Final
-The final player design includes all 4 directions, and is much more detailed - aligning with the art guidelines. Their stance is also more relaxed, and the design is much more vibrant.
+The final player design includes all 4 directions, and is much more detailed - aligning with the [art guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines). Their stance is also more relaxed, and the design is much more vibrant.
 
 ![player_4directions](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/239cd104-a738-44a1-aa9e-2570a7500871)
 <img width="362" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/127298669/91ab9c9e-a077-4c71-b5e3-23469757e001">
@@ -16,7 +16,7 @@ The final player design includes all 4 directions, and is much more detailed - a
 
 ## Animation
 Player animation is crucial as it reveals extra information about the player and their environment. How the player character acts can tell players about their personality, strengths, weaknesses and abilities. It can also convey their feelings about the environment and how the environment affects them.
-For example, the idle animations of yawning and dozing off convey that the player character is relaxed - which may mean that they are calm in their environment, or that the player themselves is losing attention. The sweat dripping off the player when they run, and their struggle to use a shovel, also shows that while they may be a competent farmer, they are not very athletic. Animations can also be fun surprises that the player can uncover as they play, and are a crucial part of making the player feel like they have agency.
+For example, the idle animations of yawning and dozing off convey that the player character is relaxed - which may mean that they are calm in their environment, or that the player themselves is losing attention. The sweat dripping off the player when they run, and their struggle to use a shovel ([seen here](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types)), also shows that while they may be a competent farmer, they are not very athletic. Animations can also be fun surprises that the player can uncover as they play, and are a crucial part of making the player feel like they have agency.
 
 ### Movement Animations
 ![player_right_walk](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/17d44602-849c-4525-8045-dd742a04f197)
