@@ -28,17 +28,16 @@ Developers can utilize these pre-defined configurations as templates when creati
 ## Usage
 To use the PlantConfigs class and its associated configurations, follow these steps:
 
-### 1. Import the necessary classes:
-<details>
-
+**1. Import the necessary classes:**
+``` Java
 import com.csse3200.game.entities.configs.plants.PlantConfigs;
 
 import com.csse3200.game.entities.configs.plants.BasePlantConfig;
 
-</details>
+```
 
-### 2. Access the individual plant configurations as needed:
-<details>
+**2. Access the individual plant configurations as needed:**
+``` Java
 
 BasePlantConfig cosmicCobConfig = PlantConfigs.cosmicCob;
 
@@ -46,4 +45,4 @@ BasePlantConfig aloeVeraConfig = PlantConfigs.aloeVera;
 
 // ... and so on
 
-</details>
+```
