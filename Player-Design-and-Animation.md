@@ -1,24 +1,26 @@
-A player character with an engaging design is a key way for players to connect with the environment and the game's goals.
+A player character with an engaging design is a vital part in allowing players to connect with the game's environment and objectives, as well as conveying a lot about the overall mood and feel of the game. 
 
-The player's design is simple and gender-neutral, using a mostly purple colour scheme with some pinks and browns.
+The player's design is relatively simple and gender-neutral, using a mostly purple colour scheme with some pinks and browns.
 ## Design
 ### Draft
-The draft of the player was heavily influenced by Stardew Valley player character designs, and featured a tinted face shield that was later changed to clear for clarity.
+The draft of the player was heavily influenced by Stardew Valley player character designs, and featured a tinted face shield that was later changed to transparent for clarity.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/ca6bee86-13df-465e-abe6-b76c02d8ca7d)
 
 ### Final
-The final player design includes all 4 directions, and is much more detailed - aligning with the [art guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines). Their stance is also more relaxed, and the design is much more vibrant.
+The final player design includes views in all 4 directions, and is much more detailed - aligning with the [art guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines). In comparison, their stance is also more relaxed, and the design is much more vibrant - noting the addition of a small sprout design on the back of the helmet which ties in nicely with the farming motif of the game. 
 
 ![player_4directions](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/239cd104-a738-44a1-aa9e-2570a7500871)
 <img width="362" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/127298669/91ab9c9e-a077-4c71-b5e3-23469757e001">
 
 
 ## Animation
-Player animation is crucial as it reveals extra information about the player and their environment. How the player character acts can tell players about their personality, strengths, weaknesses and abilities. It can also convey their feelings about the environment and how the environment affects them.
-For example, the idle animations of yawning and dozing off convey that the player character is relaxed - which may mean that they are calm in their environment, or that the player themselves is losing attention. The sweat dripping off the player when they run, and their struggle to use a shovel ([seen here](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types)), also shows that while they may be a competent farmer, they are not very athletic. Animations can also be fun surprises that the player can uncover as they play, and are a crucial part of making the player feel like they have agency.
+Player animation is crucial as it can reveal extra information about the player and their environment. How the player character acts can tell players about their personality, strengths, weaknesses and abilities. It can also convey their feelings about the environment and how the environment affects them.
+For example, the idle animations of yawning and dozing off convey that the player character is in a relaxed and carefree mood - which may mean that they feel calm and safe in their environment, or that the player themselves is losing attention. The sweat dripping off the player when they run, and their struggle to use a shovel ([tool animations can be seen here](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types)), also shows that while they may be a competent farmer, they are not very athletic. Animations can also be fun surprises that the player can uncover as they play, and are a crucial part of making the player feel like they have agency.
 
 ### Movement Animations
+The player is able to both walk and run in any direction, although the core animation set only features 4 directional animation for simplicity. 
+
 ![player_right_walk](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/17d44602-849c-4525-8045-dd742a04f197)
 ![player_back_walk](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/2bdbf993-9aeb-40fd-b798-da12775e4e34)
 ![player_front_walk](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/49ff1fee-1b48-42fa-b9f1-94a51ab71bd6)
@@ -31,6 +33,11 @@ For example, the idle animations of yawning and dozing off convey that the playe
 ![player_front_run](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/7598d535-7833-4495-a1fc-cfb17c7828cb)
 
 ### Idle Animations
+If the player stops moving for some time, one of the idle animations will play. These are all rather calm and relaxed actions, signifying the relatively stress free experience the game aims to provide. 
+- Blinking
+- Yawning
+- Dozing off
+
 ![player_left_blink](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/be22ca56-942f-4c98-a1a0-6f954c6605d3)
 ![player_right_blink](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/2427436e-2ee3-4427-8bea-2b5d67658e70)
 ![player_yawn_back](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/625cb066-5ced-4fb5-9e87-d01dcfc39bd3)
@@ -48,6 +55,8 @@ For example, the idle animations of yawning and dozing off convey that the playe
 ![player_dozing_off_back](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/f08fe964-66cd-4ac2-940a-dc7b39cde224)
 
 ### Interact Animations
+The player is also able to interact with objects and entities in the game world to achieve certain tasks or goals. 
+
 ![interact_animation_back](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/1d304695-4971-4b38-ac55-de74b6876c59)
 ![interact_animation_front](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/cc9e1adc-8784-486b-aab7-b3e3209c4169)
 ![interact_animation_left](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/1ab93c23-bf8b-48d9-ab6f-414a298e06c5)
