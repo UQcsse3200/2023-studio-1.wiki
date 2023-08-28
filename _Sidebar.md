@@ -47,6 +47,7 @@
   * [Entities](Entities)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
+  * [Plant Configs](PlantConfigs)
   * [Events](Event-System)
 </details>
 
