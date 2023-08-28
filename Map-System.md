@@ -1,4 +1,5 @@
-Information about map entity to go here
+##  `GameMap`
+
 
 ##  `TerrainTile`
 
