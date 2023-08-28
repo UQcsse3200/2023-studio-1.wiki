@@ -2,7 +2,7 @@ The time system serves as an integral part of _Gardens of the Galaxy_, providing
 
 ##  Design Requirements
 
-##  UI Design
+##  UI
 ### Design
 ### Previous Iterations
 
