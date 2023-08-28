@@ -35,6 +35,9 @@ These are the following commands that are available in the game.
 | Game Command           | Description                                               | Parameters                      |
 | ---------------------- | --------------------------------------------------------- | ------------------------------- |
 | `setTime <time>` | This command will set the game time to the specified time |<ul> <li>`time`:game time (0-23)</li></ul>|
+| `addItem <itemName>` | This command adds an item to the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> [See here](#Add Item)|
+
+### Add Item
 
 
 
