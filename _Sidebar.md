@@ -46,6 +46,7 @@
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Components](Components)
+  * [Plant Components](Plant-Component)
   * [Configuring Entities](Configuring-Entities)
   * [Plant Configs](PlantConfigs)
   * [Events](Event-System)
