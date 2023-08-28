@@ -31,7 +31,9 @@ It follows an observer design pattern, where `TimeController` is the observable 
 `this.hour = (int) Math.floor(timeInDay / 30000)` - this then gets the current hour of the day as an integer, by dividing by 30000 which is 30 seconds or 1 hour in game. This value is floored as we are only interested in the hour.
 
 ### Pause() Logic
-The `pause()` and `unpause()` function will allow for support for a pause menu, as well as assist in debugging and testing. Each time the game is paused, the time that the game is paused is recorded `this.pausedAt = timeSource.getTime()` and the Boolean `paused` is set to true. When the game is unpaused the difference between the current time and the time that the game was paused at is calculated `timeSource.addPauseOffset(**timeSource.getTimeSince(this.pausedAt)**)`. This duration is added to the variable `pausedTime` in `GameTime,` and then the total real time in game can be accessed by `getActiveTime()` which returns `TimeUtils.timeSinceMillis(startTime) - pausedTime'
+The `pause()` and `unpause()` function will allow for support for a pause menu, as well as assist in debugging and testing. Each time the game is paused, the timestamp is recorded `this.pausedAt = timeSource.getTime()` and the Boolean `paused` is set to true. When the game is unpaused the difference between the current time and the time that the game was paused at is calculated `timeSource.addPauseOffset(**timeSource.getTimeSince(this.pausedAt)**)`. This duration is added to the variable `pausedTime` in `GameTime,` and then the total real time in game can be accessed by `getActiveTime()` which returns `TimeUtils.timeSinceMillis(startTime) - pausedTime'.
+
+## How To Use 
 
 # Future Development
 A `setTime()` function is currently is works to assist in debugging and testing
