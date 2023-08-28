@@ -60,7 +60,7 @@ Usage:
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe.gif" width="100" />
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe1gif" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe1.gif" width="100" />
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe2.gif" width="100" />
 
