@@ -35,7 +35,8 @@ These are the following commands that are available in the game.
 | Game Command           | Description                                               | Parameters                      |
 | ---------------------- | --------------------------------------------------------- | ------------------------------- |
 | `setTime <time>` | This command will set the game time to the specified time |<ul> <li>`time`:game time (0-23)</li></ul>|
-| `addItem <itemName>` | This command adds an item to the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> [See here](#Add-Item)|
+| `addItem <itemName>` | This command adds an item to the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> See [here](#Add-Item)|
+| `spawn <entity> <x> <y>` | This command will spawn a living entity at a given position | <ul><li>`entity`: name of the entity to be spawn See [here](#Spawn)</li><li>`x` and `y`: optional position argument</li></ul>
 
 ### Add Item
 
@@ -45,6 +46,16 @@ The current implementation of the `addItem` command only adds player tools to th
 * `shovel` - Shovel
 * `can` - Watering Can
 * `scythe` - Scythe
+
+### Spawn
+
+The current implementation of the `spawn` command only spawns in two animals. More information on these can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals). Possible values for the `entity` parameter are as follows:
+
+* `cow` - Cow
+* `chicken` - Chicken
+
+
+The `x` and `y` parameters specify where to spawn the entity. If they are not provided, the entity will spawn on the player.
 
 
 
