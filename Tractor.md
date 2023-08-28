@@ -18,7 +18,10 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map.
 * 3 - Tilling mode (Tills the ground in a 3x1 from the back of the tractor) //TO BE IMPLEMENTED
 
 ## Programming Decisions
-Used an ECS approach that works in a way similar to the player entity, having components that handle actions, animations and inputs.
+
+The programming decisions made in implementing the tractor entity reflect an organised and thoughtful approach. By adhering to the ECS model, the codebase gains modularity and maintainability. The tractor is an entity composed of various distinct components. This separation facilitates easier debugging and expansion of functionalities. The codebase for tractor can be found in the tractorFactory.java. 
+
 
 ## Design Decisions
-Ensure the tractor conforms with  the design committee guidelines whilst enhancing the visual appeal of the game
+
+By integrating the tractor animations and appearance within the guidelines, the design maintains its integrity while ensuring a visually appealing experience. Additionally, the player-tractor interaction mechanisms, such as the ability to enter and control the tractor, align with intuitive gameplay and furthers the immersion of the user. 
