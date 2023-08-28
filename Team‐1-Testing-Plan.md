@@ -9,4 +9,4 @@ This wiki page outlines the testing procedures followed by team 1 in order to wr
 3. Create a PR for major changes to the team's feature branch. With at least 2 additional reviewers, it is less likely any bugs or code quality issues will be merged in undetected.
 
 ## Summary
-While there are a few instances that Step 1 cannot be completed, continuing with steps 2 and 3 ensure the team maintains a high code quality.
+While there are a few instances that step 1 cannot be completed, continuing with steps 2 and 3 ensure the team maintains a high code quality.
