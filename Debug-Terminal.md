@@ -39,6 +39,13 @@ These are the following commands that are available in the game.
 
 ### Add Item
 
+The current implementation of the `addItem` command only adds player tools to their inventory. More information on these can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types). The `itemName` parameter and their associated tools are as follows:
+
+* `hoe` - Hoe
+* `shovel` - Shovel
+* `can` - Watering Can
+* `scythe` - Scythe
+
 
 
 
