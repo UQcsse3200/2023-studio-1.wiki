@@ -18,6 +18,10 @@ The functionality is centred in `GameTime`, `GameTimeDisplay` and `TimeControlle
 ## Implementation
 The `TimeController` class serves as the control centre for all things that are dependent on the time. It is initialised in the constructor for `GameTime` and is stored within the current instance of GameTime, so when a new `GameTime` service is created at the start of a new game, a `TimeController` service will be created automatically. This ensures that each new game will have its own `TimeController`. 
 
-It follows an observer design pattern, where `TimeController` is the observable sending updates to the observers that are registered within the class. The class contains a private variable `List<Entity> entities`, which can be any form of entity such as a plant and can be registered or removed from the TimeController class. It also contains another observer `GameTimeDisplay timeDisplay` which is registered automatically and these observers will receive updates from `TimeController`; `update()` for entities and `updateDisplay()' for the UI display.
+It follows an observer design pattern, where `TimeController` is the observable sending updates to the observers that are registered within the class. The class contains a private variable `List<Entity> entities`, which can be any form of entity such as a plant and can be registered or removed from the TimeController class. It also contains another observer `GameTimeDisplay timeDisplay` which is registered automatically and these observers will receive updates from `TimeController`; `update()` for entities and `updateDisplay()` for the UI display.
+
+`TimeController` also contains functions to improve ease of use for dependent classes. Since `GameTime` returns the time in **milliseconds**, `getTimeInSeconds()` returns the time in seconds to make it easier to understand. Functions `getTimeOfDay()` returns the current time of the day in milliseconds and `getHour()` returns the current hour as an integer.
+
+
 
 
