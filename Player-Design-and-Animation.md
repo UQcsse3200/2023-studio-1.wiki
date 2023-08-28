@@ -9,6 +9,7 @@ The draft of the player was heavily influenced by Stardew Valley player characte
 
 ### Final
 The final player design includes all 4 directions, and is much more detailed - aligning with the art guidelines. Their stance is also more relaxed, and the design is much more vibrant.
+<img width="362" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/127298669/91ab9c9e-a077-4c71-b5e3-23469757e001">
 ![player_4directions](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3eed41b8-39f9-4eda-8e98-7c0e005f7df3)
 
 
