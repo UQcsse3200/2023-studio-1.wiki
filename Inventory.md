@@ -18,7 +18,7 @@ At the core of the inventory lies an ensemble of compelling features. Our hotbar
 Our inventory's user interface (UI) design derives inspiration from minimalist aesthetics that underscore clarity and user-friendliness. Embracing the power of iconography, the UI employs a visually appealing array of icons to represent items, creating an intuitive visual language that enhances the player experience. To ensure immediate accessibility, the hotbar finds prominence through its strategic placement at the bottom or top of the screen, allowing players to swiftly discern and select desired items. A key element of the UI's design is the implementation of tooltips, offering players insightful information about an item upon hovering over it, creating an immersive and informed interaction. The inventory adopts a grid-based layout reminiscent of iconic games like Minecraft, where players can visualize and interact with their collection of items in an organized and structured manner.
 
 ## Minecraft Inventory
-![Alt Text](URL)
+![Alt Text](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Minecraft.jpg)
 
 ## Star Dew Valley Inventory
 ![Alt Text](URL)
