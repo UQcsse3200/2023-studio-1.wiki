@@ -1,7 +1,7 @@
 The `PlayerAnimationController` class is used to handle listending to events on the player entity and playing the correct animations when an event is triggered. Animations should be added to the `player.atlas` file and registered in the `PlayerFactory`.
 
 # Usage
-Once an animation is added to the `player.atlas` file, it needs to be registered in the `PlayerFactory` `setupPlayerAnimator()` function.
+Once an animation is added to the `player.atlas` file, it needs to be registered in the `PlayerFactory` `setupPlayerAnimator()` function. See [Animations](Animations) for more info on setting up an animation.
 ```
 animator.addAnimation("walk_stop", 0.1f, Animation.PlayMode.LOOP);
 ```
@@ -16,4 +16,7 @@ void animationWalkStop() {
     animator.startAnimation("walk_stop");
 }
 ```
+# Interaction with Other Components
+The animations are triggered primarily as a result of user input. An example of the flow of events when the key "a" is pressed is shown below.
 
+![PlayerAnimationEvents](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/f54234b2-d4e1-4d86-a4a2-00bb9855e4ed)
