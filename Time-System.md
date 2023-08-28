@@ -5,6 +5,9 @@ This implementation of the time system provides working in-game time, where each
 # Display
 ## UI Design
 ## Implementation
+(how UI is constructed, frame stacked with indicator etc)"
+(uml diagram would be nice)
+(how animation works)
 ## Inspirations
 (jsut atlk about pixel art theme or something lmao)
 
@@ -17,4 +20,4 @@ The `TimeController` class serves as the control centre for all things that are 
 
 It follows an observer design pattern, where `TimeController` is the observable sending updates to the observers that are registered within the class. The class contains a private variable `List<Entity> entities`, which can be any form of entity such as a plant and can be registered or removed from the TimeController class. It also contains another observer `GameTimeDisplay timeDisplay` which is registered automatically and these observers will receive updates from `TimeController`; `update()` for entities and `updateDisplay()' for the UI display.
 
-#Future Development
+
