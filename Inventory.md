@@ -10,7 +10,7 @@ At the core of the inventory lies an ensemble of compelling features. Our hotbar
 # UI Design Inspirations
 
 ## Inventory UI 
-![Alt Text](URL)
+![inventory](https://github.com/UQcsse3200/2023-studio-1/assets/140460517/c94d9b79-60ae-41fd-b73c-e201fd955717)
 
 ## Toolbar UI
 ![Alt Text](URL)
