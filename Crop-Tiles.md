@@ -15,6 +15,19 @@ Interaction between the player and the Crop Tiles/Plants is facilitated through 
 To create a Crop Tile, a player will interact with the Map class using some tool. The `createTerrainEntity()` method in the `TerrainCropTileFactory` will then be called to create a Crop Tile at the provided location in the game world.
 ### With Plant System
 Plants and Crop Tiles have various interactions which affect the states of both entities. It was decided that plants would have a reference to the `CropTileComponent` of the Crop Tile on which it is planted. This way, they can access the growth rate of the `CropTileComponent` through `getGrowthRate()`, and `setUnoccupied()` (to notify the `CropTileComponent` that the plant is no longer planted on the crop tile). The `CropTileComponent` has a reference to a plant entity, and only uses it to determine whether it is currently occupied, and to destroy it on the case the `CropTileComponent` hears a “destroy” event while occupied.
+### Sequence Diagrams
+Below are sequence diagrams depicting how interaction with the `CropTileComponent` may occur.
+
+![Destroy Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/1fd0d5a2-9340-42eb-9f6f-315c807e9114)
+
+![Fertilise Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/bb5235a5-45b0-43e8-8e23-0d35347f81cb)
+
+![Harvest Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/591ea6e0-726f-4439-a02b-bebccd26e6b0)
+
+![Plant Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/baae992a-0214-4fd3-9ed5-fec645197791)
+
+![Water Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/83128975-0e37-467e-a4fa-eb5b228925c8)
+
 ## Internal Functionality Details
 ### Growth Rate Calculations
 The `CropTileComponent` provides a `getGrowthRate()` method which can be accessed by plants to affect the rate at which they grow. This method returns a `double` value, where higher values represent quicker growth and a value of 0 indicates no growth is occurring. If a negative growth rate is returned, this indicates the conditions are inhospitable for the plant (the precise value of the growth rate is meaningless if it is negative - `-1` will always be returned if the growth rate is to be negative).
