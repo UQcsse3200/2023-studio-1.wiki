@@ -8,7 +8,7 @@ This implementation of the time system provides a working in-game time, where **
 
 ##  Functionality 
 
-The implementation is centred in `GameTime`, `GameTimeDisplay` and `TimeController` within `Services`
+The implementation is centred in `GameTime`, `GameTimeDisplay` and `TimeController` within `services`
 
 ### Display
 rer
