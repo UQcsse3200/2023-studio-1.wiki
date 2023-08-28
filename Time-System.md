@@ -4,6 +4,7 @@ This implementation of the time system provides working in-game time, where each
 
 # Display
 ## UI Design
+(include image of frame, a few indicators for hours to show the change, and then an image of everything together)
 ## Implementation
 (how UI is constructed, frame stacked with indicator etc)"
 (uml diagram would be nice)
@@ -22,8 +23,11 @@ It follows an observer design pattern, where `TimeController` is the observable 
 
 `TimeController` also contains functions to improve ease of use for dependent classes. Since `GameTime` returns the time in **milliseconds**, `getTimeInSeconds()` returns the time in seconds to make it easier to understand. Functions `getTimeOfDay()` returns the current time of the day in milliseconds and `getHour()` returns the current hour as an integer.
 
+### UpdateDisplay() Logic
+`UpdateDisplay()` calculates the current hour of the game, then calls `timeDisplay.update(hour)` with the hour that was just caluculated. This lets `GameTimeDisplay` know to update the text to the current hour and update the day-night indicator to the image for the given hour.
+
 # Future Development
-A `setTime()' function is currently is works to assist in debugging and testing
+A `setTime()` function is currently is works to assist in debugging and testing
 
 
 
