@@ -1,5 +1,5 @@
 ##  `GameMap`
-
+The 'GameMap' class is used to store and easily access and manage the components related to the game map. The 3 variables it stores are 'TerrainFactory', 'TiledMap', and 'EventHandler' instances.
 
 ##  `TerrainTile`
 
