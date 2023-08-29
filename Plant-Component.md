@@ -45,3 +45,8 @@ The PlantComponent class includes the following attributes and methods:
 * cropTile: The associated CropTileComponent where the plant is planted.
 
 For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
+
+## PlantComponent Test Plan
+* Test all getters and setters
+* Test methods for increasing (or decreasing) plant health
+* Test methods for changing growth level
