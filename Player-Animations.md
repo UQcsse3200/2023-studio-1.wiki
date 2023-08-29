@@ -17,6 +17,9 @@ void animationWalkStop() {
 }
 ```
 # Interaction with Other Components
+A summary of the interactions between components inside a Player entity instance is shown in the class diagram below.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/f10686b1-cc06-4668-a770-181d00c74962)
+
 The animations are triggered primarily as a result of user input. An example of the flow of events when the key "a" is pressed is shown below.
 
 ![PlayerAnimationEvents](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/f54234b2-d4e1-4d86-a4a2-00bb9855e4ed)
