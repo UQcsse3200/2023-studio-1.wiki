@@ -20,6 +20,9 @@ Our inventory's user interface (UI) design derives inspiration from minimalist a
 
 ![star dew inventory](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Stardew.png)
 
+# Prototype User Interface 
+As seen below the current design for the inventory user interface implements individual inventory and toolbar components.  Building upon the inspirations discussed above in other similar games.  We have gone for a simple styling that blends in well with the overall style and feel of the faming simulation games overall design.  The inventory shows the players available item slots (up to 30 items), this is toogleable from the game screen.  The toolbar on the other hand will be always visible from the main game screen allowing the player to use their hotkeys to quickly switch between different items. The design seen below are intended for the polished final product a more basic implementation will be used for the first sprint. 
+
 **Inventory UI Prototype v1** 
 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/assets/140460517/c94d9b79-60ae-41fd-b73c-e201fd955717)
