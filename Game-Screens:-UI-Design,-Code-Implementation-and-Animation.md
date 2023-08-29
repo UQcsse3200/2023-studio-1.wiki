@@ -50,6 +50,86 @@ Finally, the title image is added to the table layout, which is part of the main
 
 Our approach to designing animations was grounded in a philosophy of maintaining a balance between engagement and user-friendliness. The background skins for our main menu, controls, and settings screens were already carefully crafted to be high-contrast and visually appealing. Therefore, we aimed to complement these designs with animations that were subtle yet captivating. For our animations, we decided to incorporate two prominent elements from our game world: a character and a plant. These elements are not only recognizable to players but also provide a connection to the in-game environment. Animating these elements allowed us to infuse life and personality into our user interface. The animations involved simple vertical motion—moving the character and plant up and down at the top of the screen. This motion was synchronized with the title of our game, creating a harmonious visual rhythm. The goal was to make the animations a seamless part of the user interface, evoking a sense of continuity and immersion. User testing and feedback were integral to the animation design process. We conducted usability tests with a diverse group of players to gather insights into their reactions and preferences. The feedback received was overwhelmingly positive, with players expressing appreciation for the subtle animations that added depth to our main menu and screens.
 
+The first frame of the animation: 
 
 ![menu_animations0](https://github.com/UQcsse3200/2023-studio-1/assets/140562296/b96d491a-12df-404d-a59d-a06200ab9534)
 
+## Animation Code Implementation
+
+This subsection of the Wiki discusses the implementation of background animation in the MainMenuScreen and MainMenuDisplay classes of a game. The animation consists of a series of frames that create a dynamic background effect for the main menu. To understand the animation is to understand how these two classes work together.
+
+In the MainMenuScreen class:
+'private static final int frameCount = 71;
+private static final String[] transitionTextures = new String[frameCount];
+private static final String animationPrefix = "images/menu_animations/menu_animations";'
+
+frameCount: This variable represents the total number of frames in your animation. In this case, there are 71 frames.
+transitionTextures: An array of strings is initialized to store the file paths of each animation frame.
+animationPrefix: This string represents the common prefix for the file paths of your animation frames.
+
+`private void loadFrames() {
+    ResourceService resourceService = ServiceLocator.getResourceService();
+    
+    for (int i = 0; i < frameCount; i++) {
+        transitionTextures[i] = animationPrefix + i + ".png";
+    }
+    
+    resourceService.loadTextures(transitionTextures);
+    ServiceLocator.getResourceService().loadAll();
+}`
+
+The loadFrames() method is responsible for dynamically generating the file paths for the animation frames. It constructs the file paths using the animationPrefix and a numeric index. Each frame's file path is added to the transitionTextures array. The loadTextures method from the game's ResourceService is used to load all the animation frames as textures.
+
+In the MainMenuDisplay class:
+
+'private static final float Z_INDEX = 2f;
+public static int frame;
+private Image transitionFrames;
+private long lastFrameTime;
+private int fps = 15;
+private final long frameDuration = (long)(800 / fps);'
+
+frame: This variable keeps track of the current frame of the animation.
+transitionFrames: An Image instance used to display the animation frame.
+lastFrameTime: A timestamp representing the time when the last frame change occurred.
+fps and frameDuration: These variables control the animation speed by specifying frames per second (fps) and frame duration.
+
+'@Override
+public void create() {
+    frame = 1;
+    super.create();
+    addActors();
+}'
+
+The create() method is overridden and initialises the frame variable to 1 (assuming that the animation starts from the first frame) and calls addActors() to set up the main menu display.
+
+'private void addActors() {
+    // ... (code for creating the main menu components)
+
+    if (frame < MainMenuScreen.frameCount) {
+        // Load the current animation frame as an Image
+        transitionFrames = new Image(ServiceLocator.getResourceService()
+            .getAsset(MainMenuScreen.transitionTextures[frame], Texture.class));
+        
+        // Set the dimensions and position of the animation frame
+        transitionFrames.setWidth(Gdx.graphics.getWidth());
+        transitionFrames.setHeight(Gdx.graphics.getHeight() / 2);
+        transitionFrames.setPosition(0, Gdx.graphics.getHeight() / 2 + 15);
+        
+        // Increment the frame counter
+        frame++;
+        
+        // Add the animation frame to the stage
+        stage.addActor(transitionFrames);
+        
+        // Record the current time
+        lastFrameTime = System.currentTimeMillis();
+    } else {
+        // Reset the frame counter to 1 if we've reached the end of the animation
+        frame = 1;
+    }
+    
+    // ... (code for adding other main menu components)
+}'
+
+Within the addActors() method, the current animation frame is loaded as an Image from the resources. The dimensions and position of the animation frame are set to cover the top half of the screen below the static menu. The frame counter is incremented, and the animation frame is added to the stage. A timestamp is recorded to control the frame rate. If the end of the animation is reached, the frame counter is reset to 1, allowing the animation to loop.
