@@ -33,7 +33,7 @@ As seen below the current design for the inventory user interface implements ind
 
 
 # Current User Interface 
-As seen below the current design for the inventory user interface implements individual inventory and toolbar components.  Building upon the inspirations discussed above in other similar games.  We have gone for a simple styling that blends in well with the overall style and feel of the faming simulation games overall design.  The inventory shows the players available item slots (up to 30 items), this is toogleable from the game screen.  The toolbar on the other hand will be always visible from the main game screen allowing the player to use their hotkeys to quickly switch between different items.  
+Below you can see the current implementation of the User Interface for the player inventory allowing the user to see their toolbar as well as open their inventory.  This will be upgraded in future sprints to align with our teams prototype user interface designs.  However for the first sprint we focused on trying to provide the most functionality possible.
 
 **Current Toolbar User Interface**
 
