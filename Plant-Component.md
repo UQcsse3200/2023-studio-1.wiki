@@ -22,8 +22,8 @@ import com.csse3200.game.components.plants.PlantComponent;
 **2. Instantiate the PlantComponent class and configure it with relevant parameters**
 ``` Java
 PlantComponent plant = new PlantComponent(health, name, plantType, plantDescription,
-                                          idealWaterLevel, adultLifeSpan, maxHealth);
-//It is not necessary to initiate all the parameter and they can be left blank as well
+                                          idealWaterLevel, adultLifeSpan, maxHealth,
+                                          cropTile);
 ```
 
 **3. Utilize the various methods provided by the PlantComponent class**
