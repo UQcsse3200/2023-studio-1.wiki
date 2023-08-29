@@ -82,12 +82,12 @@ The loadFrames() method is responsible for dynamically generating the file paths
 
 In the MainMenuDisplay class:
 
-'private static final float Z_INDEX = 2f;
+`private static final float Z_INDEX = 2f;
 public static int frame;
 private Image transitionFrames;
 private long lastFrameTime;
 private int fps = 15;
-private final long frameDuration = (long)(800 / fps);'
+private final long frameDuration = (long)(800 / fps);`
 
 frame: This variable keeps track of the current frame of the animation.
 transitionFrames: An Image instance used to display the animation frame.
