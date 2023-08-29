@@ -17,7 +17,7 @@ The new designs received a positive response from both the design committee and 
 
 ##  Main Screens Code Implementation 
 
-In the development of our game, we have implemented a main menu using the MainMenuDisplay class. One of the key elements of this main menu is the background image. In this wiki, we will delve into the role and implementation of this background image. The background image in the main menu plays a crucial role in setting the tone and atmosphere of our game. It serves as the first visual impression for players and can significantly impact their initial perception of the game world. In our case, the background image represents the backdrop for our main menu, and it aligns with the theme and narrative of our game, creating a visually appealing and immersive experience.
+In the development of our game, we have implemented a main menu using the MainMenuDisplay class. One of the key elements of this main menu is the background image. In this wiki, we will delve into the role and implementation of this background image. The background image in the main menu plays a crucial role in setting the tone and atmosphere of our game. It serves as the first visual impression for players and can significantly impact their initial perception of the game world. In our case, the background image represents the backdrop for our main menu, and it aligns with the theme and narrative of our game, creating a visually appealing and immersive experience. The approach of incorporating the background image through LibGDX provides flexibility for future enhancements. This level of customization allows us to adapt the main menu's visual style as needed. The background image in the MainMenuDisplay class is a vital component that enhances the overall aesthetic appeal of our main menu. Its implementation, utilising the capabilities of LibGDX, enables us to create an engaging and immersive introduction to our game, "Gardens of the Galaxy."
 
 The background image is added to the MainMenuDisplay class through the use of the LibGDX framework. Here's how it is implemented:
 
@@ -33,10 +33,12 @@ title.setHeight(Gdx.graphics.getHeight());
 title.setPosition(0, 0);
 `
 These lines set the dimensions of the title image to match the width and height of the game window, making it fullscreen.
-The setPosition(0, 0) call ensures that the image is positioned at the centert of the screen.
+The setPosition(0, 0) call ensures that the image is positioned at the centre of the screen.
 
 `table.add(title);
 `
+Finally, the title image is added to the table layout, which is part of the main menu's UI layout.
+
 ## Settings Screen
 
 ## How To Play Screen
