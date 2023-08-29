@@ -43,6 +43,10 @@ If the soil is fertilised, then the growth rate is doubled. The growth rate is a
 
 A Desmos file has been created for other members of the studio to play around with the growth rate function (see the [Desmos file](https://www.desmos.com/calculator/ed5vwpwdxd)).
 
+## Dynamic Texture Updates
+So that users can view the status of a `CropTileComponent`, when the `update()` method of the `CropTileComponent` is called the texture of the relevant entity is updated to reflect this status.
+The Crop Tile becomes darker when overwatered or lighter when un-watered. Additionally, when a `CropTileComponent` is fertilised the texture changes to include yellow specks representing the fertiliser.
+
 # Creating Crop Tiles
 Crop tiles can be created using the `TerrainCropTileFactory.createTerrainEntity()` method. A single `Vector2` parameter should be provided specifying the position of the created entity. Alternatively, two `float` values representing the x and y coordinates can be provided.
 
@@ -54,9 +58,6 @@ Crop tiles can be created from the map or the tool. The two versions proposed by
 
 We leave the ultimate decision up to the tool and map generation teams.
 
-##Dynamic Texture Updates
-So that users can view the status of a `CropTileComponent`, when the `update()` method of the `CropTileComponent` is called the texture of the relevant entity is updated to reflect this status.
-The Crop Tile becomes darker when overwatered or lighter when un-watered. Additionally, when a `CropTileComponent` is fertilised the texture changes to include yellow specks representing the fertiliser.
 
 # Past Designs & Design Process
 The old version of the `CropTileComponent` did not store a reference to the occupying plant entity, but rather a simple boolean value representing whether it was currently occupied by a plant. Additionally, the component provided a listener for the “harvest” event. The original plan was for plants to have a reference to the component and access `getGrowthRate()` when needed. However, after discussions with the plant team, design improvement was needed to allow for more complex behaviours (e.g., when a plant is harvested, some plant entities will be destroyed, while others will remain). Two possible solutions were proposed: one where the `CropTileComponent` stored a reference to the plant component, and managed the interactions with the player (i.e., the `CropTileComponent` updates the state of the plant), and one which was essentially the original plant. The “plant” interaction behaviour for these two design ideas are shown in the below sequence diagrams.
