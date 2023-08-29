@@ -13,7 +13,7 @@ An integer representing the maximum health that a plant has at each stage of gro
 Represented as a float between 0 and 2. The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on.
 
 ##  Current Age
-Represented as a float. Starts at 0 when a seedling is first planted onto a tile on the map. Every 6 minutes (half day) the age is incremented by 0.5. The age will be used to .....
+Represented as a float. Starts at 0 when a seedling is first planted onto a tile on the map. Every 6 minutes (half day) the age is incremented by 0.5. The age will be used to keep track of how many in game days the plant has been alive.
 
 ## Growth Stage
 A plant has 7 stages of growth each represented by an integer. At each stage the plant has a percentage of the maximum health of the fully grown plant.
