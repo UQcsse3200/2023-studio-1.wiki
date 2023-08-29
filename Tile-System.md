@@ -37,3 +37,8 @@ This will create and register the Crop Tile entity.
 As this game engine uses [ECS](../wiki/Entity-Component-System-(ECS)), almost every game object is an `Entity`, which has components added to it that add functionality. As most entities have several components attached to them, [the factory design pattern](https://docs.oracle.com/javase/jndi/tutorial/objects/factory/interface.html) is used to collect all relevant information and return a single instance of a class. This significantly simplifies our methods as classes that require the creation of entities only need to provide simple arguments (eg: x and y position) without worrying about ECS related tasks (eg: registering the entity with the `EntityService`.
 
 The `TerrainCropTileFactory` is an example of such a factory. This factory creates entities that have the `CropTileComponent` (see [Crop Tiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles)), which are tiles that house plant entities.
+
+
+# Past Designs & Design Process
+## Factories
+Originally, the team considered an inheritance structure for the terrain entity factories. That is, an abstract ‘terrain entity’ factory from which all terrain entity factories (e.g., the crop tile factory) would inherit was to be created. This was intended to simplify the process of creating terrain entities. However, this idea was scrapped, as static methods (which would create terrain entities) cannot be overridden. Moreover, the benefit was minimal, and a similar result could be achieved by agreeing on a method signature to create the terrain entities (i.e., one that accepts a single `Vector2` parameter, and returns an `Entity` reference).
