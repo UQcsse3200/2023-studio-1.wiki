@@ -15,7 +15,11 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Tool Types](Tool-Types)
   * [Tractor](Tractor)
 * [Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
-
+* Plants
+  * [Plant Component](Plant-Properties-and-Types)
+  * [Plant Properties and Types](Plant-Component)
+  * [Plant Configs](PlantConfigs)
+  * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
 
 ## Game Engine Links:
 * Entities and Components
