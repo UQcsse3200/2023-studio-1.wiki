@@ -48,9 +48,10 @@
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Components](Components)
-  * [Plant Components](Plant-Component)
   * [Configuring Entities](Configuring-Entities)
+  * [Plant Components](Plant-Component)
   * [Plant Configs](PlantConfigs)
+  * [Creating Plants using PlantFactory.java](https://github.com/UQcsse3200/2023-studio-1/wiki/Creating-Plants-using-PlantFactory.java)
   * [Events](Event-System)
 </details>
 
