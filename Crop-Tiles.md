@@ -42,3 +42,12 @@ If the soil is fertilised, then the growth rate is doubled. The growth rate is a
 - `waterDamageThreshold` - affects how close the water content needs to be from the extremes (0 and 2) before it returns a negative growth rate
 
 A Desmos file has been created for other members of the studio to play around with the growth rate function (see the [Desmos file](https://www.desmos.com/calculator/ed5vwpwdxd)).
+
+# Past Designs & Design Process
+The old version of the `CropTileComponent` did not store a reference to the occupying plant entity, but rather a simple boolean value representing whether it was currently occupied by a plant. Additionally, the component provided a listener for the “harvest” event. The original plan was for plants to have a reference to the component and access `getGrowthRate()` when needed. However, after discussions with the plant team, design improvement was needed to allow for more complex behaviours (e.g., when a plant is harvested, some plant entities will be destroyed, while others will remain). Two possible solutions were proposed: one where the `CropTileComponent` stored a reference to the plant component, and managed the interactions with the player (i.e., the `CropTileComponent` updates the state of the plant), and one which was essentially the original plant. The “plant” interaction behaviour for these two design ideas are shown in the below sequence diagrams.
+
+![Plant Interaction Old v1](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/46f33145-ddca-4d9f-a38c-5407d1fd8373)
+
+![Plant Interaction Old v2](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/228b6b01-752e-4743-8fc6-a0fa756cfd6e)
+
+Ultimately, a hybrid approach was chosen. Plants are now created on the “plant” interaction from within the `CropTileComponent`. However, instead of managing the plant’s state, the `CropTileComponent` only stores a reference to the plant entity, to determine whether the crop tile is occupied, and to trigger certain events only when necessary (e.g., on the “destroy” event). This decision was made since v1 was thought to have too high coupling between components (requiring plant behaviours be managed by an external class), while v2 was too inflexible.
