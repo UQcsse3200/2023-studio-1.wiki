@@ -1,8 +1,9 @@
 # Menu Screens
 
-This is where the design iterations, mock-ups, code implementation and other relevant information for the game's several menu screens will be located. 
+Details the design and implementation of the 3 menu screens and 1 introduction screen in the game. For more information about the design of UI components, please see [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin).
 
-## Design iterations 
+## Main Menu Screen
+### Design iterations 
 
 During the ideation process, our team reached a consensus that the main menu should showcase a celestial garden, with the user's perspective looking out into the cosmic expanse. Once this concept took root, we drew inspiration from a series of space-themed images to craft our initial sketches and bring our final product to life. The very first iteration of the UI for the home screen system was design. These mocks were made so that the team had a rough idea of the final design, and we knew what we were working towards. 
 
@@ -15,7 +16,7 @@ During the user testing and feedback process, the design committee expressed con
 
 The new designs received a positive response from both the design committee and our own team. It was rewarding to see that the pixelated aesthetic resonated so well with everyone.
 
-##  Main Screens Code Implementation 
+### Implementation
 
 In the development of our game, we have implemented a main menu using the MainMenuDisplay class. One of the key elements of this main menu is the background image. In this wiki, we will delve into the role and implementation of this background image. The background image in the main menu plays a crucial role in setting the tone and atmosphere of our game. It serves as the first visual impression for players and can significantly impact their initial perception of the game world. In our case, the background image represents the backdrop for our main menu, and it aligns with the theme and narrative of our game, creating a visually appealing and immersive experience. The approach of incorporating the background image through LibGDX provides flexibility for future enhancements. This level of customisation allows us to adapt the main menu's visual style as needed. The background image in the MainMenuDisplay class is a vital component that enhances the overall aesthetic appeal of our main menu. Its implementation, utilising the capabilities of LibGDX, enables us to create an engaging and immersive introduction to our game, "Gardens of the Galaxy."
 
@@ -41,19 +42,45 @@ The setPosition(0, 0) call ensures that the image is positioned at the centre of
 
 Finally, the title image is added to the table layout, which is part of the main menu's UI layout.
 
-## Transition Screen
+## Controls Screen
+The controls screen provides players of the game with a guide to the controls that are used to play the game. The layout is kept simple, with a table in the center of the screen, detailing keyboard keys and their associated actions within the game. 
 
-## Buttons Interaction
+_As the first sprint of the game was not focused on game play, the controls listed are minimal. The table however is designed to allow for the easy addition of future game controls._
 
-## Animation Design Iterations
+Initial versions of this screen only contained the key-description table, but it was iteratively updated to be consistent in design with other menu pages, as the background and animations were developed.
 
+### Implementation
+The Controls screen is powered by two classes - `ControlsScreen` and `ControlsMenuDisplay`.
+#### ControlsScreen
+This class is responsible for creating the background logic for the UI. It performs the following tasks -
+- Loading and unloading the image assets required for the `ControlsMenuDisplay` class (`loadAssets()` & `unloadAssets`)
+- Instantiating a renderer, which is used to draw the UI onto screen and also handle screen resizing events.
+- Register the services required for the game to function, including the `InputService` which is required to receive user interaction events.
+- Load and display the `ControlsMenuDisplay` class by adding it to the stage of the game's renderer.
+#### ControlsMenuDisplay
+This class is responsible for creating and laying out the UI for the Controls screen. It performs the following tasks -
+- Creating instances of the `Label`, `Table`, `TextButton` and `Image` classes that make up the UI.
+- Positioning the elements on the screen, by adding them to the screen's stage. This is done directly for the background image, and through a `rootTable` for other UI elements.
+
+### Adding Controls
+The table of controls displayed on this screen is dynamically generated from a `LinkedHashMap`, named controls, in the `makeControlsTable()` method.
+
+To add a new entry to the table, all you have to do is add a command after Ln 166 which meets the following format -
+
+`controls.put("KEY", "DESCRIPTION");`
+
+where `KEY` is the keyboard key that must be pressed and `DESCRIPTION` is the function of that key.
+
+## Introduction Screen
+
+## Menu Screens Animation
 Our approach to designing animations was grounded in a philosophy of maintaining a balance between engagement and user-friendliness. The background skins for our main menu, controls, and settings screens were already carefully crafted to be high-contrast and visually appealing. Therefore, we aimed to complement these designs with animations that were subtle yet captivating. For our animations, we decided to incorporate two prominent elements from our game world: a character and a plant. These elements are not only recognisable to players but also provide a connection to the in-game environment. Animating these elements allowed us to infuse life and personality into our user interface. The animations involved simple vertical motion—moving the character and plant up and down at the top of the screen. This motion was synchronised with the title of our game, creating a harmonious visual rhythm. The goal was to make the animations a seamless part of the user interface, evoking a sense of continuity and immersion. User testing and feedback were integral to the animation design process. We conducted usability tests with a diverse group of players to gather insights into their reactions and preferences. The feedback received was overwhelmingly positive, with players expressing appreciation for the subtle animations that added depth to our main menu and screens.
 
 The first frame of the animation: 
 
 ![menu_animations0](https://github.com/UQcsse3200/2023-studio-1/assets/140562296/b96d491a-12df-404d-a59d-a06200ab9534)
 
-## Animation Code Implementation
+### Implementation
 
 This subsection of the Wiki discusses the implementation of background animation in the MainMenuScreen and MainMenuDisplay classes of a game. The animation consists of a series of frames that create a dynamic background effect for the main menu. To understand the animation is to understand how these two classes work together.
 
