@@ -23,7 +23,7 @@
 * [Plant Component](Plant-Properties-and-Types)
 * [Plant Properties and Types](Plant-Component)
 * [Plant Configs](PlantConfigs)
-* [Creating-Plants-using-PlantFactory.java](Creating-Plants-using-PlantFactory.java)
+* [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
 </details>
 
 [Items](Items)
