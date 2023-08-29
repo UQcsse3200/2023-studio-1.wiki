@@ -3,7 +3,7 @@ There will be many types of plants in the game which can be harvested. Once harv
 # Plant Properties
 
 Plants will have each of the following properties:
-##  Health
+##  Current Health
 Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
 
 ## Maximum Health
@@ -62,61 +62,110 @@ See these [crop tile sequence diagrams](https://github.com/UQcsse3200/2023-studi
 # Plant Types
 
 
-## Cosmic Cob
+## cosmicCob
 
-Ideal water level:
+Name: Cosmic Cob
 
-Harvest drops:
+Type: FOOD
 
-Adult lifespan:
+Description: Nutritious space corn!
 
-Maximum health:
+Ideal water level: 0.7
 
+Adult lifespan: 5
 
-
-## Heirloom Mars Tomatoes
-
-
-Ideal water level:
-
-Harvest drops:
-
-Adult lifespan:
-
-Maximum health:
+Maximum health: 400
 
 
 
-## Omicron Fire Breather
+## aloeVera
 
-Ideal water level:
+Name: Aloe Vera
 
+Type: HEALTH
 
-Harvest drops:
+Description: Produces gel that can be used for healing.
 
+Ideal water level: 0.7
 
-Adult lifespan:
+Adult lifespan: 5
 
-
-Maximum health:
-
-
-
-
-## Barry the Barbed Bush
-
-Ideal water level:
-
-
-Harvest drops:
-
-
-Adult lifespan:
-
-
-Maximum health:
+Maximum health: 300:
 
 
 
+## hammerPlant
 
-##
+Name: Hammer Plant
+
+Type: REPAIR 
+
+Description: Repairs plants within its healing radius.
+
+Ideal water level: 0.7
+
+Adult lifespan: 5
+
+Maximum health: 200:
+
+
+## venusFlyTrap
+
+Name: Space Snapper
+
+Type: DEFENCE
+
+Description: I eat the fauna!
+
+Ideal water level: 0.7
+
+Adult lifespan: 5
+
+Maximum health: 400:
+
+
+
+
+## waterWeed
+
+Name: Atmoic Algae
+
+Type: PRODUCTION
+
+Description: (Unknown)
+
+Ideal water level: 0.7
+
+Adult lifespan: 5
+
+Maximum health: 100:
+
+
+## atropaBelladonna
+
+Name: Deadly Nightshade
+
+Type: DEADLY
+
+Description: grows deadly poisonous berries.
+
+Ideal water level: 0.7
+
+Adult lifespan: 5
+
+Maximum health: 200
+
+
+## sunFlower
+
+Name: Horticultural Heater
+
+Type: PRODUCTION
+
+Description: Warms up the nearby area.
+
+Ideal water level: 0.7
+
+Adult lifespan: 5
+
+Maximum health: 100
