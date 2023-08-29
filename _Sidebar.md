@@ -17,7 +17,12 @@
 ## Game Features
 [Animals](Animals)
 
-[Plant Properties and Types](Plant-Properties-and-Types)
+<details>
+<summary>Plants</summary>
+
+* [Plant Component](Plant-Properties-and-Types)
+* [Plant Properties and Types](Plant-Component)
+</details>
 
 [Items](Items)
 
