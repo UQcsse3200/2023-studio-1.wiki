@@ -26,7 +26,7 @@ The `GameTimeDisplay` class serves as the UI creator for the game time display o
 A `Group` is used to store the clock frame image and the planet image, which overlap perfectly when added to it. Depending on the number of digits of the time we want (i.e. 1 am vs 11 am), an offset is introduced to keep the text centred in the the bottom of the frame. This position is set relative to the coordinates of the clock image, to ensure that the text will be correctly located. This `Group` containing all of the images and text is then added to a `Table`, which is set for the top left corner and then added to the `Stage`.
 
 ## UML Diagram
-The UML diagram shows the interactions between `GameTime`, `GameTimeDisplay` and `TimeController`.
+The UML diagram shows the interactions between `GameTime`, `GameTimeDisplay` and `TimeController`. They are all interconnected to each other through `TimeController`, since it controls the time and allows the other classes to access it.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/98dba630-0747-4126-ac15-a387e5ffbc31)
 
