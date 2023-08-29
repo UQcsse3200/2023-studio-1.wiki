@@ -1,4 +1,4 @@
-# Game Screens: UI Design, Code Implementation and Animation Wiki
+# Menu Screens
 
 This is where the design iterations, mock-ups, code implementation and other relevant information for the game's several menu screens will be located. 
 
