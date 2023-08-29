@@ -28,8 +28,7 @@ A `Group` is used to store the clock frame image and the planet image, which ove
 ## UML Diagram
 The UML diagram shows the interactions between `GameTime`, `GameTimeDisplay` and `TimeController`.
 
-![Sprint 1 Stuff](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/175233ff-f490-4b5a-a92a-288576b699f7)
-
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/98dba630-0747-4126-ac15-a387e5ffbc31)
 
 
 ## Inspirations
