@@ -26,4 +26,4 @@ This class variable is used to store whether a tile is tillable or not (can be u
 To do - add sprites here
 
 ## UML Diagram of Map System
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/923ab356-51b3-49b4-8d56-837d2f7cd34d)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/MapSystemUML.png)
