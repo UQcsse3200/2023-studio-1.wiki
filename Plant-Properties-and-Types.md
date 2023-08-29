@@ -55,6 +55,8 @@ Plants will listen out for three events:
 * `"destroyPlant"` - Tells the plant to destroy itself. The plant will handle informing the `CropTileComponent` it is planted on that it has been destroyed.
 * `"attack"` - Applies damage to the plant. When triggered, expects an integer value containing how much damage to apply.
 
+Due to the flexibility of this interaction system, more events can be easily added to add more interactions with the plant if other components of the game wish to do so.
+
 See these [crop tile sequence diagrams](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles#sequence-diagrams) for more detail on the plant's interaction with the crop tile.
 
 # Plant Types
