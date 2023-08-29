@@ -60,14 +60,18 @@ This subsection of the Wiki discusses the implementation of background animation
 
 In the MainMenuScreen class:
 'private static final int frameCount = 71;
+
 private static final String[] transitionTextures = new String[frameCount];
+
 private static final String animationPrefix = "images/menu_animations/menu_animations";'
 
 frameCount: This variable represents the total number of frames in the animation. In this case, there are 71 frames.
 transitionTextures: An array of strings is initialised to store the file paths of each animation frame.
 animationPrefix: This string represents the common prefix for the file paths of the animation frames.
 
-`private void loadFrames() {
+`
+
+private void loadFrames() {
     ResourceService resourceService = ServiceLocator.getResourceService();
     
     for (int i = 0; i < frameCount; i++) {
@@ -83,10 +87,15 @@ The loadFrames() method is responsible for dynamically generating the file paths
 In the MainMenuDisplay class:
 
 `private static final float Z_INDEX = 2f;
+
 public static int frame;
+
 private Image transitionFrames;
+
 private long lastFrameTime;
+
 private int fps = 15;
+
 private final long frameDuration = (long)(800 / fps);`
 
 frame: This variable keeps track of the current frame of the animation.
@@ -94,12 +103,12 @@ transitionFrames: An Image instance used to display the animation frame.
 lastFrameTime: A timestamp representing the time when the last frame change occurred.
 fps and frameDuration: These variables control the animation speed by specifying frames per second (fps) and frame duration.
 
-'@Override
+`@Override
 public void create() {
     frame = 1;
     super.create();
     addActors();
-}'
+}` 
 
 The create() method is overridden and initialises the frame variable to 1 (assuming that the animation starts from the first frame) and calls addActors() to set up the main menu display.
 
