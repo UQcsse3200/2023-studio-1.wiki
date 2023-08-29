@@ -11,7 +11,7 @@ The clock frame appears at the back, and the planet and text are overlayed on to
 ![clock_frame](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/2b64b828-5e57-4d96-86a9-2c175c69ae39)
 
 ### Planet Image
-There are 24 planet images for the time, each representing a distinct hour of the day. These are cycled through dynamically depending on the current time, and change slightly from the previous one. The times below are 12 am and 12 pm.
+There are 24 planet images for the time, each representing a distinct hour of the day. These are cycled through dynamically depending on the current time, and change slightly from the previous one. The times below are for 12 am and 12 pm.
 
 ![indicator_0](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/4bc389e9-ea31-4a1e-814a-684ef239541c)
 ![indicator_12](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/85d089e6-459f-43f0-ad3b-2d4d40314f32)
