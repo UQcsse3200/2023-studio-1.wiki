@@ -9,11 +9,11 @@ The `TiledMap` class is used in creating the `TerrainComponent` instance. It is 
 The `EventHandler` variable was included just in case the Map needs to handle events in the future. It currently does not serve any purpose.
 
 The `GameMap` class has the following public functions:
-* getTerrainFactory(): returns the `TerrainFactory` instance stored in the `GameMap` class.
-* getTiledMap(): returns the `TiledMap` instance stored in the `GameMap` class.
-* getEventHandler(): returns the `EventHandler` instance stored in the `GameMap` class. 
-* getMapSize(): Returns the `GridPoint2` instance which stores the size of the map.
-* getTile(int x, int y): Returns the 'TerrainTile' instance at a certain position on the map. **This is still under development as we further explore and test how coordinates work within the game system, resulting in this function and the following functions to not work as intended.**
+* getTerrainFactory(): _returns the `TerrainFactory` instance stored in the `GameMap` class._
+* getTiledMap(): _returns the `TiledMap` instance stored in the `GameMap` class._
+* getEventHandler(): _returns the `EventHandler` instance stored in the `GameMap` class. _
+* getMapSize(): _Returns the `GridPoint2` instance which stores the size of the map._
+* getTile(int x, int y): _Returns the 'TerrainTile' instance at a certain position on the map._ **This is still under development as we further explore and test how coordinates work within the game system, resulting in this function and the following functions to not work as intended.**
 * s
 * s
 * s
