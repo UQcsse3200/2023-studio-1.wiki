@@ -16,10 +16,12 @@ The `GameMap` class has the following public functions:
 * getTile(int x, int y): _Returns the 'TerrainTile' instance at a certain position on the map._ **This is still under development as we further explore and test how coordinates work within the game system, resulting in this function and the following functions to not work as intended.**
 * worldCoordinatesToScreenPosition(int x, int y): _Conversion function that gets the centre of a tile from a coordinate position._
 * getTileTerrainCategory(int x, int y): _Returns the terrain category at a specified tile._
-* s
-* s
-* s
-* s
+* setTileTerrainCategory(TerrainTile.TerrainCategory terrainCategory, int x, int y): _Sets the terrainCategory at the specified tile to the provided terrainCategory._
+* isTileTraversable(int x, int y): _Returns whether the specified terrain is traversable._
+* isTileOccupied(int x, int y): _Returns whether the specified terrain is occupied._
+* setTileOccupied(int x, int y): _Sets the specified tile as being occupied._
+* setTileUnoccupied(int x, int y): _Sets the specified tile as being unoccupied._
+* isTileTillable(int x, int y): _Returns whether the specified terrain is tillable._
 
 ##  `TerrainTile`
 
