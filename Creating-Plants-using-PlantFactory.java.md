@@ -49,3 +49,13 @@ import com.csse3200.game.entities.Entity;
 Entity aloeVera = PlantFactory.createAloeVera(cropTile);
 ```
 where `cropTile` is the tile at which you would like the plant to be placed.
+
+# `PlantFactoryTest` 
+Tests the instantiation of the plants created in `PlantFactory` from `plant.json` and the attributes of created plants from `PlantComponents`.
+* Set up: Each test sets up mocked dependencies and necessary files.
+* Plant Configurations Test: Uses a data provider to test various plants against attributes like health, name, type, etc.
+* Base Plant Test: Verifies components attached to a generic base plant.
+* Texture Test: Verifies if the texture path of the plant entity matches the expected path.
+* Property Verification: Checks if properties of created plants match expected values.
+* Position Test: Ensures plants are placed in the correct position.
+* Entity Scaling Tests: Checks scaling functionalities of entities.
