@@ -8,6 +8,10 @@ The `TiledMap` class is used in creating the `TerrainComponent` instance. It is 
 
 The `EventHandler` variable was included just in case the Map needs to handle events in the future. It currently does not serve any purpose.
 
+The `GameMap` class has the following functions:
+* s
+* s
+
 ##  `TerrainTile`
 
 The map is made up of TerrainTiles. Each `TerrainTile` represents a single tile on the map. The `TerrainTile` class was a pre-existing class which was included in the base game engine. It has been modified to include several new properties/class variables that represent the `TerrainTile`'s state as well as new methods which can be used by the map entity to retrieve/modify its state.
