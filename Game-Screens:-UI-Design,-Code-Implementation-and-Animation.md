@@ -24,21 +24,20 @@ The background image is added to the MainMenuDisplay class through the use of th
 `Image title =
     new Image(
         ServiceLocator.getResourceService()
-            .getAsset("images/galaxy_home_still.png", Texture.class));
-`
+            .getAsset("images/galaxy_home_still.png", Texture.class));`
 
 In the code snippet above, we create an Image object named title. We use ServiceLocator.getResourceService() to access game resources, and .getAsset() loads the background image from the specified path ("images/galaxy_home_still.png"). The image's dimensions are set to match the width and height of the game window, ensuring it covers the entire screen.
 
 `title.setWidth(Gdx.graphics.getWidth());
+
 title.setHeight(Gdx.graphics.getHeight());
-title.setPosition(0, 0);
-`
+
+title.setPosition(0, 0);`
 
 These lines set the dimensions of the title image to match the width and height of the game window, making it fullscreen.
 The setPosition(0, 0) call ensures that the image is positioned at the centre of the screen.
 
-`table.add(title);
-`
+`table.add(title);`
 
 Finally, the title image is added to the table layout, which is part of the main menu's UI layout.
 
@@ -59,19 +58,17 @@ The first frame of the animation:
 This subsection of the Wiki discusses the implementation of background animation in the MainMenuScreen and MainMenuDisplay classes of a game. The animation consists of a series of frames that create a dynamic background effect for the main menu. To understand the animation is to understand how these two classes work together.
 
 In the MainMenuScreen class:
-'private static final int frameCount = 71;
+`'private static final int frameCount = 71;
 
 private static final String[] transitionTextures = new String[frameCount];
 
-private static final String animationPrefix = "images/menu_animations/menu_animations";'
+private static final String animationPrefix = "images/menu_animations/menu_animations";`'
 
 frameCount: This variable represents the total number of frames in the animation. In this case, there are 71 frames.
 transitionTextures: An array of strings is initialised to store the file paths of each animation frame.
 animationPrefix: This string represents the common prefix for the file paths of the animation frames.
 
-`
-
-private void loadFrames() {
+`private void loadFrames() {
     ResourceService resourceService = ServiceLocator.getResourceService();
     
     for (int i = 0; i < frameCount; i++) {
@@ -86,7 +83,7 @@ The loadFrames() method is responsible for dynamically generating the file paths
 
 In the MainMenuDisplay class:
 
-`private static final float Z_INDEX = 2f;
+``private static final float Z_INDEX = 2f;
 
 public static int frame;
 
@@ -96,7 +93,7 @@ private long lastFrameTime;
 
 private int fps = 15;
 
-private final long frameDuration = (long)(800 / fps);`
+private final long frameDuration = (long)(800 / fps);``
 
 frame: This variable keeps track of the current frame of the animation.
 transitionFrames: An Image instance used to display the animation frame.
