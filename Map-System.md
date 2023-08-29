@@ -23,6 +23,9 @@ The `GameMap` class has the following public functions:
 * setTileUnoccupied(int x, int y): _Sets the specified tile as being unoccupied._
 * isTileTillable(int x, int y): _Returns whether the specified terrain is tillable._
 
+## UML Diagram of Map System
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/MapSystemUML.png)
+
 ##  `TerrainTile`
 
 The map is made up of TerrainTiles. Each `TerrainTile` represents a single tile on the map. The `TerrainTile` class was a pre-existing class which was included in the base game engine. It has been modified to include several new properties/class variables that represent the `TerrainTile`'s state as well as new methods which can be used by the map entity to retrieve/modify its state.
@@ -38,7 +41,18 @@ This class variable is used to store whether there is a stationary entity (such 
 This class variable is used to store whether a tile is tillable or not (can be used to plant crops). This is also defined during the `TerrainTile` initialisation based on the `terrainCategory` value. It has one associated method, `isTillable`, which returns the variable value.
 
 ## `TerrainTile` Sprites
-To do - add sprites here
+### Path
+### Beach
+### Grass
+### Dirt
+### Shallow Water
+### Desert
+### Snow
+### Ice
+### Deep Water
+### Rock
+### Lava
+### LavaGround
 
-## UML Diagram of Map System
-![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/MapSystemUML.png)
+![image]
+![image](assets/wiki/Map_System/TerrrainTileSprites/beach_1.png)
