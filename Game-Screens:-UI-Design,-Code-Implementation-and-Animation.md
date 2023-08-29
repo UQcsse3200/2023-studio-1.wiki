@@ -58,9 +58,10 @@ The first frame of the animation:
 This subsection of the Wiki discusses the implementation of background animation in the MainMenuScreen and MainMenuDisplay classes of a game. The animation consists of a series of frames that create a dynamic background effect for the main menu. To understand the animation is to understand how these two classes work together.
 
 In the MainMenuScreen class:
-`'private static final int frameCount = 71;
+
+`private static final int frameCount = 71;
 private static final String[] transitionTextures = new String[frameCount];
-private static final String animationPrefix = "images/menu_animations/menu_animations";`'
+private static final String animationPrefix = "images/menu_animations/menu_animations";`
 
 frameCount: This variable represents the total number of frames in the animation. In this case, there are 71 frames.
 transitionTextures: An array of strings is initialised to store the file paths of each animation frame.
@@ -81,12 +82,12 @@ The loadFrames() method is responsible for dynamically generating the file paths
 
 In the MainMenuDisplay class:
 
-``private static final float Z_INDEX = 2f;
+`private static final float Z_INDEX = 2f;
 public static int frame;
 private Image transitionFrames;
 private long lastFrameTime;
 private int fps = 15;
-private final long frameDuration = (long)(800 / fps);``
+private final long frameDuration = (long)(800 / fps);`
 
 frame: This variable keeps track of the current frame of the animation.
 transitionFrames: An Image instance used to display the animation frame.
