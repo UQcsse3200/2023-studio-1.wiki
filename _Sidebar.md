@@ -20,8 +20,8 @@
 <details>
 <summary>Plants</summary>
 
-* [Plant Component](Plant-Properties-and-Types)
-* [Plant Properties and Types](Plant-Component)
+* [Plant Component](Plant-Component)
+* [Plant Properties and Types](Plant-Properties-and-Types)
 * [Plant Configs](PlantConfigs)
 * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
 </details>
