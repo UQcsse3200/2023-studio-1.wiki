@@ -10,6 +10,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [ItemPickupComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Item-Pickup-Component)
 * [Map System](https://github.com/UQcsse3200/2023-studio-1/wiki/Map-System)
 * [Menu Screens](https://github.com/UQcsse3200/2023-studio-1/wiki/Menu-Screens)
+* [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin)
 * [Time System](https://github.com/UQcsse3200/2023-studio-1/wiki/Time-System)
 * Tools
   * [Tool Types](Tool-Types)
