@@ -41,7 +41,6 @@ When a grown plant is harvested it will drop items a player can add to their inv
 An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
 
 
-
 # Plant Types
 
 
@@ -59,6 +58,7 @@ Adult lifespan: 5
 
 Maximum health: 400
 
+![Corn](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/7e85252d-1cd2-4c73-ae30-704ba7fe6fa2)
 
 
 ## aloeVera
@@ -75,6 +75,7 @@ Adult lifespan: 5
 
 Maximum health: 300:
 
+![Aloe](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/306d7780-4422-47d1-baad-8214e7d57ef8)
 
 
 ## hammerPlant
@@ -91,6 +92,8 @@ Adult lifespan: 5
 
 Maximum health: 200:
 
+![Hammer](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/e1e9128b-2a9c-4783-af3f-fc545ff92465)
+
 
 ## venusFlyTrap
 
@@ -106,7 +109,7 @@ Adult lifespan: 5
 
 Maximum health: 400:
 
-
+![VenusTrap](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/4f0cb63f-a82f-47c6-a833-42522a9b3a1f)
 
 
 ## waterWeed
@@ -123,6 +126,8 @@ Adult lifespan: 5
 
 Maximum health: 100:
 
+![waterweed](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/6d3bc7a5-a898-420b-a528-9a56e08bbf9c)
+
 
 ## atropaBelladonna
 
@@ -138,6 +143,8 @@ Adult lifespan: 5
 
 Maximum health: 200
 
+![belladonna](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/e1ac8acd-c0cb-469c-9da2-6498af8ca5b9)
+
 
 ## sunFlower
 
@@ -152,3 +159,5 @@ Ideal water level: 0.7
 Adult lifespan: 5
 
 Maximum health: 100
+
+
