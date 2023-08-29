@@ -10,7 +10,7 @@ Welcome to the documentation page for the PlantComponent.java file for the proje
 The PlantComponent.java file is a fundamental building block of our game's plant mechanics. It encapsulates the essential functionalities and properties of individual plants, including health, age, growth stages, and more. By utilizing this class, we create a flexible and organized structure for managing diverse plant types within the game.
 
 ## Class Overview
-The **PlantComponent** class is derived from the base **Component** class, which is a common pattern in our game's entity framework. This class serves as the backbone for all plant-related operations and data management. It encompasses attributes that define the plant's health, type, age, and growth stages, among others.
+The **PlantComponent** class is derived from the base **Component** class, which is a common pattern in our game's entity framework. This class serves as the backbone for all plant-related operations and data management. It encompasses attributes that define the plant's health, type, age, and growth stages, among others. This is instantiated in PlantFactory using plant.json for the corresponding stats as arguments.
 
 ## Usage
 To incorporate the PlantComponent class into your game's plant system, follow these steps:
