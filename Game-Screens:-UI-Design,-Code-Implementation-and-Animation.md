@@ -59,9 +59,7 @@ This subsection of the Wiki discusses the implementation of background animation
 
 In the MainMenuScreen class:
 `'private static final int frameCount = 71;
-
 private static final String[] transitionTextures = new String[frameCount];
-
 private static final String animationPrefix = "images/menu_animations/menu_animations";`'
 
 frameCount: This variable represents the total number of frames in the animation. In this case, there are 71 frames.
@@ -84,15 +82,10 @@ The loadFrames() method is responsible for dynamically generating the file paths
 In the MainMenuDisplay class:
 
 ``private static final float Z_INDEX = 2f;
-
 public static int frame;
-
 private Image transitionFrames;
-
 private long lastFrameTime;
-
 private int fps = 15;
-
 private final long frameDuration = (long)(800 / fps);``
 
 frame: This variable keeps track of the current frame of the animation.
