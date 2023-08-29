@@ -4,7 +4,9 @@ The `GameMap` class is used to store and easily access and manage the components
 
 The `TerrainFactory` class is used to create the game map and is responsible for instantiating both the `TiledMap` stored in the `GameMap` class and the `TerrainComponent` used to render the map in the `SpaceGameArea` class. The class contains a function to read pre-defined maps saved in the assets folder and load them into the game.
 
-The `TiledMap` class is used in creating the `TerrainComponent` instance. It is also important for storing a `TiledMapTileLayer` instance which holds a 2D array of `Cell` objects used to store the `TerrainTile` objects.
+The `TiledMap` class is used in creating the `TerrainComponent` instance. It is also important for storing a `TiledMapTileLayer` instance which holds a 2D array of `Cell` objects used to store the `TerrainTile` objects. The `GameMap` class provides some functions to directly access the properties of these `TerrainTile` objects.
+
+The `EventHandler` variable was included just in case the Map needs to handle events in the future. It currently does not serve any purpose.
 
 ##  `TerrainTile`
 
