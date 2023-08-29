@@ -49,6 +49,14 @@ Below you can see the current implementation of the User Interface for the playe
 
 The versatility of our inventory system shines through in various real-world use cases. In the heat of action, players can seamlessly swap between tools using intuitive hotkeys, a feature that empowers efficient decision-making during critical moments. When engaging with the farming aspect of our game, players can harness the inventory to effectively organize and manage crops, streamlining the process of tending to their extraterrestrial harvests. For those braving the perils of alien creatures, the inventory takes on a role in combat preparation, allowing players to strategically arrange health-restoring items and formidable weapons for swift access. Beyond combat and cultivation, the inventory serves as a repository for the fruits of exploration, accommodating resources harvested from the environment as players unravel the mysteries of the alien world.
 
+# Testing Plan
+The testing strategy was to test the code produce as methodically and meticulously as possible. This consisted of edge case testing and attempting to test our code at every level.
+
+Our tests consisted of constructing the relevant practical case prior to each test. This would initialized a player and many other component relevant to the game. We then used various techniques to check inputs and player actions, which would reasonably be performed as well as testing edge cases. 
+
+Testing the UI itself is important to conduct, however, was not completed within Sprint 1.
+
+
 # Advanced Functionality
 
 The inventory system's sophistication extends beyond the surface. The concept of item durability, a hallmark of immersive gameplay, introduces an additional layer of strategy as players manage the wear and tear of their items. As players progress, the inventory becomes a canvas for customization and growth, with the potential to upgrade and enhance items for optimal performance. The convenience of quick crafting empowers players to expedite common recipes, fostering a seamless crafting experience that minimizes interruptions. Furthermore, advanced features such as filtering and search capabilities cater to players with extensive inventories, ensuring that the process of locating specific items remains efficient and frustration-free.
