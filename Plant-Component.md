@@ -36,12 +36,12 @@ The PlantComponent class includes the following attributes and methods:
 * plantName: The user-facing name of the plant.
 * plantType: The type of the plant (e.g., food, health, defense).
 * plantDescription: A user-facing description of the plant.
-* plantAge: The age of the plant in days.
 * decay: A boolean indicating whether the plant is decaying.
 * idealWaterLevel: The ideal water level for the plant's growth.
 * currentAge: The current age of the plant.
 * growthStage: The current growth stage of the plant.
 * adultLifeSpan: The duration a crop plant lives before starting to decay from old age.
+* currentGrowthLevel: Used to determine when a plant enters a new growth stage (e.g from seedling to sprout)
 * cropTile: The associated CropTileComponent where the plant is planted.
 
 For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
