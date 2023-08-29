@@ -24,7 +24,7 @@ The `GameMap` class has the following public functions:
 * isTileTillable(int x, int y): _Returns whether the specified terrain is tillable._
 
 ## UML Diagram of Map System
-![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/MapSystemUML.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/MapSystemUML.png)
 
 ##  `TerrainTile`
 
