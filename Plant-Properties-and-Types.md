@@ -75,7 +75,7 @@ Adult lifespan: 5
 
 Maximum health: 300:
 
-![Aloe](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/306d7780-4422-47d1-baad-8214e7d57ef8)
+![Aloe](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/306d7780-4422-47d1-baad-8214e7d57ef8)<img width="362" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/58474871/306d7780-4422-47d1-baad-8214e7d57ef8">
 
 
 ## hammerPlant
