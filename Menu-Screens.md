@@ -72,6 +72,56 @@ To add a new entry to the table, all you have to do is add a command after Ln 16
 where `KEY` is the keyboard key that must be pressed and `DESCRIPTION` is the function of that key.
 
 ## Introduction Screen
+The introduction screen plays an animated, cut scene sequence before the main game begins. _In early versions of the game, this is unskippable, but will be amended to only play the first time the user plays the game._
+
+The animated sequence introduces the user to the background story of the game, and presents them with an objective "...to tame the planet we now call home". The text contained on this screen is dynamically generated and will be updated as the game's story and main objective evolve.
+
+### Implementation
+The Controls screen is powered by two classes - `IntroScreen` and `IntroDisplay`.
+#### IntroScreen
+This class is responsible for creating the background logic for the UI. It performs the following tasks -
+- Loading and unloading the image assets required for the `ControlsMenuDisplay` class (`loadAssets()` & `unloadAssets`)
+- Instantiating a renderer, which is used to draw the UI onto screen and also handle screen resizing events.
+- Register the services required for the game to function, including the `InputService` which is required to receive user interaction events.
+- Load and display the `ControlsMenuDisplay` class by adding it to the stage of the game's renderer.
+#### IntroDisplay
+The display class for the introduction screen differs slightly from other screens in that two major UI components are laid out manually with position coordinates and that the major textual element uses a new class `TypingLabel`. This functionality is explained in the Animation section below. Other than this, it serves largely the same functions as the `Display` classes of other menu screens: 
+- Creating instances of the `Label`, `Table`, `TextButton` and `Image` classes that make up the UI.
+- Positioning the elements on the screen, by adding them to the screen's stage. This is done directly for the background image, and through a `rootTable` for other UI elements.
+
+### Animation
+The intro screen has two animated sequences - text animation and background animation.
+#### Text
+The text on the screen is animated to be revealed with a typewriter style effect. This functionality was achieved using the `TypingLabel` class which was included from the [typing-label](https://github.com/rafaskb/typing-label) package which was added as a Gradle package. This class is a super-class of the `Scene2d.ui.Label` class, and as such behaves identically to it in terms of layout and positioning with the `Table` class. The text of the label can also thus be changed easily as the game's story evolves.
+
+The main animation that the `TypingLabel` class provides is a typewriter effect with which the text for the label is typed out letter by letter. It also allows pauses to be interjected in between words, which were used in the introduction screen to create a sense of drama. One other feature that was used was to color the sentence outlining the game's main objective green, in order to highlight its importance to the user.
+
+The `TypingLabel` class also provides a `setTypingListener` method, which allows for events such as the end of animation to be listened for. This was used in the cut scene to display a Continue button only after the entire animation was complete.
+
+#### Background
+The background animation was achieved by using two assets:
+- `intro_background.png` which is an image of a star field. Generated using [Online Starfield Generator](https://metaphoric.com/starfield2/).
+<img height="300px" alt="Starfield" src="https://github.com/UQcsse3200/2023-studio-1/blob/eea2975598504fea129ea5bc46cd151bf5384620/assets/wiki/game-screens/intro_background.png">
+
+- `intro_planet.png` which is a stylised image of a planet that resembles the terrain seen in the main game. Sourced from [Kenney Planets](https://kenney.nl/assets/planets).
+<img height="200px" alt="Planet" src="https://github.com/UQcsse3200/2023-studio-1/blob/eea2975598504fea129ea5bc46cd151bf5384620/assets/wiki/game-screens/intro_planet.png">
+
+These two images form a moving animation in the background of the page, which is timed with the animation of the text to make the planet enter the screen when the relevant line in the textual story is displayed to the user. Together, the background animation simulates the view from a spaceship moving through space and finally reaching a destination planet.
+
+The main logic to run this function is found in the `update` method of the IntroDisplay which is fired for every frame.
+
+```java
+    @Override
+    public void update() {
+        // This movement logic is triggered on every frame, until the middle of the planet hits its target position
+        // on screen
+        if (planet.getY(Align.center) >= storyLabel.getY(Align.top) + planetToTextPadding) {
+            planet.setY(planet.getY() - spaceSpeed); // Move the planet
+            background.setY(background.getY() - spaceSpeed); // Move the background
+        }
+        stage.act(ServiceLocator.getTimeSource().getDeltaTime());
+    }
+```
 
 ## Menu Screens Animation
 Our approach to designing animations was grounded in a philosophy of maintaining a balance between engagement and user-friendliness. The background skins for our main menu, controls, and settings screens were already carefully crafted to be high-contrast and visually appealing. Therefore, we aimed to complement these designs with animations that were subtle yet captivating. For our animations, we decided to incorporate two prominent elements from our game world: a character and a plant. These elements are not only recognisable to players but also provide a connection to the in-game environment. Animating these elements allowed us to infuse life and personality into our user interface. The animations involved simple vertical motion—moving the character and plant up and down at the top of the screen. This motion was synchronised with the title of our game, creating a harmonious visual rhythm. The goal was to make the animations a seamless part of the user interface, evoking a sense of continuity and immersion. User testing and feedback were integral to the animation design process. We conducted usability tests with a diverse group of players to gather insights into their reactions and preferences. The feedback received was overwhelmingly positive, with players expressing appreciation for the subtle animations that added depth to our main menu and screens.
