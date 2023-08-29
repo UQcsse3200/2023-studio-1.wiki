@@ -14,8 +14,8 @@ The `GameMap` class has the following public functions:
 * getEventHandler(): _returns the `EventHandler` instance stored in the `GameMap` class. _
 * getMapSize(): _Returns the `GridPoint2` instance which stores the size of the map._
 * getTile(int x, int y): _Returns the 'TerrainTile' instance at a certain position on the map._ **This is still under development as we further explore and test how coordinates work within the game system, resulting in this function and the following functions to not work as intended.**
-* s
-* s
+* worldCoordinatesToScreenPosition(int x, int y): _Conversion function that gets the centre of a tile from a coordinate position._
+* getTileTerrainCategory(int x, int y): _Returns the terrain category at a specified tile._
 * s
 * s
 * s
