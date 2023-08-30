@@ -41,7 +41,7 @@ public void update() {
 
 ```
 
-In this `update()` method, it will determine whether an hour/day has passed, and if so will notify registered entities that this has occurred. See more in the [usage](Usage) section.
+In this `update()` method, it will determine whether an hour/day has passed, and if so will notify registered entities that this has occurred. See more in the [usage](#Usage) section.
 
 ## Usage
 
