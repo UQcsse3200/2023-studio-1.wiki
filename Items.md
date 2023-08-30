@@ -17,6 +17,19 @@ To extend this base item into a hoe, we need to add the relevant components to t
 
 Ensure when writing your own constructor for items, that you use the provided base item constructor and then add your required components to this entity. 
 
+## Component breakdown
+### Item Component
+Arguably the most important component for an item, item component allows the item to tell other entities and bits of code what it is and how it should be treated. It has variables like selling price, it's name, a Texture of it's inventory sprite and a description. Most getters and setters are within this component.
+
+### Item Actions
+Item actions allows items to interact with the ground and/or entities around the player. The most important part of setting up a Item to do something is to simply make a new value in the enum and add it to switch case in ItemActions.use() and then call a function when it is true to add in the item being used.
+
+### Animating items
+Very similar to ItemActions, head over to the player's animation controller and look at the function use, then customize it to correctly call the right animation when triggered. For more general animations like planting a seed it isn't necessary to have the string manipulation occuring currently so feel free to switch it to if else prior to make sure the correct animation plays. 
+
+### Item type
+Not a component but vital to making your own item. ItemType enum is used to mark what it should do in various switch statements like in ItemActions or how to animate the usage of the item. Just add your own values to the enum, one for each different action or animation (for example each tool has their own since they all do different actions and animations).
+
 ## Summary
 In summary, the ItemFactory is a crucial part of our game's design, defining how in-game items work. These items can be things like weapons, tools, or plants that players can use. The factory uses a smart way of organizing things, making the game's code easier to manage.
 
