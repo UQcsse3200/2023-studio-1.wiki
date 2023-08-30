@@ -72,7 +72,7 @@ public void create() {
     updateDisplay();
 }
 ```
-*Note: Ideally, this code block is placed in the `create()` method for the component, as it is run when it is created*
+*Note: Ideally, this code block is placed in the `create()` method for the component, as it is run when the entity is created*
 
 
 ### Registering for daily updates
