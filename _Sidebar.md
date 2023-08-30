@@ -50,7 +50,7 @@
   * [Tractor](Tractor)
 </details>
 
-[Saving and Loading the game](Save Load game)
+[Save Load game](Save Load game)
 
 ## Game Engine
 [Getting Started](Getting-Started)
