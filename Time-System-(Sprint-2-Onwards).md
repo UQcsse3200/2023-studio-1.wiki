@@ -16,7 +16,7 @@ The `TimeService` class has various methods to track time and notify entities of
 
 ```Java
 public void update() {
-    // time is in ms
+    // this time will be in ms
     long timePassed = ServiceLocator.getTimeSource().getTimeSince(lastGameTime);
     lastGameTime = ServiceLocator.getTimeSource().getTime();
     if (paused) {
@@ -24,7 +24,7 @@ public void update() {
     }
     timeBuffer += timePassed;
     // If time elapsed isn't one hour in the game, do nothing
-    if (timeuffer < MS_IN_HOUR) {
+    if (timeBuffer < MS_IN_HOUR) {
         return;
     }
     hour += 1;
@@ -32,15 +32,14 @@ public void update() {
 
     // If hour is between 0 and 23, day hasn't elapsed, do nothing
     if (hour < 24) {
-        triggerHourUpdate();
-        return;
+	events.trigger("hourUpdate");
+	return;
     }
     hour -= 24;
-    triggerHourUpdate();
+    events.trigger("hourUpdate");
     day += 1;
-    triggerDayUpdate();
+    events.trigger("dayUpdate");
 }
-
 ```
 
 In this `update()` method, it will determine whether an hour/day has passed, and if so will notify registered entities that this has occurred. See more in the [usage](#Usage) section.
@@ -57,29 +56,19 @@ public void setPaused(boolean state) {
 }
 ```
 
-### Registering for hourly updates
+### Registering for time-based updates
 
-With this time system, you can register entities so that their actions are triggered after each in-game hour passes. To register for an hourly update, you must use both the `addListener()` method which is provided in the base game-engine and the `registerHourUpdate()` method which is provided in the `TimeService` class. The process to add an event handler for the hourly updates is as follows:
+With this time system, you can add event handlers for both hourly and daily updates. This way, every in-game hour/day, the registered event handler will be called for in-game events. To register for an hourly/daily updates, you must use both the `addListener()` method which is provided in the base game-engine on the event handler in the `TimeService` class.
 
-1. Register the event handler with the entity system with `entity.getEvents().addListener("hourUpdate", this::methodName)`.
-2. Add the entity to the list of registered entities in the time service with `ServiceLocator.getTimeService().registerHourUpdate(entity)`.
-
-As an example, to register the entity called `entity` to run the `updateDisplay()` method every in-game hour is as follows:
+As an example, to register the `updateDisplay()` method every in-game hour is as follows:
 
 ```Java
-public void create() {
-    super.create();
-    entity.getEvents().addListener("hourUpdate", this::updateDisplay);
-    ServiceLocator.getTimeService().registerHourUpdate(entity);
-    updateDisplay();
-}
+ServiceLocator.getTimeService().getEvents().addListener("hourUpdate", this::updateDisplay);
 ```
-*Note: Ideally, this code block is placed in the `create()` method for the component, as it is run when the entity is created*
+
+To run this method every in-game day you would use the following:
 
 
-### Registering for daily updates
-
-This process is very similar to regsistering an entity for hourly updates. The changes to use daily updates is as follows:
-
-* Change the `hourUpdate` event name to `dayUpdate`
-* Change the `registerHourUpdate()` method to `registerDayUpdate()`
+```Java
+ServiceLocator.getTimeService().getEvents().addListener("dayUpdate", this::updateDisplay);
+```
