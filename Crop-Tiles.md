@@ -45,7 +45,9 @@ A Desmos file has been created for other members of the studio to play around wi
 
 ## Dynamic Texture Updates
 So that users can view the status of a `CropTileComponent`, when the `update()` method of the `CropTileComponent` is called the texture of the relevant entity is updated to reflect this status.
-The Crop Tile becomes darker when overwatered or lighter when un-watered. Additionally, when a `CropTileComponent` is fertilised the texture changes to include yellow specks representing the fertiliser.
+The Crop Tile becomes darker when overwatered or lighter when un-watered. Additionally, when a `CropTileComponent` is fertilised the texture changes to include yellow specks representing the fertiliser.<br>
+![Plain Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/cropTile.png) ![Watered Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/watered_cropTile.png) ![Over-Watered Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/overwatered_cropTile.png)<br>
+![Fertilised Plain Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/cropTile_fertilised.png) ![Fertilised Watered Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/watered_cropTile_fertilised.png) ![Fertilised Over-Watered Crop Tile](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/overwatered_cropTile_fertilised.png)
 
 # Creating Crop Tiles
 Crop tiles can be created using the `TerrainCropTileFactory.createTerrainEntity()` method. A single `Vector2` parameter should be provided specifying the position of the created entity. Alternatively, two `float` values representing the x and y coordinates can be provided.
