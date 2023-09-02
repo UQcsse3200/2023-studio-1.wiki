@@ -54,6 +54,7 @@ The current implementation of the `spawn` command only spawns in two animals. Mo
 
 * `cow` - Cow
 * `chicken` - Chicken
+* `astrolotl` - Astrolotl
 
 
 The `x` and `y` parameters specify where to spawn the entity. If they are not provided, the entity will spawn on the player.
