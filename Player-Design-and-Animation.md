@@ -63,3 +63,6 @@ The player is also able to interact with objects and entities in the game world 
 ![interact_animation_right](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/a508cd9d-8ade-4560-bd83-4756bd2a93ba)
 ![interact_animation_back](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/28ce8d7c-215d-4e78-b9d0-f39406799b3f)
 ![interact_animation_front](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/4afe2f28-a518-4608-a7be-049b141f4b42)
+
+### Animation Frame Requirements
+All player animation frames must be `48x48` pixels, with the character centred in the frame. This is to ensure the sprite does not jump around awkwardly as with inconsistent frame sizes. Some variation on the positioning within the `48x48` frame is allowed if this is a conscious choice for a specific animation.
