@@ -2,8 +2,8 @@
 The `MissionManagerService` is a class that manages and tracks all in-game `Mission` progress. It stores a list of *all* `Achievement`s and a list of *active* `Quest`s (*Note: Completed quests are deleted once their reward is collected*).
 
 The `MissionManagerService` provides the following publicly accessible methods that all classes can use to interact with the system:
-- `MissionManagerService()` (constructor) - calls `register()` on all achievements in the array. Also sets up listening for hourly events with the `TimeService` and adds the `hourUpdate()` method as the event handler for this event.
-- `addQuest()` - adds a `Quest` to the list of active `Quest`s, calls its `register()` method
+- `MissionManagerService()` (constructor) - calls `registerMission()` on all achievements in the array. Also sets up listening for hourly events with the `TimeService` and adds the `hourUpdate()` method as the event handler for this event.
+- `addQuest()` - adds a `Quest` to the list of active `Quest`s, calls its `registerMission()` method
 - `hourUpdate()` - loops through all active `Quests` and calls their `updateExpiry()` method. If a `Quest` is mandatory, and has expired as a result of this update, a game over will be triggered
 
 For sprint 2, mandatory quests may not be implemented, as a method of handling *game over* has not been created.
@@ -16,10 +16,10 @@ The following methods have a default implementation:
 
 Below are descriptions of a variety of methods that should be overridden by anyone who would like to create their own in-game Missions.
 
-## register()
-The `register()` method is called when the Mission is registered to the `MissionManagerService`. In this method, you should add all of the event listeners to the `MissionManagerService` which your Mission will listen to (see Event listeners section for more details), using an enum from the `MissionEvent` enum class.
+## registerMission()
+The `registerMission()` method is called when the Mission is registered to the `MissionManagerService`. In this method, you should add all of the event listeners to the `MissionManagerService` which your Mission will listen to (see Event listeners section for more details), using an enum from the `MissionEvent` enum class.
 
-Say, for instance, you would like your Mission to listen to the “plant” event (triggered when a plant is planted, and given a reference to the type of plant planted), then you would add the following line to your `Mission`’s `register()` method:
+Say, for instance, you would like your Mission to listen to the “plant” event (triggered when a plant is planted, and given a reference to the type of plant planted), then you would add the following line to your `Mission`’s `registerMission()` method:
 
 ```java
 ServiceLocator.getMissionManager().getEvents().addListener(MissionEvent.PLANT);
