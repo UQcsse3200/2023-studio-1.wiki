@@ -39,6 +39,8 @@ This class variable is used to store whether a `TerrainTile` is traversable by a
 This class variable is used to store whether there is a stationary entity (such as a crop tile) that is located in the same grid position as the `TerrainTile`. Note that this variable is only a `boolean` and does not store or reference the entity which is located at the same position if the tile is occupied. There are three methods associated with this class variable, `isOccupied`, `setOccupied`, and `setUnOccupied` which return the value of the variable, set it to true and set it to false respectively.
 ####  `isTillable`
 This class variable is used to store whether a tile is tillable or not (can be used to plant crops). This is also defined during the `TerrainTile` initialisation based on the `terrainCategory` value. It has one associated method, `isTillable`, which returns the variable value.
+####  `cropTile`
+This class variable is used to store a `cropTile` entity which occupies the `terrainTile`. Is set to `null` when the class is initialised. There are three methods associated with this class variable, `getCropTile`, `setCropTile` and `removeCropTile` which returns the `cropTile` that occupies the `terrainTile`, sets the `cropTile` which occupies the `terrainTile` and removes the `cropTile` which occupies the `terrainTile` respectively.
 
 ## `TerrainTile` Sprites
 These sprites are supposed to display an 'Alien' planet's terrain so not all sprites will look exactly like earth terrain with different colours such as purple being used extensively.
