@@ -24,13 +24,11 @@ A plant has 7 stages of growth each represented by an integer. At each stage the
 
 **3 Juvenile**: the plant is showing signs of growth. Has 30% maximum health.
 
-**4 Producing**: the plant is starting to grow its produce and can soon be harvested. 60% maximum health.
+**4 Adult**: the plant is fully grown and is harvestable. The plant will no longer grow at this stage. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
 
-**5 Adult**: the plant is fully grown and is harvestable. The plant will no longer grow at this stage. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
+**5 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
 
-**6 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
-
-**7 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile.
+**6 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile.
 
 Growth will be determined by the type of plant and the state of the tile at which it is placed.
 
