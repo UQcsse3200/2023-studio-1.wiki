@@ -13,7 +13,7 @@ Usage:
 ## Aloe Vera Seed
 
 Purpose:
-- Used by the player to plant an Aloe Vera plant in the specified cropTile.
+- Used by the player to plant an Aloe Vera in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -21,7 +21,7 @@ Usage:
 ## Atomic Algae Seed
 
 Purpose:
-- Used by the player to plant an Atomic Algae plant in the specified cropTile.
+- Used by the player to plant an Atomic Algae in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -29,7 +29,7 @@ Usage:
 ## Cosmic Cob Seed
 
 Purpose:
-- Used by the player to plant a Cosmic Cob plant in the specified cropTile.
+- Used by the player to plant a Cosmic Cob in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -37,7 +37,7 @@ Usage:
 ## Deadly Nightshade Seed
 
 Purpose:
-- Used by the player to plant a Deadly Nightshade plant in the specified cropTile.
+- Used by the player to plant a Deadly Nightshade in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -45,7 +45,7 @@ Usage:
 ## Hammer Plant Seed
 
 Purpose:
-- Used by the player to plant a Hammer Plant plant in the specified cropTile.
+- Used by the player to plant a Hammer Plant in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -53,7 +53,7 @@ Usage:
 ## Horticultural Heater Seed
 
 Purpose:
-- Used by the player to plant a Horticultural Heater plant in the specified cropTile.
+- Used by the player to plant a Horticultural Heater in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -61,7 +61,7 @@ Usage:
 ## Space Snapper Seed
 
 Purpose:
-- Used by the player to plant a Space Snapper plant in the specified cropTile.
+- Used by the player to plant a Space Snapper in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
@@ -69,7 +69,7 @@ Usage:
 ## Tobacco Seed
 
 Purpose:
-- Used by the player to plant a Tobacco plant in the specified cropTile.
+- Used by the player to plant a Tobacco in the specified cropTile.
 
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
