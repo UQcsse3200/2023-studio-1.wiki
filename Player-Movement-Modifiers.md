@@ -1,6 +1,6 @@
 ##  Player Movement
 
-Firstly, the `TerrainTile` class is an object representing a tile on the map. It gives access to each given tile using a world coordinate position and stores the information associated with that tile. This includes tile characteristics such as its traversability given by `isTraversable` and a speed modifier given by `speed`. The speed variable modifies the player movement speed while they are situated over that tile. The modifiers are as follows.
+Firstly, the `TerrainTile` class is an object representing a tile on the map. It gives access to each given tile using a world coordinate position and stores the information associated with that tile. This includes tile characteristics such as its traversability given by `isTraversable` and a speed modifier given by `speed` for its tile type. For all traversable tiles, the speed variable modifies the player movement speed while they are situated over that tile. The modifiers are as follows and are subject to change.
 
 ### Path Movement Speed: 1.2
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathBottom.png)
