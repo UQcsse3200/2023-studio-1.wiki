@@ -28,6 +28,7 @@
 
 <details>
 <summary>Items</summary>
+
 * [Items](Items)
 * [Item types](Item-types)
 </details>
