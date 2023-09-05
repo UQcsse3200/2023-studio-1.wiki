@@ -26,7 +26,11 @@
 * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
 </details>
 
-[Items](Items)
+<details>
+<summary>Items</summary>
+* [Items](Items)
+* [Item types](Item-types)
+</details>
 
 [Map System](Map-System)
 
