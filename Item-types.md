@@ -9,8 +9,9 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the soil tile to fertilise it. A sprite change will occur on next `update()`.
 
+## Seeds
 
-## Aloe Vera Seed
+### Aloe Vera Seed
 
 Purpose:
 - Used by the player to plant an Aloe Vera in the specified cropTile.
@@ -18,7 +19,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Atomic Algae Seed
+### Atomic Algae Seed
 
 Purpose:
 - Used by the player to plant an Atomic Algae in the specified cropTile.
@@ -26,7 +27,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Cosmic Cob Seed
+### Cosmic Cob Seed
 
 Purpose:
 - Used by the player to plant a Cosmic Cob in the specified cropTile.
@@ -34,7 +35,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Deadly Nightshade Seed
+### Deadly Nightshade Seed
 
 Purpose:
 - Used by the player to plant a Deadly Nightshade in the specified cropTile.
@@ -42,7 +43,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Hammer Plant Seed
+### Hammer Plant Seed
 
 Purpose:
 - Used by the player to plant a Hammer Plant in the specified cropTile.
@@ -50,7 +51,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Horticultural Heater Seed
+### Horticultural Heater Seed
 
 Purpose:
 - Used by the player to plant a Horticultural Heater in the specified cropTile.
@@ -58,7 +59,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Space Snapper Seed
+### Space Snapper Seed
 
 Purpose:
 - Used by the player to plant a Space Snapper in the specified cropTile.
@@ -66,7 +67,7 @@ Purpose:
 Usage:
 - While holding the seed, press the action key next to or on the cropTile to plant it.
 
-## Tobacco Seed
+### Tobacco Seed
 
 Purpose:
 - Used by the player to plant a Tobacco in the specified cropTile.
