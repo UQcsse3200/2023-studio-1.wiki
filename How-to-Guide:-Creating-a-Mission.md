@@ -1,5 +1,5 @@
 # Introduction
-`Missions` represent any in-game tasks. They are a super class which cover two types of sub-classes, `Achievement`s and `Quest`s. Since each `Quest` and `Achievement` are unique in the types of information they track, the progression of `Quest`s and `Achievement`s are assisted through the use of the `MissionManagerService`. This page will contain information that you will be able to use to create your own `Quest` or `Achievement`.
+`Mission`s represent any in-game tasks. They are a super class of `Achievement`s and `Quest`s. Since each `Quest` and `Achievement` are unique in the types of information they track, the progression of `Quest`s and `Achievement`s are assisted through the use of the `MissionManagerService`. This page will contain information that you will be able to use to create your own `Quest` or `Achievement`.
 
 We will use an example `Mission` to demonstrate how this process should be done. The sample `Mission` will be a mandatory `Quest` to plant 50 crops within 10 days.
 # Common Steps
