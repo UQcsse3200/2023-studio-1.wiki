@@ -17,8 +17,8 @@
 ## Game Features
 <details>
 <summary>Animals</summary>
-* [Animals](Animals)
 
+* [Animals](Animals)
 </details>
 
 <details>
