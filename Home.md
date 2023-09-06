@@ -4,6 +4,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 **A recommended starting place is [Getting Started](Getting-Started).**
 
 ## Game Feature Links:
+* [Entity Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Movement-Modifiers)
 * [Tile System](https://github.com/UQcsse3200/2023-studio-1/wiki/Tile-System)
 * [Inventory](https://github.com/UQcsse3200/2023-studio-1/wiki/Inventory)
 * [Items](https://github.com/UQcsse3200/2023-studio-1/wiki/Items)
@@ -22,7 +23,6 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Plant Properties and Types](Plant-Properties-and-Types)
   * [Plant Configs](PlantConfigs)
   * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
-* [Player Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Movement-Modifiers)
 * [[Missions (Achievements and Quests) System]]
 * [Weather and Climate System](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System)
 * [Oxygen System](https://github.com/UQcsse3200/2023-studio-1/wiki/Oxygen-System-(In-development))
