@@ -19,7 +19,7 @@
 <summary>Animals</summary>
 
 * [Animals](Animals)
-* [Hostile Animals](Hostile Animals)
+* [Hostile Animals](Hostile-Animals)
 </details>
 
 <details>
