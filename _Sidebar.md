@@ -37,6 +37,8 @@
 
 [Menu Screens](Menu-Screens)
 
+[Player Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Movement-Modifiers)
+
 [UI Skin](UI-Skin)
 
 <details>
