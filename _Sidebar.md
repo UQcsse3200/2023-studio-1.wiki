@@ -15,7 +15,11 @@
 [Audio Influences](Audio-Influences)
 
 ## Game Features
-[Animals](Animals)
+<details>
+<summary>Animals</summary>
+* [Animals](Animals)
+
+</details>
 
 <details>
 <summary>Plants</summary>
