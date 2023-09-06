@@ -13,15 +13,11 @@ The `GameMap` class has the following public functions:
 * getTiledMap(): _returns the `TiledMap` instance stored in the `GameMap` class._
 * getEventHandler(): _returns the `EventHandler` instance stored in the `GameMap` class. _
 * getMapSize(): _Returns the `GridPoint2` instance which stores the size of the map._
-* getTile(int x, int y): _Returns the 'TerrainTile' instance at a certain position on the map._ **This is still under development as we further explore and test how coordinates work within the game system, resulting in this function and the following functions to not work as intended.**
-* worldCoordinatesToScreenPosition(int x, int y): _Conversion function that gets the centre of a tile from a coordinate position._
-* getTileTerrainCategory(int x, int y): _Returns the terrain category at a specified tile._
-* setTileTerrainCategory(TerrainTile.TerrainCategory terrainCategory, int x, int y): _Sets the terrainCategory at the specified tile to the provided terrainCategory._
-* isTileTraversable(int x, int y): _Returns whether the specified terrain is traversable._
-* isTileOccupied(int x, int y): _Returns whether the specified terrain is occupied._
-* setTileOccupied(int x, int y): _Sets the specified tile as being occupied._
-* setTileUnoccupied(int x, int y): _Sets the specified tile as being unoccupied._
-* isTileTillable(int x, int y): _Returns whether the specified terrain is tillable._
+* getTilegetTile(GridPoint2 gridPoint): _Returns the 'TerrainTile' instance at a certain position on the map. The values in the GridPoint2 class directly correlate to the coordinates of the TerrainTiles on the map layer._
+* getTilegetTile(Vector2 vector): _Returns the 'TerrainTile' instance at a certain position on the map. The values in the Vector2 class are transformed to get the corresponding TerrainTile on the map layer._
+* vectorToTileCoordinates(Vector2 vector): _Converts a Vector2 instance into a GridPoint2 instance representing the same TerrainTile position on the map layer._
+* tileCoordinatesToVector(GridPoint2 gridPoint2): _Converts a GridPoint2 instance into a Vector2 instance representing the same TerrainTile position on the map layer._
+
 
 ## UML Diagram of Map System
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/MapSystemUML.png)
