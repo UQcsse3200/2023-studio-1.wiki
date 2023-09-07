@@ -15,7 +15,7 @@ The design of the same save/load system involves serialising all important game 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Save-Load.png)
 
 ### File Format
-While many file formats exist and can be used for saving the game state, JSON was chosen due to its compatibility with built-in libgdx functions and human readability. The save format can take the form of something like this:
+While many file formats exist and can be used for saving the game state, JSON was chosen due to its compatibility with the built-in libgdx functions and it's human readability. The save format can take the form of something like this:
 
 ```
 {
@@ -62,13 +62,8 @@ While many file formats exist and can be used for saving the game state, JSON wa
 
 ```
 ### Serialisation/Deserialisation
-While many objects have a default serialisation method, the save/load system uses the libgdx Json functionality. This means that some objects must implement the "serializable" interface (write and read methods). For each game object that needed to be saved, the corresponding read/write methods were implemented. 
+While many objects have a default serialisation method, the save/load system uses the libgdx JSON functionality. This means that these objects must implement the "serializable" interface (write and read methods). For each game object that needed to be saved, the corresponding read/write methods were implemented accordingly. 
 
 ### Making a Savable Object
 To make a new object savable, it must implement the "Serializable" interface which consists of a read and write method. The specifics are outlined in the libgdx documentation https://libgdx.com/wiki/utils/reading-and-writing-json.
-From here, any state values (which are to be restored on load) need to specify how they are written to the Json file in the write method. The corresponding read method restores the state of the object from the given input Json. 
-
-
-### Save
-
-### Load
+From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON. 
