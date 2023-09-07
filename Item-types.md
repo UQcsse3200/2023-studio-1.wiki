@@ -12,6 +12,8 @@ Usage:
 - While holding the seed, press the action key next to or on the soil tile to fertilise it. A sprite change will occur on next `update()`.
 
 ## Seeds
+![Plant Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/baae992a-0214-4fd3-9ed5-fec645197791)
+
 
 ### Aloe Vera Seed
 
