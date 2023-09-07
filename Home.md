@@ -19,6 +19,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Tractor](Tractor)
 * Animals
   * [Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
+  * [Hostile Animals](Hostile Animals)
 * Plants
   * [Plant Component](Plant-Component)
   * [Plant Properties and Types](Plant-Properties-and-Types)
