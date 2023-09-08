@@ -66,6 +66,9 @@ The duration of the `Quest` is an integer representing the number of hours a `Qu
 ## Is the Quest mandatory?
 Mandatory `Quest`s are `Quest`s which will result in a game over if it expires before the `Quest` can be completed by the player. Most `Quest`s should probably not be mandatory, and it is probably a good idea to check with the studio if you would like to create a mandatory quest.
 
+## Resetting Quests
+Once `Quest`s have expired, they can be re-accepted by the player. In this case, the `Quest` needs to provide the logic for resetting itself. This logic needs to be implemented by overriding the `resetState()` method.
+
 ## Adding your Quests in-game
 To add your `Quest` in-game, you should call the `MissionManager`’s `addQuest()` method, with a reference to an instance of your `Quest` as the parameter. This will make your `Quest` available to the player through the in-game quest NPC.
 
