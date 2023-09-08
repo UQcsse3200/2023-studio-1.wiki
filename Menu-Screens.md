@@ -219,14 +219,18 @@ The UI has been implemented in the same way as the menu screens so therefore it 
 
 In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
 
-`lose = false;
- spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);`
+```Java
+lose = false;
+spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
+```
 
 When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
 
-`if (lose == true) {
+```Java
+if (lose == true) {
       game.setScreen(GdxGame.ScreenType.LOSESCREEN);
- }`
+ }
+```
 
 ### How to call the lose event
 
