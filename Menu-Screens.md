@@ -1,6 +1,6 @@
 # Menu Screens
 
-Details the design and implementation of the 3 menu screens and 1 introduction screen in the game. For more information about the design of UI components, please see [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin).
+Details the design and implementation of the 3 menu screens and 1 introduction screen in the game as well as the lose screen. For more information about the design of UI components, please see [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin).
 
 ## Main Menu Screen
 ### Design iterations 
@@ -210,3 +210,26 @@ The create() method is overridden and initialises the frame variable to 1 (assum
 }'
 
 Within the addActors() method, the current animation frame is loaded as an Image from the resources. The dimensions and position of the animation frame are set to cover the top half of the screen below the static menu. The frame counter is incremented, and the animation frame is added to the stage. A timestamp is recorded to control the frame rate. If the end of the animation is reached, the frame counter is reset to 1, allowing the animation to loop.
+
+# Lose Screen
+
+The UI has been implemented in the same way as the menu screens so therefore it does not need to be covered
+
+## Lose Game Event
+
+In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+
+`lose = false;
+ spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);`
+
+When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+
+`if (lose == true) {
+      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
+ }`
+
+### How to call the lose event
+
+The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
+
+`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
