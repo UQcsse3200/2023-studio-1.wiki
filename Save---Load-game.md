@@ -4,7 +4,7 @@
 To save simply bring up the menu screen (press escape [Esc]) and click 'Save', the rest will take of it self!
 
 ## Load
-###Loading your progress
+### Loading your progress
 To load the game simply click the 'continue' button on the main menu or 'load' on the pause screen, this should load you into where you left off!
 
 ## Programming choices
