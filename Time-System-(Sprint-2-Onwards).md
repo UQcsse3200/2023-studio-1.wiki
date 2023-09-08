@@ -50,7 +50,7 @@ In this `update()` method, it will determine whether an hour/day has passed, and
 
 In order to pause/resume the in-game time, the `setPaused(boolean state)` method should be used. Depending on the value of the `state` variable, the game will be paused/resumed which will affect the logic in the `update()` method.
 
-Pausing the game stops the physics enginer and entities from being updated in the `MainGameScreen` class.
+Pausing the game stops the physics enginer and entities from being updated in `Render()` in the `MainGameScreen` class.
 ```Java
 if (!ServiceLocator.getTimeService().isPaused()) {
     physicsEngine.update();
