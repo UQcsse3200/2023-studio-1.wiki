@@ -62,14 +62,8 @@ Pausing the game will also prevent animations from continuing. By setting the ti
 
 ```Java
 public void setPaused(boolean state) {
-		paused = state;
-		ServiceLocator.getTimeSource().setTimeScale(state ? 0 : 1);
-	}
-```
-
-```Java
-public void setPaused(boolean state) {
     paused = state;
+    ServiceLocator.getTimeSource().setTimeScale(state ? 0 : 1);
 }
 ```
 
@@ -90,5 +84,12 @@ To run this method every in-game day you would use the following:
 ServiceLocator.getTimeService().getEvents().addListener("dayUpdate", this::updateDisplay);
 ```
 
-
 ## Lose Timer
+
+The `update()` function will be checking to see if `day` reaches a certain date. When it does, it will trigger the "loseScreen" event to end the game.
+
+```Java
+if (day >= LOSE_DAY) {
+	ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen");
+}
+```
