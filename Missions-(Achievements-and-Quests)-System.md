@@ -21,7 +21,7 @@ The following methods have a default implementation:
 
 Below are descriptions of a variety of methods which should be overridden by anyone who would like to create their own in-game Missions.
 ## registerMission()
-The `registerMission()` method is called when the Mission is registered to the `MissionManager`. In this method, you should add all of the event listeners to the `MissionManager` which your Mission will listen to (see [[## Event listeners]] section for more details), using an enum from the `MissionEvent` enum class.
+The `registerMission()` method is called when the Mission is registered to the `MissionManager`. In this method, you should add all of the event listeners to the `MissionManager` which your Mission will listen to (see the Event listeners section for more details), using an enum from the `MissionEvent` enum class.
 
 Say, for instance, you would like your Mission to listen to the “plant” event (triggered when a plant is planted, and given a reference to the type of plant planted), then you would add the following line to your `Mission`’s `registerMission()` method:
 
