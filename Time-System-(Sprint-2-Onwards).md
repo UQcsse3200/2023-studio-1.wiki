@@ -50,6 +50,23 @@ In this `update()` method, it will determine whether an hour/day has passed, and
 
 In order to pause/resume the in-game time, the `setPaused(boolean state)` method should be used. Depending on the value of the `state` variable, the game will be paused/resumed which will affect the logic in the `update()` method.
 
+Pausing the game stops the physics enginer and entities from being updated in the `MainGameScreen` class.
+```Java
+if (!ServiceLocator.getTimeService().isPaused()) {
+    physicsEngine.update();
+    ServiceLocator.getEntityService().update();
+}
+```
+
+Pausing the game will also prevent animations from continuing. By setting the time scale in `GameTime` to 0, no time will be passing in game will prevent animations from updating (as they depend on delta time which will be 0 if time scale is 0).
+
+```Java
+public void setPaused(boolean state) {
+		paused = state;
+		ServiceLocator.getTimeSource().setTimeScale(state ? 0 : 1);
+	}
+```
+
 ```Java
 public void setPaused(boolean state) {
     paused = state;
@@ -72,3 +89,6 @@ To run this method every in-game day you would use the following:
 ```Java
 ServiceLocator.getTimeService().getEvents().addListener("dayUpdate", this::updateDisplay);
 ```
+
+
+## Lose Timer
