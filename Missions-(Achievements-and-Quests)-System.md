@@ -1,7 +1,7 @@
 # MissionManager
 The `MissionManager` is a class which manages and tracks all in-game `Mission` progress. It stores an array of *all* `Achievement`s, a list of *active* `Quest`s\* (`Quest`s that the player is currently attempting to complete), and a list of *selectable* `Quest`s (`Quest`s that the player is able to accept, although has not started).
 
-\* *Note: Completed quests are deleted once their reward is collected*
+\* *Note: Completed quests are to be deleted once their reward is collected*
 
 The `MissionManager` provides the following publicly accessible methods which all classes can use to interact with the system:
 - `MissionManager()` (constructor) - calls `registerMission()` on all achievements in the array. Also sets up listening for hourly events with the `TimeService` and adds the `hourUpdate()` method as the event handler for this event.
