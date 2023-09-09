@@ -15,8 +15,7 @@ Each hostile can hinder the player in a different way.
 
 
 ### Dragonfly
-<img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/13121e36-e57a-4efb-a508-fc6bfaa291e8">
-
+<img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
 
 ### Bat
 <img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
