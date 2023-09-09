@@ -6,7 +6,7 @@ To save simply bring up the menu screen (press escape [Esc]) and click 'Save', t
 
 ## Load
 ### Loading your progress
-### **// PAUSE SCREEN INTEGRATION WILL BE DONE BY TEAM 5 AS DISCUSSED IN DISCORD **
+### ** // PAUSE SCREEN INTEGRATION WILL BE DONE BY TEAM 5 AS DISCUSSED IN DISCORD **
 To load the game simply click the 'continue' button on the main menu or 'load' on the pause screen, this should load you into where you left off!
 
 ## Programming choices
