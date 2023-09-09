@@ -21,31 +21,39 @@ The behaviour entails the animal following the player if the player is within a 
 An animal enters a state of panic when they take damage. Animals run erratically for a certain duration and afterwards, they calm down and return to their default behaviour.
 
 ## Taming
-Taming is a mechanic in which a wild animal may be tamed by the player. An animal who is tamed will not run away from the player. 
+Taming is a mechanic in which a wild animal may be tamed by the player. Once tamed, a green ring will appear around the animal. A tamed animal will drop items that the player can use. Different animlas drop different items at different rates.
 
 An animal can be tamed by feeding them their **favourite food**. The player will need to figure out what food to feed the animal and this will encourage them to explore the various plants found in the [plant wiki](Plant-Properties-and-Types).
 
 Certain animals are more difficult to tame. The taming mechanic uses a randomiser to determine if an animal gets tamed. However, to prevent unnecessary frustration due to bad luck, a hidden maximum feeding threshold is set. When this threshold is met, the animal is tamed regardless of the probability result.
 
-Some behaviours of the animal after being tamed include: 
-* Staying within a certain radius of the player.
-* Potentially protecting the player from any hostile entities by either shielding the player or dealing damage to the hostile. 
-* Be a loyal companion to the player as the player embarks on different journeys throughout the game. 
+Example of tamed indicator:
+
+<img width="120" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/4bfbe93c-1754-4dff-9dba-e23dd5f29500">
+
+
+
+Some things that can be dropped by tamed animals: 
+* Eggs
+* Poop (fertiliser)
 
 
 ## Animal Species
 ### Galactic Grazer
 The Galactic Grazer is the most common animal species found on the planet. 
 
-<img width="237" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7b86c09e-8846-407a-9117-e02ce3b54766">
+<img width="246" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/c5a6f167-f1bf-4cdb-afca-d8fc7c36e5e1">
 
-Duller colours were chosen for the cow's sprite as to not distract the player as it will be the most common animal.
+A martian-green colour palette was chosen to emphasise the alien planet theme.
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
 **Characteristics**
 * Wanders
 * Is tameable
+* Drops fertiliser once tamed
+<img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/a139d2a2-dcc9-4618-8f8f-93e0b4a4fd1f">
+
 
 **Favourite Food**:
 [Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
@@ -64,6 +72,9 @@ Bright colours were chosen for the chicken as to make it easy to see when it is 
 * Wanders
 * Is tameable
 * Runs away from player
+* Lays eggs when tamed
+<img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/419ca31e-ced0-4741-98b3-c46b8a8728e5">
+
 
 **Favourite Food**:
 [Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
