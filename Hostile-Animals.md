@@ -9,7 +9,7 @@ Each hostile can hinder the player in a different way.
 
 ###Destroying crops
 
-## Animal Species
+## Hostile Species
 ### Oxygen Eater
 <img width="153" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/84a34327-2f80-4cb3-967f-b5a86cbaaf05">
 
@@ -19,4 +19,5 @@ Each hostile can hinder the player in a different way.
 
 
 ### Bat
-![Uploading image.png…]()
+<img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
+
