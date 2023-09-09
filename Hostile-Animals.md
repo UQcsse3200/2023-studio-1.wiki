@@ -22,3 +22,5 @@ Hostiles can destroy your plants.
 ### Bat
 <img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
 
+## Animations
+The hostile animations are handled in much the same way as the [animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals/)
