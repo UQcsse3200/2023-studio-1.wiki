@@ -3,16 +3,18 @@ Hostiles were added to make the game more dyanmic and increase player engagement
 ## Behaviours
 Each hostile can hinder the player in a different way. 
 
-###Attacking the player
+### Attacking the player
+Watch out! Hostiles can damage the player; keep a keen eye on your health.
 
-###Reducing the oxygen level of the planet
+### Consuming oxygen
+Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work.
 
-###Destroying crops
+### Destroying plants
+Hostiles can destroy your plants.
 
 ## Hostile Species
 ### Oxygen Eater
 <img width="153" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/84a34327-2f80-4cb3-967f-b5a86cbaaf05">
-
 
 ### Dragonfly
 <img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
