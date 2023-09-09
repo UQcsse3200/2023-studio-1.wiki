@@ -43,6 +43,13 @@ The PlantComponent class includes the following attributes and methods:
 * adultLifeSpan: The duration a crop plant lives before starting to decay from old age.
 * currentGrowthLevel: Used to determine when a plant enters a new growth stage (e.g from seedling to sprout)
 * cropTile: The associated CropTileComponent where the plant is planted.
+* growthstageThresholds: An array containing growth thresholds for different growth stages (e.g., Sprout, Juvenile, Adult).
+* sounds: An array holding the paths to sounds associated with the plant
+* currentMaxHealth: The current maximum health, limiting the plant's health at different growth stages.
+* maxHealthAtStages: An array specifying the maximum health a plant can have at different growth stages.
+* growthStageImagePaths: An array containing paths to images associated with various growth stages (e.g., Seedling, Sprout, Juvenile, Adult, Decaying).
+* numOfDaysAsAdult: Used to track the number of days a plant has been in the adult stage.
+* currentTexture: A "DynamicTextureRenderComponent" representing the current texture based on the growth stage.
 
 For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
 
