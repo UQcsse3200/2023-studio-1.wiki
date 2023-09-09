@@ -82,6 +82,13 @@ For example, the entity class requires saving the position vector and array of a
 ```
 This code creates new attributes for Entity type, x position and y position. It then iterates through the entity's components and writes them to the file (according to their implementation of the write method). 
 
+#### Design Choices for Unobfuscated Save Files
+Easy Access to Game State
+
+One of the primary design choices made in the development of the save/load system for this game is the decision to keep the save file unobfuscated. This means that the save file is human-readable and easily accessible. There are several compelling reasons for this choice:
+
+Development and Testing: During the game's development phase, having easy access to the game state in a clear and readable format is invaluable. It allows developers to troubleshoot issues, inspect the current state of the game, and customize test cases with ease. This transparency accelerates the debugging and testing process, ultimately leading to a more stable and polished game.
+
 ### Making Your Own Savable Object
 To make a new object savable, it must implement the "Serializable" interface which consists of a read and write method. The specifics are outlined in the libgdx documentation https://libgdx.com/wiki/utils/reading-and-writing-json.
 From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON.
