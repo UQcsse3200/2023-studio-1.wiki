@@ -17,7 +17,7 @@ The design of the same save/load system involves serialising all important game 
 ### File Format
 While many file formats exist and can be used for saving the game state, JSON was chosen due to its compatibility with the built-in libgdx functions and it's human readability. The save format can take the form of something like this:
 
-```
+```json
 {
    "player":{
       "Entity":"Player",
@@ -62,8 +62,26 @@ While many file formats exist and can be used for saving the game state, JSON wa
 
 ```
 ### Serialisation/Deserialisation
-While many objects have a default serialisation method, the save/load system uses the libgdx JSON functionality. This means that these objects must implement the "serializable" interface (write and read methods). For each game object that needed to be saved, the corresponding read/write methods were implemented accordingly. 
+While many objects have a default serialisation method, the save/load system uses the libgdx JSON functionality. This means that these objects must implement the "serializable" interface (write and read methods). For each game object that needed to be saved, the corresponding read/write methods were implemented accordingly.
+For example, the entity class requires saving the position vector and array of all the associated components. This meant the write method was required to export this information to the JSON file.
 
-### Making a Savable Object
+```java
+  public void write(Json json) {
+    json.writeValue("Entity", getType());
+    float posX = position.x;
+    float posY = position.y;
+    json.writeValue("x", posX);
+    json.writeValue("y", posY);
+    json.writeObjectStart("components");
+    for (Component c : createdComponents) {
+      c.write(json);
+    }
+    json.writeObjectEnd();
+  }
+
+```
+This code creates new attributes for Entity type, x position and y position. It then iterates through the entity's components and writes them to the file (according to their implementation of the write method). 
+
+### Making Your Own Savable Object
 To make a new object savable, it must implement the "Serializable" interface which consists of a read and write method. The specifics are outlined in the libgdx documentation https://libgdx.com/wiki/utils/reading-and-writing-json.
-From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON. 
+From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON.
