@@ -1,4 +1,7 @@
-Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. The introduction of hostiles also justifies the inclusion of weapons which add an additional layer of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. 
+[The page is still under construction]
+
+Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. The 
+introduction of hostiles also justifies the inclusion of weapons which add an additional layer of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. 
 
 ## Behaviours
 Each hostile can hinder the player in a different way. 
@@ -23,7 +26,7 @@ Hostiles can destroy your plants, hindering your ability to maintain the farm.
 <img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
 
 ## Animations
-The hostile animations are handled in much the same way as the [animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals/#Animations)
+The hostile animations are handled in much the same way as they are for [animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals/#Animations)
 
 ## Adding new Animal EntityTypes
 Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game
