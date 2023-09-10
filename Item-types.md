@@ -1,6 +1,9 @@
 # Items
 All Items will have images/art in the real game. Currently the sprites are incomplete.
 
+All items share the structure shown in the following UML Diagram:
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/itemUML.png">
+
 ## Fertiliser
 ![Fertilise Interaction](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/bb5235a5-45b0-43e8-8e23-0d35347f81cb)
 
