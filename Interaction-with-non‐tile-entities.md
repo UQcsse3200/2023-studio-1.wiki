@@ -3,6 +3,41 @@ The `InteractionDetector` is a component designed to handle interaction detectio
 # Functionality
 The `InteractionDetector` component provides the following functionality:
 - `InteractionDetector` (constructor) - takes in a float for detection range, to be added as a component to entity.
+- `getEntitiesInRange` - returns all entities within range.
+- `getEntitiesTowardsDirection` - Since player has 4 directions, provides method to filter entities range towards direction
+- `getEntitiesTowardsPosition` - Converts position to direction in relation to entity and returns entities towards direction.
+- `getNearest` - takes a list of entities and returns nearest to current entity.
+- `getSuitableEntities` - takes an ItemType (or null) and position, and returns a filtered list on entities depending on input.
 
+# Usage
+Add desired `ItemType` to `getSuitableEntities()` function in `InteractionDetector`, e.g.
+```
+case FOOD -> {
+  entities.removeIf(entity -> entity.getComponent(TamableComponent.class) == null);
+  entities.removeIf(entity -> entity.getComponent(TamableComponent.class).isTamed()); //TODO: axolotl? handle that
+  return getNearest(entities);
+}
+```
+Add `ItemType` to `ItemActions`, e.g. 
+```
+case FOOD -> {
+  if (interactionCollider == null) {
+    return false;
+  }
+  resultStatus = feed(interactionCollider.getSuitableEntities(ItemType.FOOD, mouseWorldPos));
+  return resultStatus;
+}
+```
+Handle returned entities from `getSuitableEntities` in `ItemActions`, e.g.
+```
+private boolean feed(List<Entity> feedableEntities) {
+   if (feedableEntities.size() != 1) {
+    return false;
+   }
 
+  feedableEntities.get(0).getEvents().trigger("feed");
+  return true;
+}
+```
 
+A sequence diagram for feeding entities on click is shown below.
