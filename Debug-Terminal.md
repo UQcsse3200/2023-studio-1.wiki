@@ -59,6 +59,10 @@ The current implementation of the `spawn` command only spawns in two animals. Mo
 
 The `x` and `y` parameters specify where to spawn the entity. If they are not provided, the entity will spawn on the player.
 
+## UML Diagram
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/gameCommandsUML.png">
+
 
 
 
