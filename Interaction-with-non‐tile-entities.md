@@ -41,7 +41,7 @@ private boolean feed(List<Entity> feedableEntities) {
 ```
 The above code now allows the player to feed animals. Clicking in a certain direction will allow the player feed the nearest feedable entity at that direction, given that the player is holding a `ItemType.FOOD` and that the feedable entity is within range.
 [[https://github.com/UQcsse3200/2023-studio-1/blob/168-implement-alien-animals-advanced/assets/wiki/InteractionDetector/InteractionDetectorDiagram.png]]
-[[assets/wiki/InteractionDetector/InteractionDetectorDiagram.png]]
+[[https://github.com/UQcsse3200/2023-studio-1/blob/168-implement-alien-animals-advanced/assets/wiki/InteractionDetector/InteractionDetectorDiagram.png]]
 A sequence diagram for feeding entities on click is shown below.
 [[https://github.com/UQcsse3200/2023-studio-1/blob/168-implement-alien-animals-advanced/assets/wiki/InteractionDetector/FeedAnimalSequenceDiagram.png]]
 
