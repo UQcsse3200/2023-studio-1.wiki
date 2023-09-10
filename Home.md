@@ -29,7 +29,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [[How-to Guide: Creating a Mission]] 
   * [[How-to Guide: Creating a Reward]]
 * [Weather and Climate System](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System)
-* [Oxygen System](https://github.com/UQcsse3200/2023-studio-1/wiki/Oxygen-System-(In-development))
+* [Oxygen System](https://github.com/UQcsse3200/2023-studio-1/wiki/Oxygen-System)
 * [Lighting System](Lighting-System)
 * [Save Load](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
 
