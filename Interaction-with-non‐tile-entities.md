@@ -48,4 +48,4 @@ The implementation of the InteractionDetector component was driven by several ke
 - Game Requirements: The game needed a system to detect and interact with nearby non-tile entities, such as NPCs.
 - Consistent Gameplay: The existing psuedo-click controls for non-tile entities were emulated, ensuring a uniform player experience.
 - Directional Alignment: Controls were limited to four directions, aligning with the player character's animations for a cohesive visual experience.
-- Efficiency: Previous implentation idea was to loop over all entities in GameArea. This InteractionDetector employs hitbox detection, making it more -efficient as the game scales.
+- Efficiency: Previous implentation idea was to loop over all entities in GameArea. This InteractionDetector employs hitbox detection, making it more efficient as the game scales.
