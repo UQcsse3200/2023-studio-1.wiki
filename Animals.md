@@ -127,3 +127,6 @@ A prefix (in this case RUN_PREFIX) is defined here as is the case cross all anim
 
 ## Adding new Animal EntityTypes
 Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game
+
+## Adding interactions with animals and other non-tile entities
+Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
