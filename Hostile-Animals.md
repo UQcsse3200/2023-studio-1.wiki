@@ -24,3 +24,6 @@ Hostiles can destroy your plants.
 
 ## Animations
 The hostile animations are handled in much the same way as the [animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals/#Animations)
+
+## Adding new Animal EntityTypes
+Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game
