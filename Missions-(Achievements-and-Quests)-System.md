@@ -67,6 +67,16 @@ A `StatReward` is a reward which, on `collect()`, will permenantly or temporaril
 ### MultiReward
 A `MultiReward` is constructed with a list of rewards (e.g., 2 `ItemReward`s and a `StatReward`). On `collect()`, a `MultiReward` will collect all of the rewards in it’s list.
 
+# UML Diagram
+Below is a UML overview of the core classes in the system (ignoring specific implementations).
+
+![Missions System UML](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/4b489eea-2ae1-4c88-92d7-20667307f0d0)
+
+# Testing
+The classes `MissionManager`, `Mission`, `Achievement`, `Quest` and `Reward` all have 100% testing code coverage. The `StatReward` and `ItemReward` implementations of the `Reward` class also have 100% coverage. Any additional `Quest`s, `Achievement`s and `Reward`s made by studio members should not affect the testing suites.
+
+Studio members are welcome to add JUnit5 testing for any `Achievement`s, `Quest`s or `Reward`s they add, although this is not strictly necessary, as the abstract classes have already been covered by testing suites. Instead, it is recommended studio members complete in-game testing on any such added implementations.
+
 # Past Designs & Design Process
 ## Milestones
 In a previous iteration of the Missions System design, the way through which `Quest`s would offer `Reward`s to the player was different. Instead of a `Quest` simply being complete or incomplete (and only allowing the player the ability to receive a reward upon the completion of the entire `Quest`), the team considered implementing `Quest` completion through the use of `Milestone`s.
