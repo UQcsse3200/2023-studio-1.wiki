@@ -13,7 +13,7 @@ An OxygenLevel interface to be implemented by this singleton class as well as an
 ## Implements:
 ### OxygenLevel interface
 An interface of the primary methods for an oxygen-holding object, initially just the planet.
-### PlanetOxygenController
-A singleton 'subject' class used to log and report on oxygen production and consumption on the planet.
-### OxygenLevelDisplay?
+### PlanetOxygenService
+A singleton class used to log and report on oxygen production and consumption on the planet.
+### OxygenLevelDisplay
 
