@@ -35,3 +35,7 @@ In summary, the ItemFactory is a crucial part of our game's design, defining how
 
 To create new items, like a hoe, we start with a basic item and then add specific features to it. This way of building items lets us create a lot of different things in the game without making the code overly complicated. This makes the game development process smoother and gives designers the flexibility to create a variety of items for players to interact with.
 
+## Programming decisions
+Items being an Entity was a constant discussion within our team as it is not intuitive for them to be Entities. However keeping them under the ECS model increases the ease of use for other people using our code and since the are pseudo-entities (unregistered so they don't call update) they don't take up much CPU/GPU power. The other solution would be to decode and encode the item on pickup which would decrease the amount of size the entities take up. However this would increase the difficulty of making a new Item and this went against our original idea of how the Items should work. We tried to mitigate the issue of having entities stored by having a maximum of 30 entities in the inventory, as the inventory array only stored unique values and a HashMap was used to deal with count and position which reduced the load items have on the game.
+
+
