@@ -41,6 +41,7 @@ private boolean feed(List<Entity> feedableEntities) {
 ```
 
 A sequence diagram for feeding entities on click is shown below.
+[[https://github.com/UQcsse3200/2023-studio-1/blob/168-implement-alien-animals-advanced/assets/wiki/InteractionDetector/FeedAnimalSequenceDiagram.png]]
 
 # Reasoning behind Implementation
 The implementation of the InteractionDetector component was driven by several key factors:
