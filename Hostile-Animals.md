@@ -10,7 +10,7 @@ Watch out! Hostiles can damage the player; keep a keen eye on your health.
 Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work.
 
 ### Destroying plants
-Hostiles can destroy your plants.
+Hostiles can destroy your plants, hindering your ability to maintain the farm. 
 
 ## Hostile Species
 ### Oxygen Eater
