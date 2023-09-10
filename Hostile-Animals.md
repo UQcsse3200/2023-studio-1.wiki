@@ -1,7 +1,6 @@
 [The page is still under construction]
 
-Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. The 
-introduction of hostiles also justifies the inclusion of weapons which add an additional layer of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. 
+Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. They add an additional layer of complexity to the gameplay by actively working against the player's goals. The introduction of hostiles also justifies the inclusion of weapons which add an additional layer of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. 
 
 ## Behaviours
 Each hostile can hinder the player in a different way. 
