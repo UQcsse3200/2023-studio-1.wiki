@@ -14,7 +14,7 @@ Add desired `ItemType` to `getSuitableEntities()` function in `InteractionDetect
 ```
 case FOOD -> {
   entities.removeIf(entity -> entity.getComponent(TamableComponent.class) == null);
-  entities.removeIf(entity -> entity.getComponent(TamableComponent.class).isTamed()); //TODO: axolotl? handle that
+  entities.removeIf(entity -> entity.getComponent(TamableComponent.class).isTamed()); 
   return getNearest(entities);
 }
 ```
