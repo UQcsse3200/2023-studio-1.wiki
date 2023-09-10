@@ -11,6 +11,7 @@ The `InteractionDetector` component provides the following functionality:
 
 # Usage
 The code below outlines how to enable player to feed animals on click based on the held item.
+
 Add desired `ItemType` to `getSuitableEntities()` function in `InteractionDetector`, e.g.
 ```
 case FOOD -> {
