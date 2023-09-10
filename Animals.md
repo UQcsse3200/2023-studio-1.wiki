@@ -2,6 +2,15 @@ Animals were added to the game to flesh out the farming theme and add an extra l
 
 From an implementation perspective, most of the animals have very similar code, so if you want to see how to implement and spawn your own animals into the game look at the NPCFactory, AnimalAnimationController and ForestGameArea classes and the /source/core/assets/images/animals directory. Just follow what has been done for existing animals and you should be good.
 
+## UML Diagrams
+### Running Away Task
+
+### Follow Task
+
+### Panic Task
+
+### Tamable Component
+
 ## Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as tasks that can be added to the AITaskComponent. Details on how to use this to implement your own behaviours can be found [here](AI). The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
 
