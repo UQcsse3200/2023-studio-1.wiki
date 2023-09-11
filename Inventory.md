@@ -6,8 +6,11 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 
 At the core of the inventory lies an ensemble of compelling features. Our hotbar selection mechanism grants players swift access to their most crucial tools and items using efficient hotkeys, enabling them to respond promptly to changing situations. Additionally, the inventory system embraces the idea of item stacking, allowing players to efficiently manage and conserve space by stacking multiple identical items within a single inventory slot. This feature enhances player engagement and streamlines inventory management. Moreover, the inventory can house a diverse array of item types, ranging from indispensable tools to precious crops and enigmatic alien flora, thereby creating a multifaceted gameplay experience. The system's versatility extends to item interactions, enabling players to deploy items, equip gear, consume resources, and strategically drop items, fostering dynamic decision-making within the game's ecosystem. Furthermore, the ability to sort and rearrange items in the inventory fosters a sense of organization and empowers players to tailor their inventory layout to their individual preferences. 
 
+# Sequence Diagram for Inventory System 
+The following sequence diagram describes the relationship between the entities and classes for this system, these are the `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay` and `PlayerFactory`.  
+
 # UML Diagram for Inventory System 
-The following UML diagram describes the relationships and interactions between the different components used in order to implement the players inventory.  It describes the relationships between the `InventoryComponent`, `Entity`, `Keyboard Player Input Component`, `Player`, `Inventory Display`, `Toolbar Display`and `Player Factory` 
+The following UML diagram describes the relationships and interactions between the different components used in order to implement the players inventory.  It describes the relationships between the `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay` and `PlayerFactory`.  
 
 [View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/a0dae48bfddd3b5d74ca28a8006964a316b2185e/assets/wiki/uml%20diagram%20for%20inventory%20team%20(1).png)
 
