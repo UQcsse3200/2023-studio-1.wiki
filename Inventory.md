@@ -50,6 +50,7 @@ There is a lot of inventory functionality that was missing during the first spri
 - **Generic Inventory**: The inventory itself should be generalised so that other entities besides the player are able to have an inventory, opening the door for shops and customisable animals and vehicles etc
 - **Drag and Drop Items**: Items should be able to be dragged and dropped into the inventory as well as having the ability to rearrange via drag and drop within the inventory 
 
+The next sprint should be sued to add these additional functionalities to the inventory so that it can be completed and working effectively within the broader game. 
 
 # Sprint Two Implementation
 ## Features Implementation
