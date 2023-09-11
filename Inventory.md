@@ -55,8 +55,8 @@ The next sprint should be sued to add these additional functionalities to the in
 # Sprint Two Implementation
 ## Features Implementation
 Within the second sprint the inventory functionality and user interface was refined to its full functionality, the following features were effectively implemented:
-- **Displaying Items**: 
-- **Picking Up Items**: 
+- **Displaying Items**: Items within the inventory can now be seen displayed in the toolbar and inventory UI components specifically `ToolbarDisplay` and `InventoryDisplay`. This new display also comes with the addition of a new class used to hold information regarding item in the inventory that being `ItemSlot`, which is an extension of the `Stack` class.  Meaning it is possible to stack multiple images and label into and onto an instance of `ItemSlot`.  
+- **Picking Up Items**: Now once a player collides with an item that is on the map, they item will disappear and appear in the next empty slot of the player's invnetory. 
 - **Displaying Item Count**: 
 - **Rearranging Items**: 
 - **Toolbar Hotkey Labeling**: 
