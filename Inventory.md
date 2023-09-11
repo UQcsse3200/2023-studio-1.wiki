@@ -72,7 +72,7 @@ The user interface for the second sprint refines that of the first in terms of t
 **Sprint 2 Toolbar User Interface**
 
 As can be seen below the sprint one toolbar user interface only includes the slots for the items t be held in. Furthermore, it does not have any labels for the hotkeys to shows the player which item slot each key corresponds to. 
-![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/ItemSelection.png)
+![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/toolbarv2.png)
 
 **Sprint 2 Inventory User Interface**
 
