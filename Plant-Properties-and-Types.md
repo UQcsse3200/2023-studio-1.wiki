@@ -120,7 +120,7 @@ Name: Atmoic Algae
 
 Type: PRODUCTION
 
-Description: (Unknown)
+Description: A highly efficient oxygen-producing plant.
 
 Ideal water level: 0.7
 
@@ -132,7 +132,7 @@ Maximum health: 100:
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/d0394727-7b8f-4752-ad58-f60a616cadab)
 
 
-## atropaBelladonna
+## nightshade
 
 Name: Deadly Nightshade
 
