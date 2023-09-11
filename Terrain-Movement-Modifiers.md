@@ -1,6 +1,9 @@
-##  Terrain Movement Modifiers
+##  Terrain Movement Modifiers Overview
+The `TerrainTile` class contains a private float _speedModifier_ variable which is used to represent a speed modifier to be applied to entities traversing on top of the tile. It is to act as a simple multiplier which should be used to scale the velocity vector of entities. The _speedModifier_ attribute is accessed through the `GameMap` class using the **getTile** method to return a TerrainTile and the **getSpeedModifier** method to get the speed modifier.
 
-Firstly, the `TerrainTile` class is an object representing a tile on the map. It gives access to each given tile using a world coordinate position and stores the information associated with that tile. This includes tile characteristics such as its traversability given by `isTraversable` and a speed modifier given by `speed` for its tile type. For all traversable tiles, the speed variable modifies the entities movement speed while they are situated over that tile. The modifiers are as follows and are subject to change.
+The `TerrainTile` class also contains a private boolean _isTraversable_ value which is used to determine if a tile is traversable or not. Non-traversable tiles are enforced via the spawning of 'invisible' entities which have collision boxes to prevent players from moving onto the tiles.
+
+## s
 
 ### Path Movement Speed: 1.2
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathBottom.png)
