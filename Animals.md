@@ -2,22 +2,6 @@ Animals were added to the game to flesh out the farming theme and add an extra l
 
 From an implementation perspective, most of the animals have very similar code, so if you want to see how to implement and spawn your own animals into the game look at the NPCFactory, AnimalAnimationController and ForestGameArea classes and the /source/core/assets/images/animals directory. Just follow what has been done for existing animals and you should be good.
 
-## UML Diagrams
-### Running Away Task
-![RunAwayTaskUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/897749f6-99cb-4b73-af49-9e7edd204542)
-
-### Tamable Component
-![TamableComponentUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1e2eeb78-60b2-485b-9284-d0f32091939c)
-
-## Animal Components
-### Base Animal
-When creating each animal, a base animal entity is used to add components that are shared across each animal.
-<img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
-
-### Example Entity - Chicken
-After creating the base animal, further components are added to each animal depending on its type. The following diagram shows what components are added to the chicken entity.
-<img width="829" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/2d342b5a-0ab8-4906-962f-6e72092fb889">
-
 ## Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as tasks that can be added to the AITaskComponent. Details on how to use this to implement your own behaviours can be found [here](AI). The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
 
@@ -112,6 +96,22 @@ The purple sprite variant was chosen as to match the player character and make i
 
 **Favourite Food**:
 [Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
+
+## Animal Components
+### Base Animal
+When creating each animal, a base animal entity is used to add components that are shared across each animal.
+<img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
+
+### Example Entity - Chicken
+After creating the base animal, further components are added to each animal depending on its type. The following diagram shows what components are added to the chicken entity.
+<img width="829" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/2d342b5a-0ab8-4906-962f-6e72092fb889">
+
+## UML Diagrams
+### Running Away Task
+![RunAwayTaskUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/897749f6-99cb-4b73-af49-9e7edd204542)
+
+### Tamable Component
+![TamableComponentUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1e2eeb78-60b2-485b-9284-d0f32091939c)
 
 ## Animations
 
