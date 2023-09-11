@@ -9,7 +9,12 @@ From an implementation perspective, most of the animals have very similar code, 
 ### Tamable Component
 ![TamableComponentUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1e2eeb78-60b2-485b-9284-d0f32091939c)
 
-## Class Diagrams
+## Animal Components
+### Base Animal
+<img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
+
+### Chicken
+<img width="829" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/2d342b5a-0ab8-4906-962f-6e72092fb889">
 
 ## Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as tasks that can be added to the AITaskComponent. Details on how to use this to implement your own behaviours can be found [here](AI). The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
