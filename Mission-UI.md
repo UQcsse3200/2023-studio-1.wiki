@@ -1,4 +1,4 @@
-The mission UI can be accessed in game through the Questgiver NPC.
+The mission UI can be accessed in game through interacting with the Questgiver NPC.
 
 ## Questgiver NPC Entity
 _add info here_
