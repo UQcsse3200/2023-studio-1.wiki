@@ -26,7 +26,7 @@ The design of the full inventory follows suit from the tool bar. It is broken up
 ## Features Implemented
 - **Basic UI**: A fundamental user interface was created to represent the players inventory and toolbar which are implemented through the `ToolbarDisplay` and `InventoryDisplay` components. These extend the games base `UI Component` and utilise lidGDX's built in `Window`, Table` and `Stack` classes in order to create the user interface. 
 - **Inventory Backend**: Through the use of the `Inventory Component` class which is an extension of the base `Component` class, the inventory was implemented as a java `ArrayList` that contains objects of the `Entity` class. Basic methods such as getInventory, addItem, removeItem etc have been implemented 
-- **Backend Tests**: A test suite that covers the basic functionality of the inventory has been implemented so that the basic backend functionalities can be tested
+- **Backend Tests**: A test suite that covers the basic functionality of the inventory has been implemented so that the basic backend functionalities can be tested. These were implemented through the use of basic Junit tests. 
 
 ## Sprint One User Interface
 Below shows the user interface as of the end of sprint one for the toolbar and for the inventory.  This interface will be the basis used to make srue functionality is working correctly and subject to refinement during the last sprint to sharpen up the user interface to more closely align to the design show above. 
