@@ -8,6 +8,11 @@ This implementation of the time system provides working in-game time, where each
 
 The aim of this revamped time version is to give entities the ability to perform actions based on the in-game time. Additionally, coupling should be reduced between our in-game time system and the time tools provided in the base game engine. To reduce unnecessary processing, entities behaviours that are time-based (eg: plant growing) should only be triggered on time events (eg: time advances by one hour). This way entities are not required to know anything about the time other than it just advances. 
 
+## UML Diagram
+Compared to the V1 time system, there are a lot fewer interactions between the `GameTime`, `GameTimeDisplay` and `TimeService`.  
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/7c6a4a04-aef5-4534-a5c3-9bb450ddb0d0)
+
+
 ## Implementation
 
 In the base game-engine a `GameTime` class is provided. This is a service that controls the game time and can calculate various time metrics (eg: time since last frame was drawn, time since game started). To control the in-game time the `TimeService` class was created which controls and keeps track of the in-game time. Since the `GameTime` class was provided in the base engine, the descision was made to create another class that uses `GameTime` rather than adding functionality to the `GameTime` class.
