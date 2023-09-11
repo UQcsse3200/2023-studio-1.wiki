@@ -40,7 +40,7 @@ An integer representing the number of cycles a plant can exist at the Adult Grow
 
 
 # Plant Types
-
+There are a total of 6 different plants. 
 
 ## cosmicCob
 
@@ -57,6 +57,7 @@ Adult lifespan: 5
 Maximum health: 400
 
 ![corn_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1db88c4b-ab32-4cda-9436-87eb2331e7db)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/2b7169ad-a0b2-4aac-9d64-a42fbceffb55)
 
 
 ## aloeVera
@@ -74,6 +75,7 @@ Adult lifespan: 5
 Maximum health: 300:
 
 ![aloevera_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7e4ad71a-0757-4ad7-851c-b0689adfcdd8)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/f69620b7-3711-409f-97f0-305f87131506)
 
 
 ## hammerPlant
@@ -91,6 +93,7 @@ Adult lifespan: 5
 Maximum health: 200:
 
 ![hammer_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/a643cf4e-d98d-4ad7-9d7f-ab5b4e09f5a5)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/0dea7e89-5153-496a-9f73-55e6d2feca75)
 
 
 ## venusFlyTrap
@@ -108,6 +111,7 @@ Adult lifespan: 5
 Maximum health: 400:
 
 ![venus_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7c4cd490-91ed-45f0-b439-6ccc4f60e05e)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/e8537eeb-6442-459f-9e04-67073927d846)
 
 
 ## waterWeed
@@ -125,6 +129,7 @@ Adult lifespan: 5
 Maximum health: 100:
 
 ![waterweed_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/fd4f2666-8696-4a1d-8cbc-3f5298452cce)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/d0394727-7b8f-4752-ad58-f60a616cadab)
 
 
 ## atropaBelladonna
@@ -142,6 +147,7 @@ Adult lifespan: 5
 Maximum health: 200
 
 ![belladona_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/db53b3e7-d309-4e30-a591-69f6e472cc94)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/2087a70b-f471-4372-b289-9f126e0e1140)
 
 
 ## Destroy Animation
