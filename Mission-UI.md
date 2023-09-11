@@ -1,7 +1,7 @@
 The mission UI can be accessed in game through interacting with the Questgiver NPC.
 
 ## Questgiver NPC Entity
-The Questgiver NPC entity is an entity that the player can interact with to access the mission display.
+The Questgiver NPC entity is an entity that the player can interact with to access the mission display. This is done by pressing E when the player is close to (in range of) the questgiver.
 
 ![questgiver](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/64fd6e50-6b3f-4fce-a22d-840fe573e87e)
 <img width="181" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3b879a09-3528-471d-a456-60fb26d6fef6">
