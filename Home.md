@@ -4,13 +4,13 @@ You can use the navigation bar on the right to find the page you're looking for.
 **A recommended starting place is [Getting Started](Getting-Started).**
 
 ## Game Feature Links:
-* [Entity Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Movement-Modifiers)
 * [Tile System](https://github.com/UQcsse3200/2023-studio-1/wiki/Tile-System)
 * [Inventory](https://github.com/UQcsse3200/2023-studio-1/wiki/Inventory)
 * [Items](https://github.com/UQcsse3200/2023-studio-1/wiki/Items)
   * [ItemPickupComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Item-Pickup-Component)
 * Map System
   * [Map System](https://github.com/UQcsse3200/2023-studio-1/wiki/Map-System)
+  * [Entity Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Movement-Modifiers)
 * [Menu Screens](https://github.com/UQcsse3200/2023-studio-1/wiki/Menu-Screens)
 * [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin)
 * [Time System](https://github.com/UQcsse3200/2023-studio-1/wiki/Time-System)
