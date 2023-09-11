@@ -58,11 +58,12 @@ Within the second sprint the inventory functionality and user interface was refi
 - **Displaying Items**: Items within the inventory can now be seen displayed in the toolbar and inventory UI components specifically `ToolbarDisplay` and `InventoryDisplay`. This new display also comes with the addition of a new class used to hold information regarding item in the inventory that being `ItemSlot`, which is an extension of the `Stack` class.  Meaning it is possible to stack multiple images and label into and onto an instance of `ItemSlot`.  
 - **Picking Up Items**: Now once a player collides with an item that is on the map, they item will disappear and appear in the next empty slot of the player's inventory. This was implemented through the addition of a new class `itemPickupComponent` created by the items teams that places the item inside the `InventoryCompoennt` via the addItem method. 
 - **Displaying Item Count**: Once items are within the inventory the player is able to stack them onto of each other automatically and the count for each item is displayed as a `label` to the bottom right of that item. This was implemented by modifying the `ToolbarDisplay` and `InventoryDisplay` components to add the count `label` to the `ItemSlot` object representing the item so that it appears on the user interface. 
-- **Rearranging Items**: 
+- **Rearranging Items**: ??????????????????????????????????????????
 - **Toolbar Hotkey Labeling**: The hotkey labeling is implemented similarly to the count labelling as in it is attached as a `label` object onto the `ItemSlot` object for each item in the toolbar, in order to allow the player to understand what they are selecting.
 - ***Hotkey Item Selection***: 
-- **Generic Inventory**: 
-- **Drag and Drop Items**: 
+- **Generic Inventory**: ????????????????????????????????????????????
+- **Drag and Drop Items**: ??????????????????????????????????????????
+- **Improved Testing:** ???????????????????????????????????????????
 
 ##Sprint Two User Interface
 The user interface for the second sprint refines that of the first in terms of the functionality and features added.  The player is now able to see the items in their inventory as well as their toolbar.
