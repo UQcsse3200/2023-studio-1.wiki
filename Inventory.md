@@ -86,74 +86,7 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 
 
 
-------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Introduction
-
-The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
-
-# Inventory Features
-
-At the core of the inventory lies an ensemble of compelling features. Our hotbar selection mechanism grants players swift access to their most crucial tools and items using efficient hotkeys, enabling them to respond promptly to changing situations. Additionally, the inventory system embraces the idea of item stacking, allowing players to efficiently manage and conserve space by stacking multiple identical items within a single inventory slot. This feature enhances player engagement and streamlines inventory management. Moreover, the inventory can house a diverse array of item types, ranging from indispensable tools to precious crops and enigmatic alien flora, thereby creating a multifaceted gameplay experience. The system's versatility extends to item interactions, enabling players to deploy items, equip gear, consume resources, and strategically drop items, fostering dynamic decision-making within the game's ecosystem. Furthermore, the ability to sort and rearrange items in the inventory fosters a sense of organization and empowers players to tailor their inventory layout to their individual preferences. 
-
-# Sequence Diagram for Inventory System 
-The following sequence diagram describes the relationship between the entities and classes for this system, these are the `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay` and `PlayerFactory`.  
-
-# UML Diagram for Inventory System 
-The following UML diagram describes the relationships and interactions between the different components used in order to implement the players inventory.  It describes the relationships between the `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay` and `PlayerFactory`.  
-
-[View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/a0dae48bfddd3b5d74ca28a8006964a316b2185e/assets/wiki/uml%20diagram%20for%20inventory%20team%20(1).png)
-
-# UI Design Inspirations
-Our inventory's user interface (UI) design derives inspiration from minimalist aesthetics that underscore clarity and user-friendliness. Embracing the power of iconography, the UI employs a visually appealing array of icons to represent items, creating an intuitive visual language that enhances the player experience. To ensure immediate accessibility, the hotbar finds prominence through its strategic placement at the bottom or top of the screen, allowing players to swiftly discern and select desired items. A key element of the UI's design is the implementation of tooltips, offering players insightful information about an item upon hovering over it, creating an immersive and informed interaction. The inventory adopts a grid-based layout reminiscent of iconic games like Minecraft, where players can visualize and interact with their collection of items in an organized and structured manner.
-
-**Minecraft Inventory**
-
-![minecraft inventory](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Minecraft.jpg)
-
-**Star Dew Valley Inventory**
-
-![star dew inventory](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Stardew.png)
-
-# Prototype User Interface 
-As seen below the current design for the inventory user interface implements individual inventory and toolbar components.  Building upon the inspirations discussed above in other similar games.  We have gone for a simple styling that blends in well with the overall style and feel of the faming simulation games overall design.  The inventory shows the players available item slots (up to 30 items), this is toogleable from the game screen.  The toolbar on the other hand will be always visible from the main game screen allowing the player to use their hotkeys to quickly switch between different items. The design seen below are intended for the polished final product a more basic implementation will be used for the first sprint. 
-
-**Inventory UI Prototype v1** 
-
-![inventory](https://github.com/UQcsse3200/2023-studio-1/assets/140460517/c94d9b79-60ae-41fd-b73c-e201fd955717)
-
-**Toolbar UI Prototype v1**
-
-![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Toolbar.png)
-
-
-# Sprint 1 Inventory Implementation 
-Below you can see the current implementation of the User Interface for the player inventory allowing the user to see their toolbar as well as open their inventory.  This will be upgraded in future sprints to align with our teams prototype user interface designs.  However for the first sprint we focused on trying to provide the most functionality possible.
-
-**Sprint 1 Toolbar User Interface**
-
-![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
-
-**Sprint 1 Inventory User Interface**
-
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
-
-Overall the inventory provided in sprint one has limited functionality in terms of being able to interact with and switch between items.  It wil be necessary to work on completing this functionality in terms of the inventory backend and front end throughout the next sprint in order to ensure that the inventory feature of our game is working to a good enough standard. We will need to have the following functionality completed:
-- Pickup and display of items
-- Item Rearranging 
-- Item Selection 
-- A comprehensive test suite 
-
-# Sprint 2 Inventory Implementation
-Within sprint two the user interface for the inventory was greatly improved allowing for the use to see and pickup items into their toolbar, rearrange the items as well as seeing the labels for the hotkeys and being able to see which item in the toolbar is currently selected.  The inventory colours and design still remains the same however this will be easily cleaned up in sprint 4 while we are polishing the game. However at this point the UI for the inventory and its functionality as a whole are complete. The new UI features can be seen below:
-
-**Sprint 2 Toolbar User Interface**
-
-![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
-
-**Sprint 2 Inventory User Interface**
-
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
 
 
 
