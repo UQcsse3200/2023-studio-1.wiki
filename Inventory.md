@@ -24,9 +24,9 @@ The design of the full inventory follows suit from the tool bar. It is broken up
 
 # Sprint One Implementation 
 ## Features Implemented
-- **Basic UI**: A fundamental user interface was created to represent the players inventory and toolbar which are implemented through the `ToolbarDisplay` and `InventoryDisplay` components. These extend the games base `UI Component` and utilise lidGDX's built in `Window`, Table` and `Stack` classes in order to create the user interface. 
-- **Inventory Backend**: Through the use of the `Inventory Component` class which is an extension of the base `Component` class, the inventory was implemented as a java `ArrayList` that contains objects of the `Entity` class. Basic methods such as getInventory, addItem, removeItem etc have been implemented 
-- **Backend Tests**: A test suite that covers the basic functionality of the inventory has been implemented so that the basic backend functionalities can be tested. These were implemented through the use of basic Junit tests. 
+- ***Basic UI***: A fundamental user interface was created to represent the players inventory and toolbar which are implemented through the `ToolbarDisplay` and `InventoryDisplay` components. These extend the games base `UI Component` and utilise lidGDX's built in `Window`, Table` and `Stack` classes in order to create the user interface. 
+- ***Inventory Backend***: Through the use of the `Inventory Component` class which is an extension of the base `Component` class, the inventory was implemented as a java `ArrayList` that contains objects of the `Entity` class. Basic methods such as getInventory, addItem, removeItem etc have been implemented 
+- ***Backend Tests***: A test suite that covers the basic functionality of the inventory has been implemented so that the basic backend functionalities can be tested. These were implemented through the use of basic Junit tests. 
 
 ## Sprint One User Interface
 Below shows the user interface as of the end of sprint one for the toolbar and for the inventory.  This interface will be the basis used to make srue functionality is working correctly and subject to refinement during the last sprint to sharpen up the user interface to more closely align to the design show above. 
@@ -41,29 +41,29 @@ The inventory follows the same conventions as the toolbar, not being able to hou
 
 ## Missing Functionality
 There is a lot of inventory functionality that was missing during the first sprint version of the player inventory.  The reason for this was due to a number of factors, the biggest of which being: Difficulty in understanding how to create the user interface and reduction of the team size due to members dropping the course. Therefore, it is vital that within sprint two that the remaining functionality of the inventory is implemented this includes but is not limited to:
-- **Displaying Items**: Items should be displayed in the inventory and in the toolbar once they have been collected by the player
-- **Picking Up Items**: When a player collides with an item on the map it should be added to their next available inventory slot 
-- **Displaying Item Count**: Items of the same type should stack and this number should be visible in the inventory and or toolbar 
-- **Rearranging Items**: Items should be able to be re arranged in the toolbar and within the inventory
-- **Toolbar Hotkey Labeling**: The toolbar hotkey labels should be visible so that the player knows which hot keys correspond to which slots in the toolbar 
+- ***Displaying Items***: Items should be displayed in the inventory and in the toolbar once they have been collected by the player
+- ***Picking Up Items***: When a player collides with an item on the map it should be added to their next available inventory slot 
+- ***Displaying Item Count***: Items of the same type should stack and this number should be visible in the inventory and or toolbar 
+- ***Rearranging Items***: Items should be able to be re arranged in the toolbar and within the inventory
+- ***Toolbar Hotkey Labeling***: The toolbar hotkey labels should be visible so that the player knows which hot keys correspond to which slots in the toolbar 
 - ***Hotkey Item Selection***: When a item is selected using the hotkeys, they should see that slot in the toolbar be visually selected to that they know which item they are selecting
-- **Generic Inventory**: The inventory itself should be generalised so that other entities besides the player are able to have an inventory, opening the door for shops and customisable animals and vehicles etc
-- **Drag and Drop Items**: Items should be able to be dragged and dropped into the inventory as well as having the ability to rearrange via drag and drop within the inventory 
+- ***Generic Inventory***: The inventory itself should be generalised so that other entities besides the player are able to have an inventory, opening the door for shops and customisable animals and vehicles etc
+- ***Drag and Drop Items***: Items should be able to be dragged and dropped into the inventory as well as having the ability to rearrange via drag and drop within the inventory 
 
 The next sprint should be sued to add these additional functionalities to the inventory so that it can be completed and working effectively within the broader game. 
 
 # Sprint Two Implementation
 ## Features Implementation
 Within the second sprint the inventory functionality and user interface was refined to its full functionality, the following features were effectively implemented:
-- **Displaying Items**: Items within the inventory can now be seen displayed in the toolbar and inventory UI components specifically `ToolbarDisplay` and `InventoryDisplay`. This new display also comes with the addition of a new class used to hold information regarding item in the inventory that being `ItemSlot`, which is an extension of the `Stack` class.  Meaning it is possible to stack multiple images and label into and onto an instance of `ItemSlot`.  
-- **Picking Up Items**: Now once a player collides with an item that is on the map, they item will disappear and appear in the next empty slot of the player's inventory. This was implemented through the addition of a new class `itemPickupComponent` created by the items teams that places the item inside the `InventoryCompoennt` via the addItem method. 
-- **Displaying Item Count**: Once items are within the inventory the player is able to stack them onto of each other automatically and the count for each item is displayed as a `label` to the bottom right of that item. This was implemented by modifying the `ToolbarDisplay` and `InventoryDisplay` components to add the count `label` to the `ItemSlot` object representing the item so that it appears on the user interface. 
-- **Rearranging Items**: ??????????????????????????????????????????
-- **Toolbar Hotkey Labeling**: The hotkey labeling is implemented similarly to the count labelling as in it is attached as a `label` object onto the `ItemSlot` object for each item in the toolbar, in order to allow the player to understand what they are selecting.
+- ***Displaying Items***: Items within the inventory can now be seen displayed in the toolbar and inventory UI components specifically `ToolbarDisplay` and `InventoryDisplay`. This new display also comes with the addition of a new class used to hold information regarding item in the inventory that being `ItemSlot`, which is an extension of the `Stack` class.  Meaning it is possible to stack multiple images and label into and onto an instance of `ItemSlot`.  
+- ***Picking Up Items***: Now once a player collides with an item that is on the map, they item will disappear and appear in the next empty slot of the player's inventory. This was implemented through the addition of a new class `itemPickupComponent` created by the items teams that places the item inside the `InventoryCompoennt` via the addItem method. 
+- ***Displaying Item Count***: Once items are within the inventory the player is able to stack them onto of each other automatically and the count for each item is displayed as a `label` to the bottom right of that item. This was implemented by modifying the `ToolbarDisplay` and `InventoryDisplay` components to add the count `label` to the `ItemSlot` object representing the item so that it appears on the user interface. 
+- ***Rearranging Items***: ??????????????????????????????????????????
+- ***Toolbar Hotkey Labeling***: The hotkey labeling is implemented similarly to the count labelling as in it is attached as a `label` object onto the `ItemSlot` object for each item in the toolbar, in order to allow the player to understand what they are selecting.
 - ***Hotkey Item Selection***: Now when the player presses one of the hotkeys the specific cell in the table corresponding to that hotkey will be highlighted. 
-- **Generic Inventory**: ????????????????????????????????????????????
-- **Drag and Drop Items**: ??????????????????????????????????????????
-- **Improved Testing:** ???????????????????????????????????????????
+- ***Generic Inventory***: ????????????????????????????????????????????
+- ***Drag and Drop Items***: ??????????????????????????????????????????
+- ***Improved Testing:*** ???????????????????????????????????????????
 
 ##Sprint Two User Interface
 The user interface for the second sprint refines that of the first in terms of the functionality and features added.  The player is now able to see the items in their inventory as well as their toolbar.
