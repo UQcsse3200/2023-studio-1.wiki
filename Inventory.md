@@ -28,14 +28,16 @@ The design of the full inventory follows suit from the tool bar. It is broken up
 - ***Inventory Backend***: Through the use of the `Inventory Component` class which is an extension of the base `Component` class, the inventory was implemented as a java `ArrayList` that contains objects of the `Entity` class. Basic methods such as getInventory, addItem, removeItem etc have been implemented 
 - ***Backend Tests***: A test suite that covers the basic functionality of the inventory has been implemented so that the basic backend functionalities can be tested. These were implemented through the use of basic Junit tests. 
 
-## Sprint One User Interface
+## User Interface
 Below shows the user interface as of the end of sprint one for the toolbar and for the inventory.  This interface will be the basis used to make srue functionality is working correctly and subject to refinement during the last sprint to sharpen up the user interface to more closely align to the design show above. 
 
 **Sprint 1 Toolbar User Interface**
+
 As can be seen below the sprint one toolbar user interface only includes the slots for the items t be held in. Furthermore, it does not have any labels for the hotkeys to shows the player which item slot each key corresponds to. 
 ![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
 
 **Sprint 1 Inventory User Interface**
+
 The inventory follows the same conventions as the toolbar, not being able to house any item images in the sprint one version. 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
 
@@ -65,7 +67,7 @@ Within the second sprint the inventory functionality and user interface was refi
 - ***Drag and Drop Items***: ??????????????????????????????????????????
 - ***Improved Testing:*** ???????????????????????????????????????????
 
-##Sprint Two User Interface
+## User Interface
 The user interface for the second sprint refines that of the first in terms of the functionality and features added.  The player is now able to see the items in their inventory as well as their toolbar.
 
 # UML Diagram
