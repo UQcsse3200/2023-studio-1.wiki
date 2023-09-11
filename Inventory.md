@@ -71,16 +71,17 @@ The user interface for the second sprint refines that of the first in terms of t
 
 **Sprint 2 Toolbar User Interface**
 
-As can be seen below the sprint one toolbar user interface only includes the slots for the items t be held in. Furthermore, it does not have any labels for the hotkeys to shows the player which item slot each key corresponds to. 
+The toolbar interface has been upgraded to show the hotkey numbering as well as the images of items within the first 10 slots of the players inventory. The player is able to also see the count of each item in the toolbar as well as select an item for use by using the hotkeys which then highlights the item in the toolbar
 ![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/toolbarv2.png)
 
 **Sprint 2 Inventory User Interface**
 
-The inventory follows the same conventions as the toolbar, not being able to house any item images in the sprint one version. 
+The inventory now is located closer to the bottom of the screen, making the toggle animation smoother, and more like the inventory is opening up and expanding as opposed to the toolbar and inventory UI being completely different tables on the screen.  It has all of the same upgrades as the toolbar as well in terms of displaying items and their counts 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/Inventoryv2.png)
 
 # UML Diagram
 This diagram outlines all of the major relationship between the objects that make up the inventory system as a whole, showing how they interact and extend each other. It covers the following classes: `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay`, `PlayerFactory`, `ItemPickupComponent`, `PlayerActions`.  
+
 ![View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/404ab5903dc7d9791eaba8d052764ce983c007f3/assets/wiki/uml%20diagram%20for%20inventory%20team%20(2).png)
 
 # Usage 
