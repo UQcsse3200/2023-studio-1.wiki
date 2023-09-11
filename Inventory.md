@@ -79,10 +79,6 @@ As can be seen below the sprint one toolbar user interface only includes the slo
 The inventory follows the same conventions as the toolbar, not being able to house any item images in the sprint one version. 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/Inventoryv2.png)
 
-**Sprint 2 User Interface Demo**
-The inventory follows the same conventions as the toolbar, not being able to house any item images in the sprint one version. 
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
-
 # UML Diagram
 This diagram outlines all of the major relationship between the objects that make up the inventory system as a whole, showing how they interact and extend each other. 
 ![View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/404ab5903dc7d9791eaba8d052764ce983c007f3/assets/wiki/uml%20diagram%20for%20inventory%20team%20(2).png)
