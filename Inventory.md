@@ -8,7 +8,7 @@ The design of my game's user inventory draws inspiration from two iconic titles,
 ## User Interface Design 
 The following designs are inspired by both the Minecraft and Stardew valley inventory interface designs.  It draws upon some of the best elements of both and was created in accordance to our games design guidelines.  
 
-**Toolbar UI Design**
+**Toolbar UI Design###
 
 The toolbar has a sleek brown colouring with the hotkey labels nicely faded into the design in order to not draw attention away from the items in the toolbar or obstruct the players view of said items.  It is a pretty standard design but still complements the rest of the games aesthetic. 
 ![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Toolbar.png)
