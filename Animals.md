@@ -108,7 +108,7 @@ After creating the base animal, further components are added to each animal depe
 
 ## UML Diagrams
 ### Running Away Task
-![RunAwayTaskUML]<width="120" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7bb3622f-5050-426b-ace9-b4c16f9a43cf">
+![RunAwayTaskUML]<img width="120" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7bb3622f-5050-426b-ace9-b4c16f9a43cf">
 
 ### Tamable Component
 ![TamableComponentUML](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/1085ae79-8f5b-471a-b89d-c6587169bb95)
