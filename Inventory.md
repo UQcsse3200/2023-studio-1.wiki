@@ -41,7 +41,15 @@ The inventory follows the same conventions as the toolbar, not being able to hou
 
 ## Missing Functionality
 There is a lot of inventory functionality that was missing during the first sprint version of the player inventory.  The reason for this was due to a number of factors, the biggest of which being: Difficulty in understanding how to create the user interface and reduction of the team size due to members dropping the course. Therefore, it is vital that within sprint two that the remaining functionality of the inventory is implemented this includes but is not limited to:
- 
+- **Displaying Items**: Items should be displayed in the inventory and in the toolbar once they have been collected by the player
+- **Picking Up Items**: When a player collides with an item on the map it should be added to their next available inventory slot 
+- **Displaying Item Count**: Items of the same type should stack and this number should be visible in the inventory and or toolbar 
+- **Rearranging Items**: Items should be able to be re arranged in the toolbar and within the inventory
+- **Toolbar Hotkey Labeling**: The toolbar hotkey labels should be visible so that the player knows which hot keys correspond to which slots in the toolbar 
+- **Hotkey Item Selection**: When a item is selected using the hotkeys, they should see that slot in the toolbar be visually selected to that they know which item they are selecting
+- **Generic Inventory**: The inventory itself should be generalised so that other entities besides the player are able to have an inventory, opening the door for shops and customisable animals and vehicles etc
+- **Drag and Drop Items**: Items should be able to be dragged and dropped into the inventory as well as having the ability to rearrange via drag and drop within the inventory 
+
 
 # Sprint Two Implementation
 ## Features Implementation
