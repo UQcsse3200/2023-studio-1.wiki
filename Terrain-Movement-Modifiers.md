@@ -3,7 +3,11 @@ The `TerrainTile` class contains a private float _speedModifier_ variable which 
 
 The `TerrainTile` class also contains a private boolean _isTraversable_ value which is used to determine if a tile is traversable or not. Non-traversable tiles are enforced via the spawning of 'invisible' entities which have collision boxes to prevent players from moving onto the tiles. **HUNTER YOU NEED TO FINISH THIS AFTER PULL REQUEST FOR 167 branch is done**
 
-## s
+## Movement Modifiers for PlayerClass
+ss
+
+## Movement Modifiers for non-Player entities
+ss
 
 ## Movement Modifiers
 ### Path Movement Speed: 1.2
