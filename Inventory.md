@@ -54,10 +54,18 @@ The next sprint should be sued to add these additional functionalities to the in
 
 # Sprint Two Implementation
 ## Features Implementation
-The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
+Within the second sprint the inventory functionality and user interface was refined to its full functionality, the following features were effectively implemented:
+- **Displaying Items**: 
+- **Picking Up Items**: 
+- **Displaying Item Count**: 
+- **Rearranging Items**: 
+- **Toolbar Hotkey Labeling**: 
+- ***Hotkey Item Selection***: 
+- **Generic Inventory**: 
+- **Drag and Drop Items**: 
 
-## Current User Interface
-The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
+##Sprint Two User Interface
+The user interface for the second sprint refines that of the first in terms of the functionality and features added.  The player is now able to see the items in their inventory as well as their toolbar.
 
 # UML Diagram
 This diagram outlines all of the major relationship between the objects that make up the inventory system as a whole, showing how they interact and extend each other. 
