@@ -155,23 +155,7 @@ Within sprint two the user interface for the inventory was greatly improved allo
 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
 
-# Examples and Use Cases
-
-The versatility of our inventory system shines through in various real-world use cases. In the heat of action, players can seamlessly swap between tools using intuitive hotkeys, a feature that empowers efficient decision-making during critical moments. When engaging with the farming aspect of our game, players can harness the inventory to effectively organize and manage crops, streamlining the process of tending to their extraterrestrial harvests. For those braving the perils of alien creatures, the inventory takes on a role in combat preparation, allowing players to strategically arrange health-restoring items and formidable weapons for swift access. Beyond combat and cultivation, the inventory serves as a repository for the fruits of exploration, accommodating resources harvested from the environment as players unravel the mysteries of the alien world.
-
-# Testing Plan
-The testing strategy was to test the code produce as methodically and meticulously as possible. This consisted of edge case testing and attempting to test our code at every level.
-
-Our tests consisted of constructing the relevant practical case prior to each test. This would initialized a player and many other component relevant to the game. We then used various techniques to check inputs and player actions, which would reasonably be performed as well as testing edge cases. 
-
-Testing the UI itself is important to conduct, however, was not completed within Sprint 1.
 
 
-# Advanced Functionality
 
-The inventory system's sophistication extends beyond the surface. The concept of item durability, a hallmark of immersive gameplay, introduces an additional layer of strategy as players manage the wear and tear of their items. As players progress, the inventory becomes a canvas for customization and growth, with the potential to upgrade and enhance items for optimal performance. The convenience of quick crafting empowers players to expedite common recipes, fostering a seamless crafting experience that minimizes interruptions. Furthermore, advanced features such as filtering and search capabilities cater to players with extensive inventories, ensuring that the process of locating specific items remains efficient and frustration-free.
-
-# Future Development
-
-Our commitment to the inventory system extends to its future evolution. We envision potential enhancements that could further enrich the gameplay experience, such as integrating dynamic events that influence inventory dynamics or exploring the integration of new item categories to diversify player interactions. Furthermore, a future inventory could include a crafting system that the player utilises to upgrade and forge new items.  Allowing for more progression and customisation. Crucially, the community's invaluable feedback will drive the iterative refinement of the inventory system, ensuring that it adapts to players' evolving needs and aligns with their expectations.
 
