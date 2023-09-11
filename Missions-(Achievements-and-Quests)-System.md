@@ -77,6 +77,9 @@ The classes `MissionManager`, `Mission`, `Achievement`, `Quest` and `Reward` all
 
 Studio members are welcome to add JUnit5 testing for any `Achievement`s, `Quest`s or `Reward`s they add, although this is not strictly necessary, as the abstract classes have already been covered by testing suites. Instead, it is recommended studio members complete in-game testing on any such added implementations.
 
+# How-to Guides
+To implement your own `Quest`s and `Achievement`s, we recommend you read the [[How to Guide: Creating a Mission]] and [[How to Guide: Creating a Reward]] wiki pages.
+
 # Past Designs & Design Process
 ## Milestones
 In a previous iteration of the Missions System design, the way through which `Quest`s would offer `Reward`s to the player was different. Instead of a `Quest` simply being complete or incomplete (and only allowing the player the ability to receive a reward upon the completion of the entire `Quest`), the team considered implementing `Quest` completion through the use of `Milestone`s.
