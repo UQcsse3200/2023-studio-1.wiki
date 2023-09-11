@@ -97,28 +97,5 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
 
 
-------------------------------------------------------------------------------------------------------------------------------------------------
-
-Overall the inventory provided in sprint one has limited functionality in terms of being able to interact with and switch between items.  It wil be necessary to work on completing this functionality in terms of the inventory backend and front end throughout the next sprint in order to ensure that the inventory feature of our game is working to a good enough standard. We will need to have the following functionality completed:
-- Pickup and display of items
-- Item Rearranging 
-- Item Selection 
-- A comprehensive test suite 
-
-# Sprint 2 Inventory Implementation
-Within sprint two the user interface for the inventory was greatly improved allowing for the use to see and pickup items into their toolbar, rearrange the items as well as seeing the labels for the hotkeys and being able to see which item in the toolbar is currently selected.  The inventory colours and design still remains the same however this will be easily cleaned up in sprint 4 while we are polishing the game. However at this point the UI for the inventory and its functionality as a whole are complete. The new UI features can be seen below:
-
-**Sprint 2 Toolbar User Interface**
-
-![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
-
-**Sprint 2 Inventory User Interface**
-
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
-
-
-
-
-
 
 
