@@ -6,6 +6,11 @@ From an implementation perspective, most of the animals have very similar code, 
 ### Running Away Task
 ![RunAwayTaskUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/897749f6-99cb-4b73-af49-9e7edd204542)
 
+### Tamable Component
+![TamableComponentUML](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1e2eeb78-60b2-485b-9284-d0f32091939c)
+
+## Class Diagrams
+
 ## Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as tasks that can be added to the AITaskComponent. Details on how to use this to implement your own behaviours can be found [here](AI). The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
 
