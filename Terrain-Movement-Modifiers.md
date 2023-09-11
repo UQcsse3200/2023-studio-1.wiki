@@ -9,6 +9,9 @@ ss
 ## Movement Modifiers for non-Player entities
 ss
 
+## Traversable and Non-Traversable Terrain
+ss
+
 ## Movement Modifiers
 ### Path Movement Speed: 1.2
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathBottom.png)
