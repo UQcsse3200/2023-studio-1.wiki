@@ -146,6 +146,8 @@ Maximum health: 200
 
 ## Destroy Animation
 ![plant_destroy](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/ee176f5b-0d05-4e0d-8d8b-5c9e725be8de)
+![plant_destroy](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1fda94b0-337a-4fc7-8f1e-600483651299)
+
 
 
 ## Original Plant Designs - from Team 6
