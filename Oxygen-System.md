@@ -12,8 +12,14 @@ An OxygenLevel interface to be implemented by this singleton class as well as an
 
 ## Implements:
 ### OxygenLevel interface
-An interface of the primary methods for an oxygen-holding object, initially just the planet.
+An interface of the primary methods for an oxygen-holding object, initially just the planet. It is used to generalise an oxygen component for an in game feature, and it is implemented in the `PlanetOxygenService`.
 ### PlanetOxygenService
-A singleton class used to log and report on oxygen production and consumption on the planet.
-### OxygenLevelDisplay
+A singleton class used to log and report on oxygen production and consumption on the planet. It does this by keeping track of every entity in the game, seeing how much they oxygen they contribute or consume, and summing those together. Each hour of game time that passes, the planet oxygen amount increases or decreases by that value. 
+### OxygenDisplay
+The display is done in a similar manner to the `GameTimeDisplay`, which creates an array of all possible combinations of labels that could be used and displays them depending on the oxygen percent. It also displays an outline of a progress bar, and scales the inside of it to match the oxygen percent.
+
+## UML Diagram
+The classes for displaying the oxygen bar and the logic behind it are modularised and separate, since `OxygenDisplay` uses listeners to keep track of the oxygen updates hourly. This is possible by connecting `PlanetOxygenService` to an event handler.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/713cc583-602e-4846-8823-f57b4a7ca005)
+
 
