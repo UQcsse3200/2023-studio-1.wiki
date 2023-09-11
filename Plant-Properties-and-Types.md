@@ -57,6 +57,7 @@ Adult lifespan: 5
 Maximum health: 400
 
 ![Corn](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/7e85252d-1cd2-4c73-ae30-704ba7fe6fa2)
+![corn_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1db88c4b-ab32-4cda-9436-87eb2331e7db)
 
 
 ## aloeVera
@@ -74,6 +75,7 @@ Adult lifespan: 5
 Maximum health: 300:
 
 ![Aloe](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/306d7780-4422-47d1-baad-8214e7d57ef8)
+![aloevera_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7e4ad71a-0757-4ad7-851c-b0689adfcdd8)
 
 
 ## hammerPlant
@@ -91,6 +93,7 @@ Adult lifespan: 5
 Maximum health: 200:
 
 ![Hammer](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/e1e9128b-2a9c-4783-af3f-fc545ff92465)
+![hammer_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/a643cf4e-d98d-4ad7-9d7f-ab5b4e09f5a5)
 
 
 ## venusFlyTrap
@@ -108,6 +111,7 @@ Adult lifespan: 5
 Maximum health: 400:
 
 ![VenusTrap](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/4f0cb63f-a82f-47c6-a833-42522a9b3a1f)
+![venus_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7c4cd490-91ed-45f0-b439-6ccc4f60e05e)
 
 
 ## waterWeed
@@ -125,6 +129,7 @@ Adult lifespan: 5
 Maximum health: 100:
 
 ![waterweed](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/6d3bc7a5-a898-420b-a528-9a56e08bbf9c)
+![waterweed_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/fd4f2666-8696-4a1d-8cbc-3f5298452cce)
 
 
 ## atropaBelladonna
@@ -142,6 +147,7 @@ Adult lifespan: 5
 Maximum health: 200
 
 ![belladonna](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/e1ac8acd-c0cb-469c-9da2-6498af8ca5b9)
+![belladona_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/db53b3e7-d309-4e30-a591-69f6e472cc94)
 
 
 ## sunFlower
