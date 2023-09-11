@@ -5,6 +5,7 @@ The `TerrainTile` class also contains a private boolean _isTraversable_ value wh
 
 ## s
 
+## Movement Modifiers
 ### Path Movement Speed: 1.2
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathBottom.png)
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathLeft.png)
