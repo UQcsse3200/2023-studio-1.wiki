@@ -34,14 +34,25 @@ As seen below the current design for the inventory user interface implements ind
 ![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/014ea56103446c9d44cc8e0e4715ef83f0eedeb8/assets/wiki/Toolbar.png)
 
 
-# Current User Interface 
+# Sprint 1 User Interface 
 Below you can see the current implementation of the User Interface for the player inventory allowing the user to see their toolbar as well as open their inventory.  This will be upgraded in future sprints to align with our teams prototype user interface designs.  However for the first sprint we focused on trying to provide the most functionality possible.
 
-**Current Toolbar User Interface**
+**Sprint 1 Toolbar User Interface**
 
 ![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
 
-**Current Inventory User Interface**
+**Sprint 1 Inventory User Interface**
+
+![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
+
+# Sprint 2 User Interface 
+Within sprint two the user interface for the inventory was greatly improved allowing for the use to see and pickup items into their toolbar, rearrange the items as well as seeing the labels for the hotkeys and being able to see which item in the toolbar is currently selected.  The inventory colours and design still remains the same however this will be easily cleaned up in sprint 4 while we are polishing the game. However at this point the UI for the inventory and its functionality as a whole are complete. The new UI features can be seen below:
+
+**Sprint 2 Toolbar User Interface**
+
+![toolbar](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory.png)
+
+**Sprint 2 Inventory User Interface**
 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/fb63d487835a54092ee1585dfb2c30f1fe2ba076/assets/wiki/current_inventory2.png)
 
