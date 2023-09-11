@@ -21,7 +21,7 @@ The behaviour entails the animal following the player if the player is within a 
 An animal enters a state of panic when they take damage. Animals run erratically for a certain duration and afterwards, they calm down and return to their default behaviour.
 
 ## Taming
-Taming is a mechanic in which a wild animal may be tamed by the player. Once tamed, a green ring will appear around the animal. A tamed animal will drop items that the player can use. Different animlas drop different items at different rates.
+Taming is a mechanic in which a wild animal may be tamed by the player. Once tamed, a green ring will appear around the animal. When tamed, the animal will then become the player's companion which will drop items that the player can use. Different animals drop different items at different rates.
 
 An animal can be tamed by feeding them their **favourite food**. The player will need to figure out what food to feed the animal and this will encourage them to explore the various plants found in the [plant wiki](Plant-Properties-and-Types).
 
