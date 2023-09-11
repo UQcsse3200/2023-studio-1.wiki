@@ -70,7 +70,7 @@ A `MultiReward` is constructed with a list of rewards (e.g., 2 `ItemReward`s and
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-![Missions System UML](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/4b489eea-2ae1-4c88-92d7-20667307f0d0)
+![Missions System UML](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/4ce0fd20-fbe4-4256-b7b8-6a6506013425)
 
 # Testing
 The classes `MissionManager`, `Mission`, `Achievement`, `Quest` and `Reward` all have 100% testing code coverage. The `StatReward` and `ItemReward` implementations of the `Reward` class also have 100% coverage. Any additional `Quest`s, `Achievement`s and `Reward`s made by studio members should not affect the testing suites.
