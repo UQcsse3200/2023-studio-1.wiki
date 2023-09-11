@@ -28,7 +28,7 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
 
 # UML Diagram
-[View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/a0dae48bfddd3b5d74ca28a8006964a316b2185e/assets/wiki/uml%20diagram%20for%20inventory%20team%20(2).png)
+[View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/404ab5903dc7d9791eaba8d052764ce983c007f3/assets/wiki/uml%20diagram%20for%20inventory%20team%20(2).png)
 
 # Usage 
 
