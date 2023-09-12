@@ -54,7 +54,7 @@ The following tiles are traversable.
 ### Flowing Water
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/flowingWater_1.png)
 
-The following are not traversable and hence have no movement modifier.
+The following tiles are not traversable and hence have no movement modifier.
 
 ### Deep Water
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/deepWater_1.png)
