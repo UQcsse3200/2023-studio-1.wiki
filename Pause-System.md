@@ -13,20 +13,18 @@ Overview
 The OpenPauseComponent is responsible for handling the pausing and unpausing of the game. It listens for a specific input event (in this case, the "escInput" event) to toggle the pause menu on and off.
 Code: 
 
-`abc`
-def
-
-
-public class OpenPauseComponent extends Component {
+`public class OpenPauseComponent extends Component {
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
-
-    
 @Override
     public void create() {
         entity.getEvents().addListener("escInput", this::togglePauseMenu);
         pauseOpen = false;
     }
+`
+def
+
+
 
 create(): In the create() method, an event listener is added to the entity. This listener listens for the "escInput" event and associates it with the togglePauseMenu method.
 
