@@ -108,3 +108,7 @@ The following tiles are not traversable and hence have no movement modifier.
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/gravel_1.png)
 ### Flowing Water Movement Speed: 1.3
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/flowingWater_1.png)
+
+## Sequence Diagram for Movement Modifiers
+![Screenshot 2023-09-12 at 1 01 58 pm](https://github.com/UQcsse3200/2023-studio-1/assets/140377333/eaf1bca0-4b26-4968-bd81-dacb0993066b)
+
