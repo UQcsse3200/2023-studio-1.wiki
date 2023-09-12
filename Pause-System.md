@@ -12,6 +12,8 @@ The first iteraiton of the pause menu aligns well with that of the main menu scr
 Overview
 The OpenPauseComponent is responsible for handling the pausing and unpausing of the game. It listens for a specific input event (in this case, the "escInput" event) to toggle the pause menu on and off.
 Code: 
+
+
 `public class OpenPauseComponent extends Component {
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
