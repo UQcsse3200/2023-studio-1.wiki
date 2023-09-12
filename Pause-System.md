@@ -2,7 +2,7 @@
 
 This documentation explains the code implementation and logic for pausing a game. We will use the provided code snippets as examples to demonstrate how pausing is achieved. In this example, we have two main components involved: OpenPauseComponent and PauseMenuActions, and a togglePauseAnimations method.
 
-#OpenPauseComponent
+## OpenPauseComponent
 
 Overview
 The OpenPauseComponent is responsible for handling the pausing and unpausing of the game. It listens for a specific input event (in this case, the "escInput" event) to toggle the pause menu on and off.
@@ -49,7 +49,7 @@ public void closePauseMenu() {
 }
 `'
 
-#PauseMenuActions
+## PauseMenuActions
 
 PauseMenuActions is a component responsible for handling actions within the pause menu, such as exiting the game.
 
@@ -67,7 +67,7 @@ PauseMenuActions is a component responsible for handling actions within the paus
 }
 `
 
-#togglePauseAnimations
+## TogglePauseAnimations
 
 Overview
 The togglePauseAnimations method appears to be used for pausing animations in the game. It iterates through a list of components and pauses animations as needed.
@@ -76,6 +76,34 @@ togglePauseAnimations(boolean pausePlayer): This method takes a boolean paramete
 It first checks if pausePlayer is false. 
 If it is, the method iterates through the createdComponents and checks if certain specific components (e.g., KeyboardPlayerInputComponent, 
 PlayerAnimationController, etc.) are present. 
+
+`public void togglePauseAnimations(boolean pausePlayer) {
+    if (!pausePlayer) {
+        for (Component component : createdComponents) {
+            if (component instanceof KeyboardPlayerInputComponent ||
+                component instanceof PlayerAnimationController ||
+                component instanceof AnimalAnimationController ||
+                component instanceof GhostAnimationController ||
+                component instanceof TamableComponent ||
+                component instanceof ItemPickupComponent
+            ) {
+                return; // Don't pause if any of these components are present
+            }
+        }
+    }
+    for (Component component : createdComponents) {
+        if (component instanceof PlayerAnimationController) {
+            return; // Don't pause if PlayerAnimationController is present
+        }
+    }
+    for (Component component : createdComponents) {
+        if (component instanceof AnimationRenderComponent) {
+            ((AnimationRenderComponent) component).togglePauseAnimation();
+        }
+    }
+}
+`
+
 If any of these components are found, the method returns early, indicating that animations should not be paused.
 If none of the specified components are present, it then checks if there is a PlayerAnimationController component. 
 If so, it also returns early to avoid pausing the animations.
