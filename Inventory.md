@@ -92,8 +92,9 @@ The player's inventory system lies at the heart of our game, a dynamic feature h
 
 # Future Development 
 
-The player's inventory system lies at the heart of our game, a dynamic feature heavily inspired by the likes of Stardew Valley and Minecraft. Serving as a central hub for managing a diverse array of items, the inventory offers players a seamless and immersive experience. Its significance cannot be overstated, as it empowers players to navigate the challenges of an alien world, where farming and defense against extraterrestrial threats intertwine. By orchestrating the inventory to accommodate various functionalities and fostering an intuitive user experience, we aim to elevate the gameplay to new heights.
-
+In the case that future development of this system was able to be done in later sprints, the features that would be implemented in order to enhance the inventory system in the game would be the following:
+- ***Generic Inventory Class***: Allowing every entity type to have its own inventory, allowing other entities or mobs to pickup items and use them, as well as opening the door for other entities such as machines to have their own inventory for upgrades.  This could also extend to things such as shops as well.  
+- ***Refine UI***: Refining the user interface to match that of the concept designs provided above in order to match the overall aesthetic of the game as a whole.  This would be easy to implement by updating the JSON files governing the games design.  
 
 
 
