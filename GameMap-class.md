@@ -19,15 +19,8 @@ The `GameMap` class has the following public functions:
 * **TerrainTile getTile(Vector2 vector)**: Gets the `TerrainTile` at the specified `Vector2` instance.
 * **Vector2 tileCoordinatesToVector(GridPoint2 gridPoint2)**: Converts a `GridPoint2` instance into its corresponding `Vector2` instance.
 * **GridPoint2 vectorToTileCoordinates(Vector2 vector)**: Converts a `Vector2` instance into its corresponding `GridPoint2` instance.
-
-* getTerrainFactory(): _returns the `TerrainFactory` instance stored in the `GameMap` class._
-* getTiledMap(): _returns the `TiledMap` instance stored in the `GameMap` class._
-* getEventHandler(): _returns the `EventHandler` instance stored in the `GameMap` class. _
-* getMapSize(): _Returns the `GridPoint2` instance which stores the size of the map._
-* getTilegetTile(GridPoint2 gridPoint): _Returns the 'TerrainTile' instance at a certain position on the map. The values in the GridPoint2 class directly correlate to the coordinates of the TerrainTiles on the map layer._
-* getTilegetTile(Vector2 vector): _Returns the 'TerrainTile' instance at a certain position on the map. The values in the Vector2 class are transformed to get the corresponding TerrainTile on the map layer._
-* vectorToTileCoordinates(Vector2 vector): _Converts a Vector2 instance into a GridPoint2 instance representing the same TerrainTile position on the map layer._
-* tileCoordinatesToVector(GridPoint2 gridPoint2): _Converts a GridPoint2 instance into a Vector2 instance representing the same TerrainTile position on the map layer._
+* **ArrayList<GridPoint2> getTraversableTileCoordinates()**: Returns an `ArrayList` of `GridPoint2` instances of traversable tile coordinates.
+* **ArrayList<GridPoint2> getNonTraversableTileCoordinates()**: Returns an `ArrayList` of `GridPoint2` instances of non-traversable tile coordinates.
 
 
 ## UML Diagram of Map System
