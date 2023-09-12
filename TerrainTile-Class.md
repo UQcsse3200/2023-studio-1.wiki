@@ -14,7 +14,7 @@ This class variable is used to store whether a tile is tillable or not (can be u
 ####  `cropTile`
 This class variable is used to store a `cropTile` entity which occupies the `terrainTile`. Is set to `null` when the class is initialised. There are three methods associated with this class variable, `getCropTile`, `setCropTile` and `removeCropTile` which returns the `cropTile` that occupies the `terrainTile`, sets the `cropTile` which occupies the `terrainTile` and removes the `cropTile` which occupies the `terrainTile` respectively.
 ####  `speedModifier`
-This class variable is used to store a float speedModifier for entities moving on top of it. It is intended to act as a multiplier for an entities default movement on the `TerrainTile`. It is set during the initialization of the `TerrainTile` class.
+This class variable is used to store a float speedModifier for entities moving on top of it. It is intended to act as a multiplier for an entities default movement on the `TerrainTile`. It is set during the initialization of the `TerrainTile` class. There is one method associated with this class variable, `getSpeedModifier` which returns the value of `speedModifier`.
 
 ## `TerrainTile` Sprites
 These sprites are supposed to display an 'Alien' planet's terrain so not all sprites will look exactly like earth terrain with different colours such as purple being used extensively.
