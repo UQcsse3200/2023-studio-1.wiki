@@ -2,7 +2,7 @@
 
 The map is made up of TerrainTiles. Each `TerrainTile` represents a single tile on the map. The `TerrainTile` class was a pre-existing class which was included in the base game engine. It has been modified to include several new properties/class variables that represent the `TerrainTile`'s state as well as new methods which can be used by the map entity to retrieve/modify its state.
 
-The `TerrainTile` clas## s has the following class variables along with their associated class methods for modifying/retrieving these values. All of the methods and class variables are defined in the javadocs which can be found here. NEED LINK
+The `TerrainTile` class has the following class variables along with their associated class methods for modifying/retrieving these values. All of the methods and class variables are defined in the javadocs which can be found here. NEED LINK
 ####  `terrainCategory`
 This variable is used to store the terrain type of the tile as defined by the `public enum TerrainCategory` included in the `TerrainTile` class. The `terrainCategory` value that a `TerrainTile` has is used to determine the values of some of the other class variables upon instantiation. It also determines the sprite used to represent the TerrainTile in the the game area. There are two methods associated with the `terrainCategory` class variable, `getTerrainCategory` and `setTerrainCategory` which both retrieve and set the variable value respectively.
 ####  `isTraversable`
