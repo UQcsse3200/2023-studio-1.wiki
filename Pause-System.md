@@ -48,3 +48,31 @@ public void closePauseMenu() {
     pauseOpen = false;
 }
 `'
+
+#PauseMenuActions
+
+PauseMenuActions is a component responsible for handling actions within the pause menu, such as exiting the game.
+
+`public class PauseMenuActions extends Component {
+    private static final Logger logger = LoggerFactory.getLogger(PauseMenuActions.class);
+    private GdxGame game;
+
+    private static boolean quitGame = false;
+
+    @Override
+    public void create() {
+        entity.getEvents().addListener("exit pressed", this::onExit);
+    }
+
+}
+`
+
+#togglePauseAnimations
+
+Overview
+The togglePauseAnimations method appears to be used for pausing animations in the game. It iterates through a list of components and pauses animations as needed.
+
+togglePauseAnimations(boolean pausePlayer): This method takes a boolean parameter, pausePlayer, which determines whether the player's animations should be paused.
+It first checks if pausePlayer is false. If it is, the method iterates through the createdComponents and checks if certain specific components (e.g., KeyboardPlayerInputComponent, PlayerAnimationController, etc.) are present. If any of these components are found, the method returns early, indicating that animations should not be paused.
+If none of the specified components are present, it then checks if there is a PlayerAnimationController component. If so, it also returns early to avoid pausing the animations.
+Finally, if none of the above conditions are met, it iterates through the createdComponents again and calls the togglePauseAnimation() method on any AnimationRenderComponent present. This effectively pauses the animations.
