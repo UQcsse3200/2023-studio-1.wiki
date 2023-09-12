@@ -21,9 +21,6 @@ Code:
         entity.getEvents().addListener("escInput", this::togglePauseMenu);
         pauseOpen = false;
     }
-}
-`
-
 
 create(): In the create() method, an event listener is added to the entity. This listener listens for the "escInput" event and associates it with the togglePauseMenu method.
 
