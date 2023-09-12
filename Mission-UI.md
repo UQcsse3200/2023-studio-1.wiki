@@ -9,11 +9,27 @@ The design of the Questgiver was inspired by the Floran race of Starbound. Their
 ![questgiver](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/64fd6e50-6b3f-4fce-a22d-840fe573e87e)
 <img width="181" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3b879a09-3528-471d-a456-60fb26d6fef6">
 
+## Questgiver NPC's Indicator 
+The Questgiver's Indicator is an entity that displays a notification above the Questgiver. It can either be hidden, indicating a new, unread quest, a completed quest (with reward available) or an expired quest using three distinct animations. The animations are distinct, to ensure that it is always easy to distinguish the purpose of the notification. 
+
+The new quest animation is a green bouncing exclamation mark:
+
+![exclamation_loop_new](https://github.com/UQcsse3200/2023-studio-1/assets/55005345/0bae9ea5-0bcc-481b-ab08-9da803636edd)
+
+The reward available animation is a gold bouncing exclamation mark, with the bottom part rotating as if it is a coin:
+
+![exclamation_reward](https://github.com/UQcsse3200/2023-studio-1/assets/55005345/01d48e85-d64b-48d5-bda2-282ea2886cb3)
+
+The expired quest animation is a red exclamation mark that inflates and deflates.
+
+![exclamation_loop_out_of_time](https://github.com/UQcsse3200/2023-studio-1/assets/55005345/2482db47-eb0c-4d27-b866-f4803e8c1a60)
+
+The entity updates by using a component `QuestIndicatorComponent` - this listens to the mission manager's `questComplete`, `questExpired` and `questNew` events to display the relevant animation. To dismiss the animation when the player interacts with the Questgiver, it listens to the Questgiver's `toggleMissions` event (which is used to display or dismiss the missions UI) to hide the indicator.
 
 ## MissionDisplay
 The `MissionDisplay` is a component added to the Questgiver entity and serves as a UI for viewing & interacting with missions. 
 
-The display contains 4  screens: 
+The display contains 4 screens: 
 
 ### **Main Mission Menu**
 This is the first screen that shows when the Questgiver is interacted with and contains a story related blurb plus navigation buttons.
