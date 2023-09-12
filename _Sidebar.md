@@ -38,9 +38,14 @@
 * [Item types](Item-types)
 </details>
 
-[Entity Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Movement-Modifiers)
+<details>
+<summary>Map System</summary>
 
-[Map System](Map-System)
+* [GameMap Class](GameMap-class)
+* [TerrainTile Class](TerrainTile-Class)
+* [Loading the Map](Loading-the-Map)
+* [Terrain Movement Modifiers](Terrain-Movement-Modifiers)
+</details>
 
 [Menu Screens](Menu-Screens)
 
