@@ -4,7 +4,7 @@ The `TerrainTile` class contains a private float _speedModifier_ variable which 
 The `TerrainTile` class also contains a private boolean _isTraversable_ value which is used to determine if a tile is traversable or not. Non-traversable tiles are enforced via the spawning of 'invisible' entities which have collision boxes to prevent players from moving onto the tiles. The spawning of these entities is handled in the `SpaceGameArea` class, using the **getNonTraversableTileCoordinates()** from the `GameMap` class to get a list of non-traversable tiles and spawning an invisible entity using the **createInvisibleObstacle()** method from the `ObstacleFactory` for each non-traversable coordinate.
 
 ## Movement Modifiers for PlayerClass
-ss
+Movement modifiers are applied to the player entity through the `PlayerActions` class using the **updateSpeed()** method. Firstly, the `Vector2` representing the player entity's position on the map is retrieved and transformed so that it is pointing to the bottom of the player entity's sprite feet. Then, the speed modifier for the tile at the transformed `Vector2` coordinate (retrieved using **getTile()** and then **getSpeedModifier()** methods) is used to scale the existing _velocityScale_. This _velocityScale_ is used scale the speed of the player entity, resulting in the terrain speed modifier being applied to the movement speed of the player entity.
 
 ## Movement Modifiers for non-Player entities
 ss
