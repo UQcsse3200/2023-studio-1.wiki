@@ -1,5 +1,7 @@
 ## `GameMap` Class
 
+**The GameMap class will be slightly overhauled in Sprint3 to allow for the easier access of variables and a more simple instantiation to allow for much easier testing with the GameMap class (and therefore testing with Terrain)**
+
 The `GameMap` class is used to store and easily access and manage the components related to the game map. The 4 variables the class stores are `TerrainFactory`, `TiledMap`, `TerrainComponent`, and `Logger` instances. 
 
 The `TerrainFactory` class is used to create the game map and is responsible for instantiating both the `TiledMap` stored in the `GameMap` class and the `TerrainComponent` used to render the map in the `SpaceGameArea` class. The class contains a function to read pre-defined maps saved in the assets folder and load them into the game.
