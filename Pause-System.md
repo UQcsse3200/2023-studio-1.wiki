@@ -40,7 +40,7 @@ create(): In the create() method, an event listener is added to the entity. This
 
 togglePauseMenu(): When the "escInput" event is triggered, this method is called. It checks the current state of pauseOpen and either opens or closes the pause menu accordingly.
 
-'`public void openPauseMenu() {
+`public void openPauseMenu() {
     logger.info("Opening pause window");
     ServiceLocator.getPauseMenuArea().setPauseMenu();
     pauseOpen = true;
@@ -51,8 +51,7 @@ public void closePauseMenu() {
     KeyboardPlayerInputComponent.clearMenuOpening();
     ServiceLocator.getPauseMenuArea().disposePauseMenu();
     pauseOpen = false;
-}
-`'
+}`
 
 ## PauseMenuActions
 
