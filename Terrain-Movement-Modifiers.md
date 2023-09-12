@@ -10,7 +10,62 @@ Movement modifiers are applied to the player entity through the `PlayerActions` 
 Movement modifiers are applied to non-player entities through the `PhysicsMovementComponent` class. However, it was **not implemented during Sprint2**. This is because the `PhysicsMovementComponent` and none of it's variables stored a pointer to the `GameMap` class, preventing the use of the **getTile** methods to get the _speedModifier_ value. **This will be fixed next sprint after the `GameMap` class has been slightly overhauled to allow for easier access of variables**.
 
 ## Traversable and Non-Traversable Terrain
-ss
+
+The following tiles are traversable.
+
+### Path
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathBottom.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathLeft.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathRight.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirtPathTop.png)
+### Beach
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/beach_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/beach_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/beach_3.png)
+### Grass
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/grass_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/grass_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/grass_3.png)
+### Dirt
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirt_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirt_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/dirt_3.png)
+### Shallow Water
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/water_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/water_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/water_3.png)
+### Desert
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/desert_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/desert_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/desert_3.png)
+### Snow
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/snow_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/snow_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/snow_3.png)
+### Ice
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/ice_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/ice_2.png)
+### Lava Ground
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/lavaGround_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/lavaGround_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/lavaGround_3.png)
+### Gravel
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/gravel_1.png)
+### Flowing Water
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/flowingWater_1.png)
+
+The following are not traversable and hence have no movement modifier.
+
+### Deep Water
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/deepWater_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/deepWater_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/deepWater_3.png)
+### Rock
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/stone_1.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/stone_2.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/stone_3.png)
+### Lava
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/TerrrainTileSprites/lava_1.png)
 
 ## Movement Modifiers
 ### Path Movement Speed: 1.2
