@@ -14,21 +14,21 @@ The OpenPauseComponent is responsible for handling the pausing and unpausing of 
 Code: 
 
 
-`public class OpenPauseComponent extends Component {
+public class OpenPauseComponent extends Component {
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
-`
+
     
-`@Override
+@Override
     public void create() {
         entity.getEvents().addListener("escInput", this::togglePauseMenu);
         pauseOpen = false;
-    }`
+    }
 
 create(): In the create() method, an event listener is added to the entity. This listener listens for the "escInput" event and associates it with the togglePauseMenu method.
 
 
-`private void togglePauseMenu() {
+private void togglePauseMenu() {
     logger.info("togglepausemenu");
     if (Boolean.TRUE.equals(pauseOpen)) {
         closePauseMenu();
@@ -36,11 +36,11 @@ create(): In the create() method, an event listener is added to the entity. This
         openPauseMenu();
     }
 }
-`
+
 
 togglePauseMenu(): When the "escInput" event is triggered, this method is called. It checks the current state of pauseOpen and either opens or closes the pause menu accordingly.
 
-`public void openPauseMenu() {
+public void openPauseMenu() {
     logger.info("Opening pause window");
     ServiceLocator.getPauseMenuArea().setPauseMenu();
     pauseOpen = true;
@@ -51,13 +51,13 @@ public void closePauseMenu() {
     KeyboardPlayerInputComponent.clearMenuOpening();
     ServiceLocator.getPauseMenuArea().disposePauseMenu();
     pauseOpen = false;
-}`
+}
 
 ## PauseMenuActions
 
 PauseMenuActions is a component responsible for handling actions within the pause menu, such as exiting the game.
 
-`public class PauseMenuActions extends Component {
+public class PauseMenuActions extends Component {
     private static final Logger logger = LoggerFactory.getLogger(PauseMenuActions.class);
     private GdxGame game;
 
@@ -69,7 +69,7 @@ PauseMenuActions is a component responsible for handling actions within the paus
     }
 
 }
-`
+
 
 ## TogglePauseAnimations
 
@@ -82,7 +82,7 @@ If it is, the method iterates through the createdComponents and checks if certai
 PlayerAnimationController, etc.) are present. 
 
 
-`public class OpenPauseComponent extends Component {
+public class OpenPauseComponent extends Component {
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
 
@@ -111,7 +111,7 @@ PlayerAnimationController, etc.) are present.
         }
     }
 }
-`
+
 
 If any of these components are found, the method returns early, indicating that animations should not be paused.
 If none of the specified components are present, it then checks if there is a PlayerAnimationController component. 
