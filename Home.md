@@ -10,7 +10,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [ItemPickupComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Item-Pickup-Component)
 * Map System
   * [GameMap class](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-class)
-    * [GameMap Test Plan](https://github.com/UQcsse3200/2023-studio-1/wiki/_new)
+    * [GameMap Test Plan](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-Test-Plan)
   * [TerrainTile class](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class)
   * [Loading the Map](https://github.com/UQcsse3200/2023-studio-1/wiki/Loading-the-Map)
   * [Terrain Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Terrain-Movement-Modifiers)
