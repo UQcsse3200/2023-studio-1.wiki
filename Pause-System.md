@@ -18,7 +18,12 @@ Code:
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
 
-    @Override
+
+
+    public class OpenPauseComponent extends Component {
+    private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
+    private Boolean pauseOpen;
+@Override
     public void create() {
         entity.getEvents().addListener("escInput", this::togglePauseMenu);
         pauseOpen = false;
