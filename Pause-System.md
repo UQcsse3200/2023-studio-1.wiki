@@ -14,16 +14,16 @@ The OpenPauseComponent is responsible for handling the pausing and unpausing of 
 Code: 
 
 
-`
-    public class OpenPauseComponent extends Component {
+`public class OpenPauseComponent extends Component {
     private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
     private Boolean pauseOpen;
-
-@Override
+`
+    
+`@Override
     public void create() {
         entity.getEvents().addListener("escInput", this::togglePauseMenu);
         pauseOpen = false;
-    }
+    }`
 
 create(): In the create() method, an event listener is added to the entity. This listener listens for the "escInput" event and associates it with the togglePauseMenu method.
 
