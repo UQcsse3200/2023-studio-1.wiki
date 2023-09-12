@@ -28,7 +28,7 @@ A plant has 6 stages of growth each represented by an integer. At each stage the
 
 **5 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
 
-**6 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile.
+**6 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile or will disappear.
 
 Growth will be determined by the type of plant and the state of the tile at which it is placed.
 
