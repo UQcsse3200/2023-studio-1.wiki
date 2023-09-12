@@ -14,7 +14,8 @@ An OxygenLevel interface to be implemented by this singleton class as well as an
 ### OxygenLevel interface
 An interface of the primary methods for an oxygen-holding object, initially just the planet. It is used to generalise an oxygen component for an in game feature, and it is implemented in the `PlanetOxygenService`.
 ### PlanetOxygenService
-A singleton class used to log and report on oxygen production and consumption on the planet. It does this by keeping track of every entity in the game, seeing how much they oxygen they contribute or consume, and summing those together. Each hour of game time that passes, the planet oxygen amount increases or decreases by that value. 
+A singleton class used to log and report on oxygen production and consumption on the planet. It does this by keeping track of every entity in the game through the `EntityService`'s array of entities, seeing how much they oxygen they contribute or consume, and summing those together. Each hour of game time that passes, the planet oxygen amount increases or decreases by that value.
+The oxygen production/consumption rates of entity types are stored in the `EntityType` enum class as integer value `oxygenValue`, with a positive value adding oxygen, and a negative value removing it.
 ### OxygenDisplay
 The display is done in a similar manner to the `GameTimeDisplay`, which creates an array of all possible combinations of labels that could be used and displays them depending on the oxygen percent. It also displays an outline of a progress bar, and scales the inside of it to match the oxygen percent. The oxygen level updates itself every hour that passes.
 
