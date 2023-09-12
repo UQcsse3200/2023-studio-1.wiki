@@ -22,7 +22,7 @@ Code:
 
 create(): In the create() method, an event listener is added to the entity. This listener listens for the "escInput" event and associates it with the togglePauseMenu method.
 
-`private void togglePauseMenu() {
+`   private void togglePauseMenu() {
     logger.info("togglepausemenu");
     if (Boolean.TRUE.equals(pauseOpen)) {
         closePauseMenu();
