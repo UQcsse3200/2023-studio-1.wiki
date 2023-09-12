@@ -33,9 +33,10 @@ private void togglePauseMenu() {
     }
 }
 ```
-togglePauseMenu(): When the "escInput" event is triggered, this method is called. It checks the current state of pauseOpen and either opens or closes the pause menu accordingly.
+togglePauseMenu(): When the "escInput" event is triggered, this method is called. It checks the current state of pauseOpen and either opens or closes the pause menu accordingly. As such: 
 
-`public void openPauseMenu() {
+```Java
+public void openPauseMenu() {
     logger.info("Opening pause window");
     ServiceLocator.getPauseMenuArea().setPauseMenu();
     pauseOpen = true;
@@ -46,12 +47,16 @@ public void closePauseMenu() {
     KeyboardPlayerInputComponent.clearMenuOpening();
     ServiceLocator.getPauseMenuArea().disposePauseMenu();
     pauseOpen = false;
-}`
+}
+```
+
 
 ## PauseMenuActions
 
 PauseMenuActions is a component responsible for handling actions within the pause menu, such as exiting the game.
 
+
+```Java
 public class PauseMenuActions extends Component {
     private static final Logger logger = LoggerFactory.getLogger(PauseMenuActions.class);
     private GdxGame game;
@@ -64,7 +69,7 @@ public class PauseMenuActions extends Component {
     }
 
 }
-
+```
 
 ## TogglePauseAnimations
 
