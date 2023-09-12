@@ -23,7 +23,8 @@ import com.csse3200.game.components.plants.PlantComponent;
 ``` Java
 PlantComponent plant = new PlantComponent(health, name, plantType, plantDescription,
                                           idealWaterLevel, adultLifeSpan, maxHealth,
-                                          cropTile);
+                                          cropTile, growthStageThresholds, soundsArray, 
+                                          growthStageImagePaths);
 ```
 
 **3. Utilize the various methods provided by the PlantComponent class**
@@ -39,6 +40,7 @@ The PlantComponent class includes the following attributes and methods:
 * decay: A boolean indicating whether the plant is decaying.
 * idealWaterLevel: The ideal water level for the plant's growth.
 * currentAge: The current age of the plant.
+* growthStages: enum defining the different growth stages.
 * growthStage: The current growth stage of the plant.
 * adultLifeSpan: The duration a crop plant lives before starting to decay from old age.
 * currentGrowthLevel: Used to determine when a plant enters a new growth stage (e.g from seedling to sprout)
