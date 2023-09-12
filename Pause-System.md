@@ -82,9 +82,7 @@ If it is, the method iterates through the createdComponents and checks if certai
 PlayerAnimationController, etc.) are present. 
 
 
-public class OpenPauseComponent extends Component {
-    private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
-    private Boolean pauseOpen;
+
 
     public void togglePauseAnimations(boolean pausePlayer) {
     if (!pausePlayer) {
