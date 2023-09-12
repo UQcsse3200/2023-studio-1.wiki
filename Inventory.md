@@ -112,49 +112,11 @@ The primary aim of this testing strategy is to ensure the robustness, functional
 - Ensure that the inventory's UI functions correctly and consistently across varying screen resolutions and orientations.
 - Verify that UI elements react appropriately to item additions, removals, or modifications.
 
-### 4. Usability Testing (Frontend)
-
-- Conduct usability assessments involving real users to gauge their experience with the inventory system.
-- Evaluate the intuitiveness of the UI, encompassing navigation and item management.
-- Solicit feedback regarding the clarity of item descriptions and tooltips.
-- Pay attention to potential accessibility issues for players with varying abilities.
-
-### 5. Performance Testing
-
-- Employ Java profiling tools (e.g., VisualVM) to monitor and optimize the inventory system's performance.
-- Measure response times for actions like adding, removing, or searching for items, particularly when the inventory contains a substantial number of items.
-- Identify and rectify any memory leaks or excessive CPU consumption during prolonged gameplay.
-
-### 6. Security Testing (if applicable)
-
-- If relevant, scrutinize the inventory system for security vulnerabilities and potential exploits.
-- Test for unauthorized access or unauthorized manipulation of inventory data.
-- Implement encryption or other secure data storage mechanisms if deemed necessary.
-
-### 7. Regression Testing
+### 4. Regression Testing
 
 - Implement a rigorous regimen of regression testing after each code modification to safeguard existing functionality.
 - Automate test scripts to streamline the regression testing process.
 - Reiterate all preceding tests to detect any unforeseen regressions.
-
-## Test Documentation
-
-- Develop comprehensive test cases for each testing scenario, encompassing input data, anticipated outcomes, and actual results.
-- Maintain a comprehensive testing log that documents issues, defects, and their subsequent resolutions.
-- Maintain exhaustive records of test coverage to ensure a thorough examination of the inventory system.
-
-## Test Environment
-
-- Define the specific hardware and software prerequisites necessary for testing, including the versions of libGDX, Java, and any external libraries or tools.
-
-## Test Schedule
-
-- Create a well-structured testing timeline that aligns with the game development roadmap, featuring milestone deliveries for designated testing phases.
-
-## Test Reporting
-
-- Generate detailed test reports encapsulating the outcomes of each testing phase.
-- Offer recommendations for improvements or corrections based on the findings from the testing procedures.
 
 # Future Development 
 
