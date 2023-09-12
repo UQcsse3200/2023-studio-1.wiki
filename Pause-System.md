@@ -82,7 +82,9 @@ It first checks if pausePlayer is false.
 If it is, the method iterates through the createdComponents and checks if certain specific components (e.g., KeyboardPlayerInputComponent, 
 PlayerAnimationController, etc.) are present. 
 
-'public void togglePauseAnimations(boolean pausePlayer) {
+'abc'
+
+`public void togglePauseAnimations(boolean pausePlayer) {
     if (!pausePlayer) {
         for (Component component : createdComponents) {
             if (component instanceof KeyboardPlayerInputComponent ||
@@ -106,7 +108,7 @@ PlayerAnimationController, etc.) are present.
             ((AnimationRenderComponent) component).togglePauseAnimation();
         }
     }
-}'
+}`
 
 If any of these components are found, the method returns early, indicating that animations should not be paused.
 If none of the specified components are present, it then checks if there is a PlayerAnimationController component. 
