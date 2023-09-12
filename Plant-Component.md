@@ -52,6 +52,7 @@ The PlantComponent class includes the following attributes and methods:
 * growthStageImagePaths: An array containing paths to images associated with various growth stages (e.g., Seedling, Sprout, Juvenile, Adult, Decaying).
 * numOfDaysAsAdult: Used to track the number of days a plant has been in the adult stage.
 * currentTexture: A "DynamicTextureRenderComponent" representing the current texture based on the growth stage.
+* updateMaxHealth: Called when a plant's growth stage is changed, to update the maximum health of the plant according to its new growth stage.
 
 For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
 
