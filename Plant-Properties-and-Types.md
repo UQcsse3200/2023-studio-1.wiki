@@ -30,7 +30,7 @@ A plant has 6 stages of growth each represented by an integer. At each stage the
 
 **6 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile or will disappear.
 
-Growth will be determined by the type of plant and the state of the tile at which it is placed. When a plant meets the requirements to grow, a method is called to increase the growth stage to the subsequent growth level. The maximum health and plant texture will also be updated according to the new level.  A plant is ready to update its growth stage after one in-game day cycle.
+Growth will be determined by the type of plant and the state of the tile at which it is placed. When a plant meets the requirements to grow, a method is called to increase the growth stage to the subsequent growth level. The maximum health and plant texture will also be updated according to the new level.  The method is called once every one in-game day.
 
 ## Harvest Drops
 When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
