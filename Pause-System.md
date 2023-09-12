@@ -110,6 +110,18 @@ PlayerAnimationController, etc.) are present.
     }
 }`
 
+`public class OpenPauseComponent extends Component {
+    private static Logger logger = LoggerFactory.getLogger(OpenPauseComponent.class);
+    private Boolean pauseOpen;
+
+    @Override
+    public void create() {
+        entity.getEvents().addListener("escInput", this::togglePauseMenu);
+        pauseOpen = false;
+    }
+}
+`
+
 If any of these components are found, the method returns early, indicating that animations should not be paused.
 If none of the specified components are present, it then checks if there is a PlayerAnimationController component. 
 If so, it also returns early to avoid pausing the animations.
