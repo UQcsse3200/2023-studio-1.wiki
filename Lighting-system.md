@@ -12,8 +12,24 @@ In order to manage everything related to lights updating and rendering, box2dlig
 
 ### Usage
 
+The following methods are available through the `LightService`:
+
+- `renderLight()` - method used in the `Renderer` to render all of the lights in the game
+- `getRayHandler()` - method used to get the `RayHandler` instance. This is used during the creation of lights as they need to be registered to a `RayHandler` instance. Additionally, this method can be used to access the `RayHandler` instance and use its methods.
 
 ## AuraLightComponent
+
+In order to ensure that all entities in the game can benefit both stylistically and functionally from lighting, the `AuraLightComponent` component was created. This class is a component-like wrapper for the `PointLight` class in box2dlights, allowing entities in the ECS benefit from lighting. To reduce complexity, CPU burden and match the lighting style with the game theme, static lighting has been enabled, soft lighting has been enabled and lights have been set as x-ray lights meaning that they pass through geometry. 
+
+### Constructor Flexibility
+
+In order to maximise flexibility with this lighting components, enabling lights to have different colours and distance (spread), the following constructor methods are offered.
+- `AuraLightComponent()`
+- `AuraLightComponent(float distance)`
+- `AuraLightComponent(Color color)`
+- `AuraLightComponent(float distance, Color color)`
+
+If not passed into the constructor, the default values for color and distance are light gray and 4 units respectively. 
 
 ## Player Lighting
 
