@@ -105,6 +105,8 @@ The entity type must also be added to the below FactoryService in the appropriat
 
 Any new components that have values you need loaded in must also implement the write function. Just view other files for examples on how to accomplish this (e.g. InventoryComponent.java in the public write(Json json) function
 
+If you have an entityType that is not being made in the NPC factory you must also add your EntityType to the filterEntities function in SaveGame.java to be filtered out.  
+
 After making the above correct changes go to EntityTypeTest.java and add your now approved EntityType enum to the list of approvedEnumNames in the unit test testEnumValuesFollowedProcedure().  
 
 
