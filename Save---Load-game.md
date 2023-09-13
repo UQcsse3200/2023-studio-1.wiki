@@ -108,5 +108,5 @@ Any new components that have values you need loaded in must also implement the w
 After making the above correct changes go to EntityTypeTest.java and add your now approved EntityType enum to the list of approvedEnumNames in the unit test testEnumValuesFollowedProcedure().  
 
 
-For the many people who do not read documentation the test fails with the below link to here. PLease read the Making Your Own Savable Object section
+For the many people who do not read documentation the test fails with the below link to here. Please read the Making Your Own Savable Object section
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/626346f9-71e7-4bc4-aac7-733d5b4587ec)
