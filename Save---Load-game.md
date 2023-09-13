@@ -1,3 +1,6 @@
+# If you are failing the tests in EntityType.java please read the section "Making Your Own Savable Object" towards the bottom of the page
+
+
 # Save / Load game
 ## Save
 ### Saving your progress
@@ -97,18 +100,18 @@ One of the primary design choices made in the development of the save/load syste
 To make a new object savable, it must implement the "Serializable" interface which consists of a read and write method. The specifics are outlined in the libgdx documentation https://libgdx.com/wiki/utils/reading-and-writing-json.
 From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON.
 
-For adding new EntityType into the game. Ensure it is added to the below removeLoadableEntities function in GameMap.java. The below function removes these items during the load process before recreating them. 
+1. For adding new EntityType into the game. Ensure it is added to the below removeLoadableEntities function in GameMap.java. The below function removes these items during the load process before recreating them. 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/d04c90a6-270b-4ecd-9f66-d22b8069c839)
 
-The entity type must also be added to the below FactoryService in the appropriate section (e.g. itemFactories or  npcFactories or plantFactories)
+2. The entity type must also be added to the below FactoryService in the appropriate section (e.g. itemFactories or  npcFactories or plantFactories)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/42b37e53-bb62-4980-9c79-80d058b23a6b)
 
-Any new components that have values you need loaded in must also implement the write function. Just view other files for examples on how to accomplish this (e.g. InventoryComponent.java in the public write(Json json) function
+3. Any new components that have values you need loaded in must also implement the write function. Just view other files for examples on how to accomplish this (e.g. InventoryComponent.java in the public write(Json json) function
 
-If you have an entityType that is not being made in the NPC factory you must also add your EntityType to the filterEntities function in SaveGame.java to be filtered out.  
+4. If you have an entityType that is not being made in the NPC factory you must also add your EntityType to the filterEntities function in SaveGame.java to be filtered out.  
 
-After making the above correct changes go to EntityTypeTest.java and add your now approved EntityType enum to the list of approvedEnumNames in the unit test testEnumValuesFollowedProcedure().  
+5. After making the above correct changes go to EntityTypeTest.java and add your now approved EntityType enum to the list of approvedEnumNames in the unit test testEnumValuesFollowedProcedure().  
 
 
-For the many people who do not read documentation the test fails with the below link to here. Please read the Making Your Own Savable Object section
+If you are failing the tests in EntityType.java please read the section "Making Your Own Savable Object" just above this
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/626346f9-71e7-4bc4-aac7-733d5b4587ec)
