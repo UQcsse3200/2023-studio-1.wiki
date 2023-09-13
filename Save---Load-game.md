@@ -98,7 +98,7 @@ One of the primary design choices made in the development of the save/load syste
 To make a new object savable, it must implement the "Serializable" interface which consists of a read and write method. The specifics are outlined in the libgdx documentation https://libgdx.com/wiki/utils/reading-and-writing-json.
 From here, any state values (which are to be restored on load) need to specify how they are written to the JSON file in the write method. The corresponding read method restores the state of the object from the given input JSON.
 
-1. For adding new EntityType into the game. Ensure it is added to the below removeLoadableEntities function in GameMap.java. The below function removes these items during the load process before recreating them. 
+1. For adding new EntityType into the game. Ensure it is added to the below removeLoadableEntities function in GameArea.java. The below function removes these items during the load process before recreating them. 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/d04c90a6-270b-4ecd-9f66-d22b8069c839)
 
 2. The entity type must also be added to the below FactoryService in the appropriate section (e.g. itemFactories or  npcFactories or plantFactories)
