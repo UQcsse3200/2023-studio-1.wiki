@@ -1,7 +1,5 @@
 # If you are failing the tests in EntityType.java please read the section "Making Your Own Savable Object" towards the bottom of the page
 
-
-# Save / Load game
 ## Save
 ### Saving your progress
 ### **// TO BE MADE BY TEAM 5 AS DISCUSSED IN DISCORD**
