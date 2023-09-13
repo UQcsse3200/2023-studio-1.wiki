@@ -24,6 +24,7 @@ In order to ensure that all entities in the game can benefit both stylistically 
 ### Constructor Flexibility
 
 In order to maximise flexibility with this lighting components, enabling lights to have different colours and distance (spread), the following constructor methods are offered.
+
 - `AuraLightComponent()`
 - `AuraLightComponent(float distance)`
 - `AuraLightComponent(Color color)`
@@ -31,7 +32,13 @@ In order to maximise flexibility with this lighting components, enabling lights 
 
 If not passed into the constructor, the default values for color and distance are light gray and 4 units respectively. 
 
+### Usage
+
+If other entities want to take advantage of this lighting system, they simply need to have the `AuraLightComponent` added to them when they are created. If different colours and light distances are needed, one of the constructors can be chosen. Additionally, with the use of the `toggleLight` event, the lights of different entities can be turned on/off with certain conditions. For example, if a plant were to have a glow-in-the-dark feature, a plant could just listen for the `hourUpdate` event from the `TimeService`, then check the current time, then if appropriate, fire the `toggleLight` event to the `EventHandler` of the entity.
+
 ## Player Lighting
+
+In order for the player to survive the darkness of the night, they are equipped with a torch, which is just a `AuraLightComponent` under the hood. Using the `toggleLight` event which is handled by the `AuraLightComponent` through its `toggleLight()` method, the player is able to turn on/off the light using the `t` key (see `PlayerActions` class).
 
 ## Rendering of the lights
 
