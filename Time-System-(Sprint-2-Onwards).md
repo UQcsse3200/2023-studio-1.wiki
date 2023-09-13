@@ -53,7 +53,7 @@ In this `update()` method, it will determine whether an hour/day has passed, and
 
 ### Modifying the game speed
 
-In order to make the game speed increase or decrease, you simply change the `MS_IN_MINUTE` static variable. By default this is set to 500, and hence 500ms will pass in real-time when 1 minute passes in the game. To increase the game speed you simply decrease this value, and to slow the game down you increase it. Additionally, you are able to set the in-game day and hour through various debug commands (see [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Debug-Terminal))
+In order to make the game speed increase or decrease, you simply change the `MS_IN_MINUTE` static variable. By default this is set to 500, and hence 500ms will pass in real-time when 1 minute passes in the game. To increase the game speed you simply decrease this value, and to slow the game down you increase it. Additionally, you are able to set the in-game day and hour through various debug commands (see [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Debug-Terminal#Game-Commands))
 
 ### Pausing in-game time
 
