@@ -103,4 +103,6 @@ For adding new EntityType into the game. Ensure it is added to the below removeL
 The entity type must also be added to the below FactoryService in the appropriate section (e.g. itemFactories or  npcFactories or plantFactories)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/42b37e53-bb62-4980-9c79-80d058b23a6b)
 
+Any new components that have values you need loaded in must also implement the write function. Just view other files for examples on how to accomplish this (e.g. InventoryComponent.java in the public write(Json json) function
+
 After making the above correct changes go to EntityTypeTest.java and add your now approved EntityType enum to the list of approvedEnumNames in the unit test testEnumValuesFollowedProcedure().  
