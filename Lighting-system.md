@@ -2,10 +2,6 @@
 
 To enhance the game and make the game time feel more meaningful, a day/night cycle has been implemented. This complements the existing game time display by adding brightness and darkness to the game during day and night respectively. To implement this system, a 2D lighting framework for LibGdx has been used called [Box2dLights](https://github.com/libgdx/box2dlights). This lighting framework uses Box2d for all of its raycasting which is helpful as this is the 2D physics engine that is used in this game engine. This framework provides a vast number of lighting features; however, to keep the lighting system within the game style and to reduce CPU burden, very little of the dynamic lighting features are used.
 
-## Box2DLights overview
-
-There is very little *helpful* documentation out there on box2dlights so I will try my best to add some.
-
 ## LightService
 
 In order to manage everything related to lights updating and rendering, box2dlights uses a `RayHandler` class. This `RayHandler` class uses the `World` from the `PhysicsEngine` in order to handle all of the collision geometry for the lighting. In order to readily access this `RayHandler` in order to create lights across the game, the `LightService` has been created, which essentially acts as a wrapper class for the `RayHandler` following the design patterns similar to the other services seen in the `ServiceLocator`. Additionally, this `LightService` is accessible through the `ServiceLocator` as lighting may not be restricted to the main game area as it could be used on other screens (eg: main game screen, loading screens, etc.).
