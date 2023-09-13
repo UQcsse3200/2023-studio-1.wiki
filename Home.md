@@ -46,6 +46,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
+  * [Interaction with non-tile entities](Interaction-with-non-tile-entities)
 * [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
 * [Logging](Logging): 
