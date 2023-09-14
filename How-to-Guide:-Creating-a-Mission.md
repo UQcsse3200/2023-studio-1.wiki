@@ -76,6 +76,12 @@ If you would like your `Quest` to be added regardless of which `GameArea` the pl
 
 If you would like your `Quest` to be immediately added, you can directly call the `acceptQuest()` method on the `MissionManager`.
 
+## Completing Quests
+While the implementation of completing a Quest is up to you, once your Quest is considered complete you should trigger the "questComplete" event. This allows the `MissionDisplay` to be aware of changes to the status of your quest. Ensure the following line is included in your implementation where you see fit:
+```java
+ServiceLocator.getMissionManager().getEvents().trigger("questComplete");
+```
+
 # Making an Achievement
 An `Achievement` is a `Mission` that is static across the entire game. Once it is completed, it is permanently completed. The completion of an `Achievement` does not result in any material benefit for the player.
 
