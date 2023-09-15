@@ -5,7 +5,13 @@ The automatic tests run on pushes and pull requests now also includes launch tes
 Once #299 is merged, simply push to your branch. This will run automatically through GitHub Actions and provide feedback in the same place as unit tests.
 
 ### Running Locally
-There should not be much need to run the test locally - all it does is launch through gradle and start a new game. However, if you wish to run it locally, 
+There should not be much need to run the test locally - all it does is launch through gradle and start a new game. However, if you wish to run it locally, the commands `Xvfb`, `xdotool` and `xwd` need to be available - on Debian and related distributions, you can install these through `sudo apt install xvfb xdotool x11-apps`. 
+
+Running locally (as opposed to github actions) has the benefit that the full game logs are stored - these can be found in game.log. 
+
+## Verifying that the test has run successfully
+
+This should not be necessary, but can be done. Click the 
 
 ## Script breakdown
 The test can be summarised as such:
