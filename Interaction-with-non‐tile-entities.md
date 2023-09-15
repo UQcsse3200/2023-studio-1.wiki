@@ -1,12 +1,12 @@
 The `InteractionDetector` is a component designed to handle interaction detection between entities within a specified range in the game. It is to used in the game to detect entities near the player character, such as NPCs. The entities in range can then be filtered based on the players held item and click position. It inherits from HitBoxComponent.
 
-(UPDATE 15/09: This will be refactored in sprint 3 to reduce coupling, getSuitableEntities() will be removed so component makes sense to use for non-player entities)
+(UPDATE 15/09: This will be refactored in a futre sprint to reduce coupling, getSuitableEntities() will be removed so component makes sense to use for non-player entities)
 
 # Functionality
 The `InteractionDetector` component provides the following functionality:
 - `InteractionDetector` (constructor) - takes in a float for detection range, to be added as a component to entity.
 - `getEntitiesInRange` - returns all entities within range.
-- `getEntitiesTowardsDirection` - Since player has 4 directions, provides method to filter entities range towards direction
+- `getEntitiesTowardsDirection` - Since most entity animations have 4 directions, provides method to filter entities range towards direction
 - `getEntitiesTowardsPosition` - Converts position to direction in relation to entity and returns entities towards direction.
 - `getNearest` - takes a list of entities and returns nearest to current entity.
 - `getSuitableEntities` - takes an ItemType (or null) and position, and returns a filtered list on entities depending on input.
