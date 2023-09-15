@@ -1,5 +1,11 @@
 The automatic tests run on pushes and pull requests now also includes launch testing - this is an automated script that checks that it is possible to launch the game and start a new save. This was originally added in the #299 PR.
 
+## "My commits fail this test and I don't know why!"
+
+Your code seems to prevent the game from launching - try running the code on your local machine to see if it also does work there. You can view the last 30 lines of the logs of a failed run by clicking on 'details' next to the failed test.
+
+Texture loading problems can sometimes be attributed to incorrect capitalisation - Windows and MacOS are case **in**sensitive for historical reasons, but Linux (which this test uses) and other nix-like operating systems generally use case sensitive file systems. 
+
 ## How to use
 ### General Usecase
 Once #299 is merged, simply push to your branch. This will run automatically through GitHub Actions and provide feedback in the same place as unit tests.
@@ -11,7 +17,15 @@ Running locally (as opposed to github actions) has the benefit that the full gam
 
 ## Verifying that the test has run successfully
 
-This should not be necessary, but can be done. Click the 
+This should not be necessary, but can be done. This is  Click the test results and then select 'details':
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/55005345/dda4ddb9-3157-451d-a927-7f564ef4687c)
+
+Go to the summary tab (on the left), scroll down to artifacts and download the `game-screenshot` zip file.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/55005345/e9325138-cb40-4682-bea6-0d5f6b3c6b9b)
+
+Extracting the zip file will reveal a `game-launched.xwd` file. This can be opened in an image viewer or editor (such as GIMP) to view and to ensure that the game has launched correctly. 
 
 ## Script breakdown
 The test can be summarised as such:
