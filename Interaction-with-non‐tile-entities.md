@@ -12,6 +12,7 @@ The `InteractionDetector` component provides the following functionality:
 # Usage
 
 (UPDATE 15/09: This will be refactored in sprint 3 to reduce coupling, getSuitableEntities() will be removed so component makes sense to use for non-player entities)
+
 The code below outlines how to enable player to feed animals on click based on the held item.
 
 Add desired `ItemType` to `getSuitableEntities()` function in `InteractionDetector`, e.g.
