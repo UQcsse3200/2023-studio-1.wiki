@@ -8,7 +8,7 @@ Texture loading problems can sometimes be attributed to incorrect capitalisation
 
 ## How to use
 ### General Usecase
-Once #299 is merged, simply push to your branch. This will run automatically through GitHub Actions and provide feedback in the same place as unit tests.
+Simply push to your branch. This will run automatically through GitHub Actions and provide feedback in the same place as unit tests.
 
 ### Running Locally
 There should not be much need to run the test locally - all it does is launch through gradle and start a new game. However, if you wish to run it locally, the commands `Xvfb`, `xdotool` and `xwd` need to be available - on Debian and related distributions, you can install these through `sudo apt install xvfb xdotool x11-apps`. 
