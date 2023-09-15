@@ -1,6 +1,6 @@
 The `InteractionDetector` is a component designed to handle interaction detection between entities within a specified range in the game. It is to used in the game to detect entities near the player character, such as NPCs. The entities in range can then be filtered based on the players held item and click position. It inherits from HitBoxComponent.
 
-(UPDATE 15/09: This will be refactored in a futre sprint to reduce coupling, getSuitableEntities() will be removed so component makes sense to use for non-player entities)
+(UPDATE 15/09: This will be refactored in a future sprint to reduce coupling, getSuitableEntities() will be removed so component makes sense to use for non-player entities)
 
 # Functionality
 The `InteractionDetector` component provides the following functionality:
