@@ -56,8 +56,12 @@ The current implementation of the `spawn` command only spawns in two animals. Mo
 * `chicken` - Chicken
 * `astrolotl` - Astrolotl
 
+### Weather
 
-The `x` and `y` parameters specify where to spawn the entity. If they are not provided, the entity will spawn on the player.
+The current implementation of the `AddWeather` command only creates two weather events. More information on these can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System). Possible values for the `weatherEvent` parameter are as follows:
+
+* `solarSurge` - Solar Surge
+* `acidShower` - Acid Shower
 
 ## UML Diagram
 
