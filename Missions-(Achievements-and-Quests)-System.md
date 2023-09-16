@@ -13,11 +13,14 @@ The `MissionManager` provides the following publicly accessible methods which al
 
 The `MissionManager` will update the time to expiry for all active `Quest`s via the private `updateActiveQuestTimes()` method. This method will only update the expiry for all active `Quest`s, using the `Quest`s’ `updateExpiry()` methods. In future sprints, this method will also check to see if any mandatory `Quest`s have expired, and call a game over if so. For sprint 2, mandatory quests may not be implemented, as a method of handling *game over* has not been created.
 
+Additionally, when a `Quest` is added to the `MissionManager`’s `List` of selectable `Quest`s (the event triggered is given by `MissionManager.MissionEvent.NEW_QUEST.name()`). The `MissionManager.MissionEvent.QUEST_EXPIRED.name()` event is triggered when a `Quest` expires.
+
 # The Mission class
 The `Mission` class is an abstract class, which can be extended to specify an in-game mission (including an Achievement, `Quest` or `MandatoryQuest`. It stores all information related to the mission, and contains methods to allow the `MissionManager` to determine whether the player has completed the mission.
 
 The following methods have a default implementation:
 - `getName()` - returns the name of the Mission
+- `notifyUpdate()` - triggers the `MissionManager.MissionEvent.MISSION_COMPLETE.name()` event on the `MissionManager`’s `EventHandler` if the `Mission` is completed (as determined by the implementation of `isCompleted()`). This should be called any time a `Mission`’s state is updated
 
 Below are descriptions of a variety of methods which should be overridden by anyone who would like to create their own in-game Missions.
 ## registerMission()
@@ -70,15 +73,12 @@ A `MultiReward` is constructed with a list of rewards (e.g., 2 `ItemReward`s and
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-![Missions System UML](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/fc0bc0eb-533f-498b-b26e-2e2d6d9036fe)
+
 
 # Testing
 The classes `MissionManager`, `Mission`, `Achievement`, `Quest` and `Reward` all have 100% testing code coverage. The `StatReward` and `ItemReward` implementations of the `Reward` class also have 100% coverage. Any additional `Quest`s, `Achievement`s and `Reward`s made by studio members should not affect the testing suites.
 
 Studio members are welcome to add JUnit5 testing for any `Achievement`s, `Quest`s or `Reward`s they add, although this is not strictly necessary, as the abstract classes have already been covered by testing suites. Instead, it is recommended studio members complete in-game testing on any such added implementations.
-
-# How-to Guides
-To implement your own `Quest`s and `Achievement`s, we recommend you read the [[How to Guide: Creating a Mission]] and [[How to Guide: Creating a Reward]] wiki pages.
 
 # Past Designs & Design Process
 ## Milestones
