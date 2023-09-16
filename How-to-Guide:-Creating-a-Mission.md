@@ -14,6 +14,12 @@ In our example, we want our stat to update when a crop is planted. Looking throu
 
 ```java
 public enum MissionEvent {
+   // Triggers when a mission is completed
+   MISSION_COMPLETE,
+   // Triggers when a new quest has been added to the mission manager
+   NEW_QUEST,
+   // Triggers when a quest expires
+   QUEST_EXPIRED,
    // Triggers when a crop is planted, single String representing plant type is provided as argument
    PLANT_CROP,
    // Triggers when a crop is fertilised
@@ -42,6 +48,8 @@ The next step is to create an override of a `Quest` or `Achievement` class. `Que
 There may already exist `Mission` classes which closely match the `Mission` you wish to create, so look at what other classes have been implemented already.
 
 If you are directly inheriting from a `Quest` or `Achievement`, the following methods **must** be overridden: `isCompleted()`, `registerMission()` and `getDescription()`.
+
+Additionally, when implementing the event listeners which update the internal state of the `Mission`, ensure to include a call to `notifyUpdate()` after modifying the state. This is necessary to ensure an indicator appears on the Alien Missions NPC when your Mission becomes complete.
 
 ### Overriding isCompleted()
 The `isCompleted()` mission should return true when your mission is completed. That is, when your stats have reached the required level of achievement. `isCompleted()` should return false otherwise. Although your implementation is up to you, `isCompleted()` should probably not introduce any side effects.
@@ -75,12 +83,6 @@ To add your `Quest` in-game, you should call the `MissionManager`’s `addQuest(
 If you would like your `Quest` to be added regardless of which `GameArea` the player is in, you can add your quest in the `MissionManager`’s constructor to the `List<Quest> selectableQuests` property.
 
 If you would like your `Quest` to be immediately added, you can directly call the `acceptQuest()` method on the `MissionManager`.
-
-## Completing Quests
-While the implementation of completing a Quest is up to you, once your Quest is considered complete you should trigger the "questComplete" event. This allows the `MissionDisplay` to be aware of changes to the status of your quest. Ensure the following line is included in your implementation where you see fit:
-```java
-ServiceLocator.getMissionManager().getEvents().trigger("questComplete");
-```
 
 # Making an Achievement
 An `Achievement` is a `Mission` that is static across the entire game. Once it is completed, it is permanently completed. The completion of an `Achievement` does not result in any material benefit for the player.
