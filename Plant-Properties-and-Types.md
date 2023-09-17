@@ -43,6 +43,8 @@ An integer representing the number of cycles a plant can exist at the Adult Grow
 There are a total of 6 different plants. 
 
 ## cosmicCob
+A special variety of corn with purple leaves and fantastic multicoloured cobs. The fruit from this plant is essential for sustaining human life
+on this harsh planet.
 
 Name: Cosmic Cob
 
@@ -61,6 +63,8 @@ Maximum health: 400
 
 
 ## aloeVera
+Aloe Vera produces a healing gel that serves as a remedy for various health issues. The healing gel can be applied to humans and plants to restore
+lost health.
 
 Name: Aloe Vera
 
@@ -79,6 +83,7 @@ Maximum health: 300:
 
 
 ## hammerPlant
+tbd
 
 Name: Hammer Plant
 
@@ -96,7 +101,8 @@ Maximum health: 200:
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/0dea7e89-5153-496a-9f73-55e6d2feca75)
 
 
-## venusFlyTrap
+## spaceSnapper
+Once this plant reaches maturity it will try to eat any animal that comes in its path. Luckily is hates the taste of humans. 
 
 Name: Space Snapper
 
@@ -114,7 +120,7 @@ Maximum health: 400:
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/e8537eeb-6442-459f-9e04-67073927d846)
 
 
-## waterWeed
+## atomicAlgae
 
 Name: Atmoic Algae
 
@@ -132,7 +138,9 @@ Maximum health: 100:
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/d0394727-7b8f-4752-ad58-f60a616cadab)
 
 
-## nightshade
+## deadlyNightshade
+Once this plant reaches maturity it will poison any animal that comes too close. The berries it produces are highly poisonous to humans but not the
+aliens native to the planet. Be sure to have some Aloe Vera gel handy if you plan on collecting some berries!
 
 Name: Deadly Nightshade
 
