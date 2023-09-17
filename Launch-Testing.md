@@ -2,7 +2,7 @@ The automatic tests run on pushes and pull requests now also includes launch tes
 
 ## "My commits fail this test and I don't know why!"
 
-Your code seems to prevent the game from launching - try running the code on your local machine to see if it also does work there. You can view the last 30 lines of the logs of a failed run by clicking on 'details' next to the failed test.
+Your code seems to prevent the game from launching - try running the code on your local machine to see if it also does work there. You can view the last 30 lines of the logs of a failed run by clicking on 'details' next to the failed test. If it does not appear that there is an Exception raised, please ensure commit `c91c5ed` is in your branch - previously, the test's failure conditions were mistakenly inverted.
 
 Texture loading problems can sometimes be attributed to incorrect capitalisation - Windows and MacOS are case **in**sensitive for historical reasons, but Linux (which this test uses) and other nix-like operating systems generally use case sensitive file systems. 
 
