@@ -83,7 +83,6 @@ Maximum health: 300:
 
 
 ## hammerPlant
-tbd
 
 Name: Hammer Plant
 
