@@ -164,5 +164,5 @@ This `Quest` requires the completion of all other mandatory `Quest`s in this par
 
 ### Details:
 Time Limit: 15 days \
-Rewards: Win screen/game over \
+Rewards: Win screen/game over
 
