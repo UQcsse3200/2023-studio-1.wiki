@@ -2,10 +2,10 @@
 ## Player
 15 years ago, humanity fled earth due to a world-ending calamity. Ever since, the remainder of the survivors have been aboard a ship bound for Alpha Centauri. Upon arrival, civilisation has been searching the solar system for habitable planets. You were meant to be one such individual, but an unforeseen massive solar flare fried your space ship’s electronics, causing you to crash down onto the surface of the planet.
 
-The player’s goal after crash-landing is to make contact with humanity, and more generally, to make the planet habitable for them. However, upon crash landing, the player must first prove themselves worthy to live off of *ALIEN NPC*’s land.
+The player’s goal after crash-landing is to make contact with humanity, and more generally, to make the planet habitable for them. However, upon crash landing, the player must first prove themselves worthy to live off of \<ALIEN NPC\>’s land.
 
 ## Alien NPC
-We have two possible backgrounds for the quest-giver NPC, called *ALIEN NPC*. The studio is free to choose one or both of these backgrounds (or suggest alternatives):
+We have two possible backgrounds for the quest-giver NPC, called \<ALIEN NPC\>. The studio is free to choose one or both of these backgrounds (or suggest alternatives):
 
 1. In this scenario, \<ALIEN NPC\> was a part of a civilisation lost to time - they are here searching for the remnants of their culture. \<ALIEN NPC\> wants to help the player because they feel a connection to the player and humanity’s plight, having also had most of their people wiped out. **and/or**
 2. In this scenario, \<ALIEN NPC\>’s planet was the subject to a global disaster (volcanic eruption, massive solar flares or small-ish scale meteor impact), causing toxification of the atmosphere. \<ALIEN NPC\> wants to help the player because they think that their farming and terraforming will be mutually beneficial for the two species
