@@ -23,8 +23,7 @@ import com.csse3200.game.components.plants.PlantComponent;
 ``` Java
 PlantComponent plant = new PlantComponent(health, name, plantType, plantDescription,
                                           idealWaterLevel, adultLifeSpan, maxHealth,
-                                          cropTile, growthStageThresholds, soundsArray, 
-                                          growthStageImagePaths);
+                                          cropTile, growthStageThresholds, soundsArray);
 ```
 
 **3. Utilize the various methods provided by the PlantComponent class**
