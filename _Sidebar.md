@@ -14,6 +14,8 @@
 
 [Audio Influences](Audio-Influences)
 
+[Game Quests](Game-Quests)
+
 ## Game Features
 <details>
 <summary>Animals</summary>
