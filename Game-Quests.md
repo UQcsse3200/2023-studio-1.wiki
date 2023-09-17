@@ -4,10 +4,10 @@ Explain differences in what each quest type is and what to expect from them.
 # Mandatory quests
 ## Tutorial quests
 ### Example quest
-**Task:**
-**Time limit:**
-**Reward:**
-**If failed:**
+* **Task:**
+* **Time limit:**
+* **Reward:**
+* **If failed:**
 
 ## Story line quests
 
