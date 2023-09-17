@@ -12,7 +12,7 @@ Explain differences in what each quest type is and what to expect from them.
 
 **Reward:**  
 
-**If failed:**  
+**Consequence if failed:**  
 
 
 ## Story line quests
