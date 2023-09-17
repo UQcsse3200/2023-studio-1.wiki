@@ -26,11 +26,40 @@ In order to maximise flexibility with this lighting components, enabling lights 
 - `AuraLightComponent(Color color)`
 - `AuraLightComponent(float distance, Color color)`
 
-If not passed into the constructor, the default values for color and distance are light gray and 4 units respectively. 
+If not passed into the constructor, the default values are used:
+
+- Distance: 8
+- Colour: Light grey
 
 ### Usage
 
 If other entities want to take advantage of this lighting system, they simply need to have the `AuraLightComponent` added to them when they are created. If different colours and light distances are needed, one of the constructors can be chosen. Additionally, with the use of the `toggleLight` event, the lights of different entities can be turned on/off with certain conditions. For example, if a plant were to have a glow-in-the-dark feature, a plant could just listen for the `hourUpdate` event from the `TimeService`, then check the current time, then if appropriate, fire the `toggleLight` event to the `EventHandler` of the entity.
+
+## ConeLightComponent
+
+To create lights cone-like lights that shine in a particular direction, the `ConeLightComponent` has been created. Similar to the `AuraLightComponent`, the `ConeLightComponent` is also a component-like wrapper for the `ConeLight` in Box2dLights.
+
+### Constructor Flexibility
+
+In order to maximise flexibility with this lighting components, enabling lights to have different colours, distance (spread), cone degree and direction degree, the following constructor methods are offered.
+
+- `ConeLightComponent()`
+- `ConeLightComponent(float distance)`
+- `ConeLightComponent(Color color)`
+- `ConeLightComponent(float distance, Color color)`
+- `ConeLightComponent(float distance, Color color, float directionDegree)`
+- `ConeLightComponent(float distance, Color color, float directionDegree, float coneDegree)`
+
+If not passed into the constructor, the default values are used:
+
+- Distance: 8
+- Colour: Light grey
+- Direction Degree: 0 degrees (pointing right, measured anticlockwise)
+- Cone Degree: 30 degrees
+
+### Usage
+
+Similar to the `AuraLightComponent`, the `ConeLightComponent` just needs to be added to the entity in order for them to have light. To toggle this light, fire the `toggleLight` event to the entity's event handler. When updating every frame, this cone light will follow the player and be positioned at the player's centre position. The direction of the light does not change every frame; however, it can be changed using the setDirection() method.
 
 ## Player Lighting
 
