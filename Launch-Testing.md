@@ -4,7 +4,9 @@ The automatic tests run on pushes and pull requests now also includes launch tes
 
 Your code seems to prevent the game from launching - try running the code on your local machine to see if it also does work there. You can view the last 30 lines of the logs of a failed run by clicking on 'details' next to the failed test. If it does not appear that there is an Exception raised, please ensure commit `c91c5ed` is in your branch - previously, the test's failure conditions were mistakenly inverted.
 
-Texture loading problems can sometimes be attributed to incorrect capitalisation - Windows and MacOS are case **in**sensitive for historical reasons, but Linux (which this test uses) and other nix-like operating systems generally use case sensitive file systems. 
+Texture loading problems can sometimes be attributed to incorrect capitalisation - Windows and MacOS are case **in**sensitive for historical reasons, but Linux (which this test uses) and other nix-like operating systems generally use case sensitive file systems. Furthermore, the test fails on *any* Exception encountered when launching the game - non-existent textures which are referenced throw exceptions, but do not crash the game until it attempts to render it. 
+
+If you believe there is an error in the test, please use the [#launch-test-discussion](https://discord.com/channels/1131850017188102195/1151781249107628062) channel. 
 
 ## How to use
 ### General Usecase
