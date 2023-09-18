@@ -1,5 +1,5 @@
 # Tractor
-Allows user to efficiently harvest crops, hoe the ground and traverse the map. 
+Allows user to efficiently harvest crops, hoe the ground and traverse the map. All designs were made by Team 1 and DJ Khaled
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/stop_down_normal.gif" width="100" />
 
