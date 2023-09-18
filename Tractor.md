@@ -32,6 +32,11 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map.
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_down_harvesting.gif" width="100" />  
 
 * D - Traverse right (East)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_right_normal.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_right_tilling.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_right_harvesting.gif" width="100" />  
 
 * F - To get in / out of the tractor (To enter the tractor you need to be within 5 units of the tractor
 * Spacebar - to honk 
