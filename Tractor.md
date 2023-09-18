@@ -11,6 +11,11 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map.
 
 ## Keybinds
 * W - Traverse up (North)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_up_normal.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_up_tilling.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/move_up_harvesting.gif" width="100" />
 * A - Traverse left (West)
 * S - Traverse down (South)
 * D - Traverse right (East)
