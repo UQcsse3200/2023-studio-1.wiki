@@ -15,14 +15,18 @@ After a certain number of repairs is reached, the player will be able to 'sleep'
 This component will function as a way of visually showing the `Ship`'s repair state. It will listen for `progressUpdated` events, and change the current animation depending on thresholds that are reached. For sprint 3, these will be simply showing more parts of a single sprite, but in the future this would control actual animations. 
 
 ## `ShipLightComponent` [sprint 3 bonus]
-Similar to the sleeping functionality, once a certain number of repairs is reached the ship will be able to emit a light. 
+Similar to the sleeping functionality, once a certain number of repairs is reached the ship will be able to emit a light. This will extend on the `AuraLightComponent` with the additional functionality of handling when the light is unlocked.
 
 ## `ShipUIComponent` [sprint 3 bonus]
 This component will help the player understand the ship functionality and minimise the need for multiple hotkeys for sleep, light & repair functionality.
 
-# `ShipArtefactItem`
+# Ship Artefact Item
+This will be an item added to the `ItemFactory`, and can be obtained either as a quest reward, or by digging up a [`ShipArtefactTile`](./#shipartefacttile). If the player is carrying one or more of these, they can interact with the ship to increase its repair state.
 
 # `ShipDebris` Entity
+Upon starting the game, a fixed amount of `ShipDebris` will be spawned around the `Ship`. It will take up the size of a block similar to a plant. `ShipDebris` can be removed ('cleared') from the map by the player, but it does _not_ drop any items and therefore cannot be placed by the player. It will trigger a `debrisCleared` event on the `MissionManager` as clearing it will be a requirement for certain quests. 
+
+When a quest reward is a `ShipArtefactClueItem` that generates a `ShipArtefactTile` on the map, a `ShipDebris` Entity will also spawn on top of the `ShipArtefactTile` to make its position obvious to the player.
 
 # `ShipArtefactTile`
 
