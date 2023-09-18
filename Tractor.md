@@ -1,9 +1,7 @@
 # Tractor
 Allows user to efficiently harvest crops, hoe the ground and traverse the map. 
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/c331fa5d-71b8-4073-9a91-3564f5c69b09)
-
-
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/stop_down_normal" width="100" />
 
 ## Keybinds
 * W - Traverse up (North)
