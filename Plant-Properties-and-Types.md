@@ -38,6 +38,17 @@ When a grown plant is harvested it will drop items a player can add to their inv
 ## Adult Lifespan
 An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
 
+## Area of Effect
+
+**Decay / Dead**: Triggered when a plant is decaying or dead. This effect decreases the health of all plants near the decaying or dead plant. This encourages the player to remove dead and decaying plants.
+
+**Health**: Triggered by adult REPAIR type plants. This effect increases the health of plants, animals, and the player when they are near the REPAIR plant.
+
+**Eat**: Triggered by adult DEFENCE type plants. This effect allows the DEFENCE plant to eat any animals that are near it. There is a cool down period after eating an animal.
+
+**Poison**: Triggered by adult DEADLY type plants. This effect damages the health of the player or animals when they come near it.
+
+
 
 # Plant Types
 There are a total of 6 different plants. 
