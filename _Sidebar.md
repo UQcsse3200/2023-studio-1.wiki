@@ -16,6 +16,8 @@
 
 [Game Quests](Game-Quests)
 
+[Player Ship](Player-Ship)
+
 ## Game Features
 <details>
 <summary>Animals</summary>
