@@ -150,15 +150,6 @@ This part of the game will give the player the tools to be super efficient at gr
 
 Understanding the plight of the player, and the risk that the incoming flare poses to not just humanity but also their own civilisation, \<ALIEN NPC\> continues to offer services and support to the player, allowing them to terraform the planet to make it habitable for humans and strong enough to weather the incoming storm.
 
-## Quest: The Traquetuere
-\<ALIEN NPC\> has thought of a way to assist the player by dramatically increasing their productivity. They want to design a machine they call `The Traquetuere`, but need materials ASAP in order to build it.
-
-### Details
-This `Quest` is **mandatory** \
-Time Limit: 5 days \
-Task: Gather … \
-Rewards: Spawns the Tractor entity, which the player will be able to use to till the ground and harvest crops at record speed \
-
 ## Quest: Weather the Storm
 This `Quest` requires the completion of all other mandatory `Quest`s in this part of the game. This will result in a win-state of the game, if it is completed in time.
 
