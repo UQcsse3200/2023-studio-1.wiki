@@ -1,5 +1,5 @@
 # Tractor
-Allows user to efficiently harvest crops, hoe the ground and traverse the map. All designs were made by Team 1 and DJ Khaled
+Allows user to efficiently harvest crops, hoe the ground and traverse the map. All designs were made by Team 1 and DJ Khaled. Below are the base sprites used when not moving. The other animations will be shown when they trigger, i.e. movement based animations will be in the keybinds.
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/stop_down_normal.gif" width="100" />
 
