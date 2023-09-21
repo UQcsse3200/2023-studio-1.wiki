@@ -38,6 +38,8 @@ These are the following commands that are available in the game.
 | `addItem <itemName>` | This command adds an item to the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> See [here](#Add-Item)|
 | `spawn <entity> <x> <y>` | This command will spawn a living entity at a given position | <ul><li>`entity`: name of the entity to be spawn See [here](#Spawn)</li><li>`x` and `y`: optional position argument</li></ul>|
 | `setDay <day>` | This command will set the in-game day to the given argument.| <ul><li>`day`: in-game day value</li></ul>|
+| `addWeatherEvent <weatherEvent>` | This command will set the in-game day to the given argument.| <ul><li>`day`: in-game day value</li></ul>|
+| `setTimeScale <timeScale> <numHoursUntil> <duration> <priority> <severity>` | This command will set the in-game time scale to the given argument.| <ul><li>`timeScale`: in-game time scale > 0</li><li>`numHoursUntil`: hours until event</li><li>`duration`: duration of event</li><li>`priority`: priority of the event</li><li> 'severity': severity of the event</li></ul>|
 
 ### Add Item
 
@@ -62,6 +64,8 @@ The current implementation of the `AddWeather` command only creates two weather 
 
 * `solarSurge` - Solar Surge
 * `acidShower` - Acid Shower
+
+For more information on the meaning of the arguments given in this command, see [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System).
 
 ## UML Diagram
 
