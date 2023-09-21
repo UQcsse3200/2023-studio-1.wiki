@@ -6,7 +6,7 @@ The `ClimateController` is a class that contains all of the climate information 
 
 Both temperature and humidity will change throughout the course of an in-game day sinusoidally, with a minimum temperature being reached just before sunrise, and a maximum being reached in the mid to late afternoon. The presence of `WeatherEvent`s will add additional temperature and humidity modifiers on top of the base temperature and humidity stats.
 
-`ClimateController` instances will be properties of `GameArea`s rather than the `ServiceLocator`### , as the climate should only affect entities of the given `GameArea`.
+`ClimateController` instances will be properties of `GameArea`s rather than the `ServiceLocator`, as the climate should only affect entities of the given `GameArea`.
 
 ## Handling WeatherEvents
 The `ClimateController` keeps track of a `List` of `WeatherEvent`s, representing `WeatherEvent`s that are either currently happening, or scheduled to happen within a finite amount of time.
@@ -14,7 +14,7 @@ The `ClimateController` keeps track of a `List` of `WeatherEvent`s, representing
 Of the `WeatherEvent`s that are active at any given moment, only one will occur at a given time (this `WeatherEvent` is referenced by the private member variable `currentWeatherEvent`). The `currentWeatherEvent` will apply a humidity and temperature modifier to the current temperature and humidity.
 
 ### Random Weather Events
-Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the 'addDailyEvent()` method is called, determining whether or not an event should be added, its stats and the type of event to be added. There is a **75%** chance every in-game day that an event will be created. For the creation of events, it is equally likely that this event will be a `AcidShowerEvent` or a `SolarSurgeEvent`. These events will have the following random stats:
+Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the `addDailyEvent()` method is called, determining whether or not an event should be added, its stats and the type of event to be added. There is a **75%** chance every in-game day that an event will be created. For the creation of events, it is equally likely that this event will be a `AcidShowerEvent` or a `SolarSurgeEvent`. These events will have the following random stats:
 
 - `numHoursUntil` 1 -> 6 (integer)
 - `duration` 2 -> 5 (integer)
