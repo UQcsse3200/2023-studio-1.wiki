@@ -40,6 +40,7 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map. A
 
 * F - To get in / out of the tractor (To enter the tractor you need to be within 5 units of the tractor
 * Spacebar - to honk 
+* T - Turns on the headlights on the tractor
 * 1 - Normal mode (Does not interact with any tools)
 * 2 - Harvesting mode (Harvest crops in a 2x1 area)
 * 3 - Tilling mode (Tills the ground in a 2x1 area)
