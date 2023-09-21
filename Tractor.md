@@ -47,7 +47,7 @@ Allows user to efficiently harvest crops, hoe the ground and traverse the map. A
 
 ## Programming Decisions
 
-The programming decisions made in implementing the tractor entity reflect an organised and thoughtful approach. By adhering to the ECS model, the codebase gains modularity and maintainability. The tractor is an entity composed of various distinct components. This separation facilitates easier debugging and expansion of functionalities. The codebase for tractor can be found in the tractorFactory.java. 
+The programming decisions made in implementing the tractor entity reflect an organised and thoughtful approach. By adhering to the ECS model, the codebase gains modularity and maintainability. The tractor is an entity composed of various distinct components. This separation facilitates easier debugging and expansion of functionalities. The code base for tractor can be found in the tractorFactory.java. It also follows the same basic framework / layout of files and functions as the player does, consisting of a KeyboardInputComponent, Action based component and AnimationsControllerComponent to name some of the similarities between the entities. This allows anyone who is familiar with the base player and how that entity functions to quickly understand and begin to add to the tractor.
 
 
 ## Design Decisions
