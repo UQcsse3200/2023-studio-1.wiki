@@ -60,6 +60,7 @@
 
 * [Overview](Tile-System)
 * [Crop Tiles](Crop-Tiles)
+* [Placeables](Placeables)
 </details>
 
 [Inventory](Inventory)
