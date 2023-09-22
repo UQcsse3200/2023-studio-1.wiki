@@ -3,9 +3,12 @@
 This documentation explains the code implementation and logic for pausing a game. We will use the provided code snippets as examples to demonstrate how pausing is achieved. In this example, we have two main components involved: OpenPauseComponent and PauseMenuActions, and a togglePauseAnimations method.
 
 ## UI Design 
-
+Iteration 1 (Basic, no messages) 
 <img width="1299" alt="Screenshot 2023-09-12 at 2 23 21 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140562296/c3891131-edb8-4d92-8a99-ee3dc09da606">
 The first iteraiton of the pause menu aligns well with that of the main menu screen. We chose not to include a save game or restart functionality during this sprint, as we wanted to focus on the software design of pausing the game.
+
+Iteration 2 (For sprint 3, made button and message additions) 
+<img width="1296" alt="Screenshot 2023-09-22 at 4 25 06 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140562296/cf7da6d2-a53f-41d5-813b-3347b8276759">
 
 ## OpenPauseComponent
 
