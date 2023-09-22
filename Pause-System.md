@@ -115,3 +115,7 @@ If any of these components are found, the method returns early, indicating that 
 If none of the specified components are present, it then checks if there is a PlayerAnimationController component. 
 If so, it also returns early to avoid pausing the animations.
 Finally, if none of the above conditions are met, it iterates through the createdComponents again and calls the togglePauseAnimation() method on any AnimationRenderComponent present. This effectively pauses the animations.
+
+## UML Diagram
+Here is a UML diagram for the classes discussed
+<img width="625" alt="Screenshot 2023-09-22 at 4 07 05 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140562296/95223bb6-e85e-4eef-93bf-77c5d1fec033">
