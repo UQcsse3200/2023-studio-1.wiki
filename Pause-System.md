@@ -71,6 +71,14 @@ public class PauseMenuActions extends Component {
 }
 ```
 
+## Setting the Pause Menu 
+The `setPauseMenu` method is responsible for displaying a pause menu within a video game or application. This pause menu allows users to pause the game and access various options, including exiting to the main menu, loading a previous game state, saving the current game state, and resuming gameplay. Additionally, it provides a mechanism for displaying informative messages to the user.
+```java
+public void setPauseMenu()
+
+The setPauseMenu method begins by creating and displaying the pause menu when invoked. It includes several buttons and messages that enhance the player's control and interaction during paused gameplay. `TextButton exitBtn = new TextButton("Exit", skin);` The "Exit" button allows the player to exit the game and return to the main menu. When clicked, it triggers the MainGameActions.exitToMainMenu() method, providing a smooth transition from the game area to the main menu.
+
+
 ## TogglePauseAnimations
 
 Overview
