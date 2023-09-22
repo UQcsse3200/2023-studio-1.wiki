@@ -24,6 +24,7 @@
 
 * [Animals](Animals)
 * [Hostile Animals](Hostile-Animals)
+* [Fireflies](Fireflies)
 </details>
 
 <details>
