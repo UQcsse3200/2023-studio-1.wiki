@@ -33,7 +33,7 @@ A plant has 6 stages of growth each represented by an integer. At each stage the
 Growth will be determined by the type of plant and the state of the tile at which it is placed. When a plant meets the requirements to grow, a method is called to increase the growth stage to the subsequent growth level. The maximum health and plant texture will also be updated according to the new level.  The method is called once every one in-game day.
 
 ## Harvest Drops
-When a grown plant is harvested it will drop items a player can add to their inventory. (To be designed and implemented sprint 2).
+Once reaching the adult growth stage, plants will have the ability to drop items that will benefit the player. The mechanism for items being dropped will vary based on the type of plant. **FOOD**, **HEALTH**, and **DEADLY** plant types will drop items on harvest. **REPAIR** and **PRODUCTION** plant types will drop items at regular time intervals. 
 
 ## Adult Lifespan
 An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
@@ -47,7 +47,6 @@ An integer representing the number of cycles a plant can exist at the Adult Grow
 **Eat**: Triggered by adult DEFENCE type plants. This effect allows the DEFENCE plant to eat any animals that are near it. There is a cool down period after eating an animal.
 
 **Poison**: Triggered by adult DEADLY type plants. This effect damages the health of the player or animals when they come near it.
-
 
 
 # Plant Types
