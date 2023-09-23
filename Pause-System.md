@@ -127,6 +127,20 @@ If none of the specified components are present, it then checks if there is a Pl
 If so, it also returns early to avoid pausing the animations.
 Finally, if none of the above conditions are met, it iterates through the createdComponents again and calls the togglePauseAnimation() method on any AnimationRenderComponent present. This effectively pauses the animations.
 
+## Dimming Background in Pause Menu
+
+To create a dimming effect for the background when displaying the pause menu, a semi-transparent overlay was created.
+
+    ```java
+    Image backgroundOverlay = new Image(new Texture(Gdx.files.internal("images/Pause_overlay.png")));
+    backgroundOverlay.setSize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+    backgroundOverlay.setColor(0, 0, 0, 0.8f); 
+    stage.addActor(backgroundOverlay);
+    ```
+
+The overlay covers the entire screen by setting its size to the screen dimensions. The alpha value in `setColor` controls the level of dimming. The `backgroundOverlay` is added to the stage before adding the pause menu and buttons to create the dimming effect.
+
+
 ## UML Diagram
 Here is a UML diagram for the classes discussed
 <img width="625" alt="Screenshot 2023-09-22 at 4 07 05 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140562296/95223bb6-e85e-4eef-93bf-77c5d1fec033">
