@@ -131,12 +131,12 @@ Finally, if none of the above conditions are met, it iterates through the create
 
 To create a dimming effect for the background when displaying the pause menu, a semi-transparent overlay was created.
 
-    ```java
+    
     Image backgroundOverlay = new Image(new Texture(Gdx.files.internal("images/Pause_overlay.png")));
     backgroundOverlay.setSize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
     backgroundOverlay.setColor(0, 0, 0, 0.8f); 
     stage.addActor(backgroundOverlay);
-    ```
+    
 
 The overlay covers the entire screen by setting its size to the screen dimensions. The alpha value in `setColor` controls the level of dimming. The `backgroundOverlay` is added to the stage before adding the pause menu and buttons to create the dimming effect.
 
