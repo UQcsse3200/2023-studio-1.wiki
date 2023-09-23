@@ -25,13 +25,15 @@ Taming is a mechanic in which a wild animal may be tamed by the player. Once tam
 
 An animal can be tamed by feeding them their **favourite food**. The player will need to figure out what food to feed the animal and this will encourage them to explore the various plants found in the [plant wiki](Plant-Properties-and-Types).
 
-Certain animals are more difficult to tame. The taming mechanic uses a randomiser to determine if an animal gets tamed. However, to prevent unnecessary frustration due to bad luck, a hidden maximum feeding threshold is set. When this threshold is met, the animal is tamed regardless of the probability result.
+Certain animals are more difficult to tame. The taming mechanic uses a randomiser to determine if an animal gets tamed. However, to prevent unnecessary frustration due to bad luck, a hidden maximum feeding threshold is set. When this threshold is met, the animal is tamed regardless of the probability result. When tamed, the animal will provide additional features in the game. An indicator will also pop up to indicate that the animal has been tamed. 
+
+Additional behaviours when the animals have been tamed: 
+* The animal will follow the player when the player is holding its favourite food and when the player is within a certain radius. 
+* Animals will drop useful items that will help the player in the game. 
 
 Example of tamed indicator:
 
 <img width="120" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/4bfbe93c-1754-4dff-9dba-e23dd5f29500">
-
-
 
 Some things that can be dropped by tamed animals: 
 * Eggs
