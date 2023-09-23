@@ -3,7 +3,7 @@ The PlayerHighlightComponent is a component responsible for rendering a highligh
 
 The PlayerHighlightComponent is used in a game environment to visually highlight the player's cursor position. It utilizes a DynamicTextureRenderComponent to display the highlight, and it can be muted to turn off the highlight effect based on game events.
 
-## High Level Overview of How it works 
+ ## High-Level Overview of How it works 
 
 Updates the position of the player highlight to match the current player cursor position.
 Translates the mouse position to world coordinates.
