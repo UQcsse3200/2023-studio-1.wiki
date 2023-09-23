@@ -48,12 +48,17 @@ The PlantComponent class includes the following attributes and methods:
 * sounds: An array holding the paths to sounds associated with the plant
 * currentMaxHealth: The current maximum health, limiting the plant's health at different growth stages.
 * maxHealthAtStages: An array specifying the maximum health a plant can have at different growth stages.
-* growthStageImagePaths: An array containing paths to images associated with various growth stages (e.g., Seedling, Sprout, Juvenile, Adult, Decaying).
+* currentAnimator: The animation component for the plant, used to represent the plant at different growth stages.
+* animationImages: The name of the animations for each growth stage.
+* harvestYields: The yield to be dropped when this plant is harvested.
+* adultEffect: The special effect a plant has when it reaches the adult growth stage.
+* isEating: A bool indicating whether the plant is currently eating (only applies when the plant is a Space Snapper).
+* eatingCooldown: Constant used to control how long the plant (Space Snapper) waits before being able to eat again.
+* countMinutesOfDigestion: Count of minutes since the plant (Space Snapper) ate.
+* playerInProximity: Indicates whether the player is in close enough proximity for the plant to make audible sounds.
 * numOfDaysAsAdult: Used to track the number of days a plant has been in the adult stage.
-* currentTexture: A "DynamicTextureRenderComponent" representing the current texture based on the growth stage.
-* updateMaxHealth: Called when a plant's growth stage is changed, to update the maximum health of the plant according to its new growth stage.
 
-For a complete list of methods and their descriptions, refer to the source code of PlantComponent.java.
+For a complete list of methods and their descriptions, refer to the source code or javadoc of PlantComponent.java.
 
 ## PlantComponent Test Plan
 * Test all getters and setters
