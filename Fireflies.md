@@ -8,13 +8,13 @@ The fireflies have a 5 frame animation that showcases their movement and individ
 
 ## Design decisions 
 ### Art
-The initial design had a 16x32 sprite:
+The initial design had a 16x32 sprite (was made by Team 1):
 
 ![fireflies](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/b0491ccb-7e12-4f2b-a0cb-e40cc44e140e)
 
 ![fireflies](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/7b5c72f1-1e87-40d5-977d-48bd6685e611)
 
-This design wasn't seen as quite fluid enough to mimic fireflies, so another design was created with more movement and space between the individual fireflies:
+This design wasn't seen as quite fluid enough to mimic fireflies, so another design was created with more movement and space between the individual fireflies, this design was made by Team 2:
 
 ![fireflies](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/ca2348e7-4810-43bd-b540-d04ec5209fb8)
 
