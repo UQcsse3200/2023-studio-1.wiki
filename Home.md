@@ -21,6 +21,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Time System](https://github.com/UQcsse3200/2023-studio-1/wiki/Time-System)
 * [Time System (Sprint 2 Onwards)](https://github.com/UQcsse3200/2023-studio-1/wiki/Time-System-(Sprint-2-onwards))
 * [Placeables](Placeables)
+* [Player Highlight ](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Highlight-Selection)
 * Tools
   * [Tool Types](Tool-Types)
   * [Tractor](Tractor)
@@ -41,6 +42,8 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Oxygen System](https://github.com/UQcsse3200/2023-studio-1/wiki/Oxygen-System)
 * [Lighting System](Lighting-System)
 * [Save Load](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
+
+
 
 ## Game Engine Links:
 * Entities and Components
