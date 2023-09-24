@@ -9,3 +9,8 @@ Updates the position of the player highlight to match the current player cursor 
 Translates the mouse position to world coordinates.
 "Locks" the highlight to the closest tile on the game map.
 Indicates the tile the player is currently going to act on.
+
+
+## UML Diagram
+ 
+![PlayerHighlightComponent](https://github.com/UQcsse3200/2023-studio-1/assets/121588258/1e56b6a9-4567-4131-b1b3-d76d6582fa81)
