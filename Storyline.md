@@ -115,7 +115,19 @@ Time Limit:
 
 Task: Fertilise 20 crop tiles
 
-Rewards: Dialogue Screen,..
+Rewards: Dialogue Screen, "Aliens Attack!" quest, Hammer Plant seed, Aloe Vera seed, Space Snapper Seed, weapon (Team 4), unlocks hostile animal spawn.
+
+## Quest: Aliens Attack!
+The player will have to use the plants they were given
+
+### Details
+This `Quest` is **mandatory**
+
+Time Limit:
+
+Task: Survive the initial raid and defeat all hostiles
+
+Rewards: Dialogue Screen
 
 ## Quest: An Agreement
 This `Quest` requires the completion of all other mandatory `Quest`s in this part of the story.
