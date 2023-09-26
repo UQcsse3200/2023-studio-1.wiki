@@ -3,6 +3,7 @@ Explain differences in what each quest type is and what to expect from them.
 
 # Mandatory quests
 ## Tutorial quests
+Quests that are completion condition of [main quests](https://github.com/UQcsse3200/2023-studio-1/wiki/Game-Quests#main-quests).
 ### Example quest - `Clear Debris`
 **Task:**  
 Clear 10 pieces of space shuttle debris near the crash landing site
@@ -23,6 +24,7 @@ Game Over
 (Being discussed)
 
 ## Main quests
+Quests that must be completed to view the storyline and win the game.
 ### Example quest - `An Agreement`
 **Task:**
 Complete all story quests in Part I:
