@@ -24,7 +24,7 @@ Game Over
 (Being discussed)
 
 ## Main quests
-Quests that must be completed to view the storyline and win the game.
+Quests that must be completed to view the [storyline](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) and win the game.
 ### Example quest - `An Agreement`
 **Task:**
 Complete all story quests in Part I:
