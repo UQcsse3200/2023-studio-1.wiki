@@ -65,9 +65,9 @@ Time Limit: 2 hours
 
 Task: Clear 10 pieces of space shuttle debris near the crash landing site
 
-Rewards: Dialogue Screen, Hoe, Cosmic Cob Seed, `Sowing the First Seeds` quest
+Rewards: Dialogue Screen, Hoe, Cosmic Cob Seed, `Sowing Your First Seeds` quest
 
-## Quest: Sowing the First Seeds
+## Quest: Sowing Your First Seeds
 In this mandatory `Quest`, the player needs to prove their abilities to \<ALIEN NPC\> by planting seeds on crop tiles. Players will have to use the hoe and the seeds they received from the previous `Quest` to plant crops.
 
 Upon completion, \<ALIEN NPC\> will offer the player more tools to enhance their productivity, including a watering can, and a scythe to harvest the plants once they are done.
