@@ -51,9 +51,9 @@ Time Limit: 2 hours
 
 Task: Talk to \<ALIEN NPC\>
 
-Rewards: Dialogue Screen, Shovel, `Clear Debris` quest
+Rewards: Dialogue Screen, Shovel, `Clearing Your Mess` quest
 
-## Quest: Clear Debris
+## Quest: Clearing Your Mess
 In this mandatory `Quest`, the player is told by \<ALIEN NPC\> that they need to clear the area of spaceship debris caused by their crash landing, or there will be consequences. The player starts with a shovel in their inventory, and must use it to clear space shuttle debris within a number of hours.
 
 Upon completion, \<ALIEN NPC\> will tell the player that they were surprised by the sudden visit from an unknown entity crash landing on their land. Understanding that the player needs help, \<ALIEN NPC\> offers to assist the player by providing items and tools to help them tend to the land and change the planet to allow the rest of humanity to live here. There’s one condition - the player must prove themselves responsible and capable of tending to the land by completing a series of tasks.
