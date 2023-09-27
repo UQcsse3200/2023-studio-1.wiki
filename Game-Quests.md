@@ -17,7 +17,7 @@ In this mandatory Quest, the player is told by \<ALIEN NPC> that they need to cl
 Upon completion, \<ALIEN NPC> will tell the player that they were surprised by the sudden visit from an unknown entity crash landing on their land. Understanding that the player needs help, \<ALIEN NPC> offers to assist the player by providing items and tools to help them tend to the land and change the planet to allow the rest of humanity to live here. There’s one condition - the player must prove themselves responsible and capable of tending to the land by completing a series of tasks.
 
 **Reward:**  
-Dialogue Screen, Hoe, Cosmic Cob Seed, Sowing the First Seeds quest
+Dialogue Screen, Hoe, Cosmic Cob Seed, `Sowing the First Seeds` quest
 
 **Consequence if failed:**  
 Game Over
