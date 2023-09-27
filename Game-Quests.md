@@ -4,9 +4,9 @@ Explain differences in what each quest type is and what to expect from them.
 # Mandatory quests
 ## Tutorial quests
 Quests that are completion condition of [main quests](https://github.com/UQcsse3200/2023-studio-1/wiki/Game-Quests#main-quests).
-### Example quest - `Clear Debris`
+### Example quest - `Clearing Your Mess`
 **Task:**  
-Clear 10 pieces of space shuttle debris near the crash landing site
+Clear 15 pieces of space shuttle debris near the crash landing site
 
 **Time limit:**  
 2 hours (currently being discussed)
