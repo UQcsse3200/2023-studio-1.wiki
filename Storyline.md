@@ -63,7 +63,7 @@ This `Quest` is **mandatory**
 
 Time Limit: 2 hours
 
-Task: Clear 10 pieces of space shuttle debris near the crash landing site
+Task: Clear 15 pieces of space shuttle debris near the crash landing site
 
 Rewards: Dialogue Screen, Hoe, Cosmic Cob Seed, `Sowing Your First Seeds` quest
 
