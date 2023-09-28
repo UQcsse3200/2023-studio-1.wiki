@@ -1,6 +1,6 @@
 [Please see Event System before using](https://github.com/UQcsse3200/2023-studio-1/wiki/Event-System)
 
-The EventHandler has been given extended functionality of scheduling events in the future and handling scheduled events.
+The EventHandler has been given extended functionality of scheduling events in the future and handling scheduled events. This simplifies code and provides precise timing for features that should not depend on Time System.
 
 Note: Events cannot be saved/loaded. Do not use for functionality that needs to be saved.
 
