@@ -19,4 +19,20 @@ Each placeable below extends the BasePlaceable and provides unique features that
 ### Chest
 
 ### Light  
-The Light placeable is used as a way to see in the dark and can be received by completing the quests (ENTER QUEST LINK HERE). The only trigger at night time (after WHAT TIME IS NIGHT TIME) and can be extremely helpful in making sure no (HOSTILE MOB HYPERLINK) are attacking your (PLANT HYPERLINK). ADD SPRITES BELOW FOR BOTH BEING ON AND OFF
+The Light placeable is used as a way to see in the dark and can be received by completing the quests (ENTER QUEST LINK HERE). The only trigger at night time (after WHAT TIME IS NIGHT TIME) and can be extremely helpful in making sure no (HOSTILE MOB HYPERLINK) are attacking your (PLANT HYPERLINK). 
+
+The original light sprite was created by Jackson:
+
+![og-light-sprite](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/814f330f-70f9-444d-a6f0-41731e2cd33f)
+
+![og-light-sprit](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/6b665d21-545f-407f-ad76-e96a32d00e44)
+
+The final one was adapted by Liv:
+
+![light-sprite](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/de7411a5-d6b3-4580-a3d2-f470bc17c519)
+
+![light-sprite](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/ea855d70-ceab-4964-946d-5a49f8e4ec46)
+
+The off state was also created by Liv:
+
+![light-off](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/a99c19df-d56f-491c-80fd-9fb72fcbf1d4)
