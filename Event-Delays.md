@@ -51,10 +51,10 @@ public void attack() {
 # Reasoning behind Implementation
 The implementation of the scheduled events was driven by several key factors:
 
+- Independent of time system: e.g. Can set hostile to attack every 1.5s instead of converting to ingame time.
 - Improve gameplay features: Introducing delays can add more depth to gameplay, e.g. playing animation to warn player before hostile shoots projectile.
 - Simplifies code: Similar functionality can be achieved by listening to time updates from `TimeService`. However this would involve keeping track of and incrementing multiple counters.
-- Precise Timing: Allows delays to be precisely configured based on input seconds.
-
+- Precise Timing: Allows delays to be precisely configured based on input seconds. e.g. shoot projectile 0.2s after attack animation.
 
 
 
