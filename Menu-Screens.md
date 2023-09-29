@@ -237,3 +237,57 @@ if (lose == true) {
 The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
 
 `ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
+
+# Win Screen
+
+The UI has been implemented in the same way as the menu screens so therefore it does not need to be covered
+
+## Lose Game Event
+
+In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+
+```Java
+lose = false;
+spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
+```
+
+When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+
+```Java
+if (lose == true) {
+      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
+ }
+```
+
+### How to call the lose event
+
+The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
+
+`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
+
+# End Credits Screen
+
+The UI has been implemented in the same way as the menu screens so therefore it does not need to be covered
+
+## Lose Game Event
+
+In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+
+```Java
+lose = false;
+spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
+```
+
+When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+
+```Java
+if (lose == true) {
+      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
+ }
+```
+
+### How to call the lose event
+
+The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
+
+`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
