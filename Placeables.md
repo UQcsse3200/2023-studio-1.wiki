@@ -9,7 +9,7 @@ ADD A UML DIAGRAM LIKE THE TOOL ONE OF WHAT BASEPLACEABLE HAS IN IT
 Each placeable below extends the BasePlaceable and provides unique features that allow for more interesting game mechanics and features that overall aide in enhancing the feel of the game.  
 
 ### Fence
-
+![fence-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/f.png)
 ### Gate
 
 ### Sprinkler
