@@ -9,8 +9,15 @@ ADD A UML DIAGRAM LIKE THE TOOL ONE OF WHAT BASEPLACEABLE HAS IN IT
 Each placeable below extends the BasePlaceable and provides unique features that allow for more interesting game mechanics and features that overall aide in enhancing the feel of the game.  
 
 ### Fence
-![fence-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/f.png)
+A fence is a placeable object which ground entities are unable to pass through. The player can place fences in any arrangement.
+
+![fence-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/fence.png)
+
 ### Gate
+A gate placeable has a similar function to fence however, the player is able to 'open' and 'close' the gate by pressing 'e'. When in the open state, ground entities can pass through. 
+
+![gate-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/gate.png)
+![gate-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/gate_open.png)
 
 ### Sprinkler
 
