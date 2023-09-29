@@ -259,7 +259,7 @@ if (lose == true) {
  }
 ```
 
-### How to call the lose event
+### How to call the win event
 
 The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
 
@@ -286,8 +286,8 @@ if (lose == true) {
  }
 ```
 
-### How to call the lose event
+### How to call the credits event
 
 The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
 
-`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
+`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("endCreditsScreen")`
