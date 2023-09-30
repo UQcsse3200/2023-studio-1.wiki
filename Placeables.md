@@ -24,7 +24,7 @@ A gate placeable has a similar function to fence however, the player is able to 
 ### Pump
 
 ### Chest
-The chest placeable object stores items outside of the player's inventory with a storage size of (TBD), and can be accessed using the interact key ('e'). The chest can be picked up again after being placed, as it is for all placeables but only when there are no items stored within. Players can acquire chests through completing quests.
+The chest placeable object stores items outside of the player's inventory with a storage size of (TBD), and can be accessed using the interact key 'e'. The chest can be picked up again after being placed, as it is for all placeables but only when there are no items stored within. Players can acquire chests through completing quests.
 
 ### Light  
 The Light placeable is used as a way to see in the dark and can be received by completing the quests (ENTER QUEST LINK HERE). The only trigger at night time (after WHAT TIME IS NIGHT TIME) and can be extremely helpful in making sure no (HOSTILE MOB HYPERLINK) are attacking your (PLANT HYPERLINK). 
