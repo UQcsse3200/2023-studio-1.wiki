@@ -18,7 +18,7 @@ To detect if an entity is on the screen this function was implemented in `Camera
   }
 ```
 
-In the 'EntityIndicator` class, the indicator will only be visible if `EntityOnScreen()` returns false
+In the `EntityIndicator` class, the indicator will only be visible if `EntityOnScreen()` returns false
 ```java
     public void update() {
         if (cameraComponent.entityOnScreen(entity)) {
