@@ -47,4 +47,8 @@ public void updateIndicator() {
     }
 ```
 
+It will convert the entities centre position to a 3D position and then project that on the camera component. This transforms the world coordinates of the entity into screen coordinates based on the cameras view. Next it will calculate the X and Y coordinates of the indicator by clamping the position to the screen. Note that `OFFSET` is the offset of the indicator from the edge of screen so it is not touching the very edge of the screen.
+
+This ensures that the position `entityPos.X - OFFSET` is within the specified range. If the position is less than `OFFSET` then it sets the indicator to `OFFSET`. If its greater than `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET` then it is set to `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET`. This makes sure that the indicator only moves along the edge of the screen,
+
 ### UML Diagram
