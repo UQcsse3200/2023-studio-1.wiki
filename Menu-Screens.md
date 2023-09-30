@@ -217,14 +217,14 @@ The UI has been implemented in the same way as the menu screens so therefore it 
 
 ## Lose Game Event
 
-In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+In the constructor for  "MainGameScreen", an listener is registered under the MissionManager entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
 
 ```Java
 lose = false;
-spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
+spaceGameArea.getMissionManager().getEvents().addListener("loseScreen", this::playLoseScreen);
 ```
 
-When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+When this event is triggered the function `playLoseScreen()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
 
 ```Java
 if (lose == true) {
@@ -236,58 +236,53 @@ if (lose == true) {
 
 The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
 
-`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
+```Java
+ServiceLocator.getGameArea().getMissionManager.getEvents().trigger("loseScreen")
+```
+
+### Custom losing screen text
+
+We are able to have custom losing messages by invoking the `setLoseReason()` function of the `LoseScreenDisplay` component. Below is an example showing its use for the default lose condition of loss of oxygen. 
+
+```Java
+LoseScreenDisplay.setLoseReason("oxygen");
+```
 
 # Win Screen
 
 The UI has been implemented in the same way as the menu screens so therefore it does not need to be covered
 
-## Lose Game Event
+## Win Game Event
 
-In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+In the constructor for  "MainGameScreen", an listener is registered under the MissionManager entity to call the win game screen. Initially a Boolean variable `win` is set to `false` as well.
 
 ```Java
-lose = false;
-spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
+win = false;
+spaceGameArea.getMissionManager().getEvents().addListener("winScreen", this::playWinScreen);
 ```
 
-When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+When this event is triggered the function `playWinScreen()` will be called. All this function does is set `win = true`. Render will be checking for `win = true` and when that event is triggered, render will switch the screen to `WINSCREEN`.
 
 ```Java
-if (lose == true) {
-      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
+if (win == true) {
+      game.setScreen(GdxGame.ScreenType.WINSCREEN);
  }
 ```
 
 ### How to call the win event
 
-The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
+The win screen can simply be activated by accessing the player handler and triggering the "winScreen" event.
 
-`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("loseScreen")`
+```Java
+ServiceLocator.getGameArea().getMissionManager.getEvents().trigger("winScreen")
+```
 
 # End Credits Screen
 
 The UI has been implemented in the same way as the menu screens so therefore it does not need to be covered
 
-## Lose Game Event
+## End Credits Event
 
-In the constructor for  "MainGameScreen", an listener is registered under the player entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
-
-```Java
-lose = false;
-spaceGameArea.getPlayer().getEvents().addListener("loseScreen", this::loseScreenStart);
-```
-
-When this event is triggered the function `loseScreenStart()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
-
-```Java
-if (lose == true) {
-      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
- }
-```
 
 ### How to call the credits event
 
-The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
-
-`ServiceLocator.getGameArea().getPlayer().getEvents().trigger("endCreditsScreen")`
