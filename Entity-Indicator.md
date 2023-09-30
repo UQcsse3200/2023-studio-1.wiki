@@ -30,4 +30,18 @@ In the 'EntityIndicator` class, the indicator will only be visible if `EntityOnS
     }
 ```
 
+If the entity is not on the screen, then the indicator will need to be updated to point in the position of the entity.
+```java
+public void updateIndicator() {
+        Vector2 entityPosition = entity.getCenterPosition();
+        Vector3 entityPos = new Vector3(entityPosition.x, entityPosition.y, 0);
+        cameraComponent.getCamera().project(entityPos);
+
+        indicatorPosX = MathUtils.clamp(entityPos.x - OFFSET, OFFSET, Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET);
+        indicatorPosY = MathUtils.clamp(entityPos.y - OFFSET, OFFSET, Gdx.graphics.getHeight() - indicator.getHeight() - OFFSET);
+
+        indicator.setPosition(indicatorPosX, indicatorPosY);
+    }
+``
+
 ### UML Diagram
