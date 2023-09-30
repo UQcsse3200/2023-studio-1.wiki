@@ -6,3 +6,18 @@ An indicator will be shown on the edge of the screen to direct the player in the
 
 ### UI Asset
 ![hostile_indicator](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/1da0894d-d21f-424c-a582-fab1fefe2b53)
+
+
+### Implementation 
+
+To detect if an entity is on the screen this function was implemented in `CameraComponent`. This checks if the entities centre position is within the view of the camera
+```java
+  public boolean entityOnScreen(Entity entity) {
+    Vector2 position = entity.getCenterPosition();
+    return camera.frustum.pointInFrustum(position.x, position.y, 0);
+  }
+```
+
+
+
+### UML Diagram
