@@ -37,11 +37,14 @@ public void updateIndicator() {
         Vector3 entityPos = new Vector3(entityPosition.x, entityPosition.y, 0);
         cameraComponent.getCamera().project(entityPos);
 
-        indicatorPosX = MathUtils.clamp(entityPos.x - OFFSET, OFFSET, Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET);
-        indicatorPosY = MathUtils.clamp(entityPos.y - OFFSET, OFFSET, Gdx.graphics.getHeight() - indicator.getHeight() - OFFSET);
+        indicatorPosX = MathUtils.clamp(entityPos.x - OFFSET, OFFSET, 
+                     Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET);
+
+        indicatorPosY = MathUtils.clamp(entityPos.y - OFFSET, OFFSET, 
+                     Gdx.graphics.getHeight() - indicator.getHeight() - OFFSET);
 
         indicator.setPosition(indicatorPosX, indicatorPosY);
     }
-``
+```
 
 ### UML Diagram
