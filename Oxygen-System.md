@@ -17,9 +17,12 @@ An interface of the primary methods for an oxygen-holding object, initially just
 A singleton class used to log and report on oxygen production and consumption on the planet. It does this by keeping track of every entity in the game through the `EntityService`'s array of entities, seeing how much they oxygen they contribute or consume, and summing those together as a 'delta'. Each hour of game time that passes, the planet oxygen amount increases or decreases by that delta.
 The oxygen production/consumption rates of entity types are stored in the `EntityType` enum class as integer value `oxygenValue`, with a positive value adding oxygen, and a negative value removing it.
 ### OxygenDisplay
-The display is done in a similar manner to the `GameTimeDisplay`, which creates an array of all possible combinations of labels that could be used and displays them depending on the oxygen percent. It also displays an outline of a progress bar, and scales the inside of it to match the oxygen percent. The oxygen level updates itself every hour that passes.
+The display is done in a similar manner to the `GameTimeDisplay`, which creates an array of all possible combinations of labels that could be used and displays them depending on the oxygen percent. It also displays an outline of a progress bar, and scales the inside of it to match the oxygen percent. The oxygen level updates itself every hour that passes.  Normally the bar is a light blue colour, but when it reaches 25% or less it becomes red. 
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/ccf6180a-ae99-4b0d-9d33-04d6454dc504)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/7aa311c5-5920-4140-94b9-ab6960ae9717)
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/319ed9fb-224b-4aa3-b16e-a0c3f8db1f06)
+
 
 
 ## UML Diagram
