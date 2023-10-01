@@ -13,7 +13,7 @@ A fence is a placeable object which ground entities are unable to pass through. 
 
 ![fence-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/fence.png)
 
-The fence sprites are licensed under a **Public Domain Licence** which means they are available for commercial and personal use. The sprites are sourced from https://opengameart.org/content/fantastic-fence-16x16 and were reworked to follow the colour palette (https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines).
+The fence sprites are licensed under a **Public Domain Licence** which means they are available for commercial and personal use. The sprites are sourced from https://opengameart.org/content/fantastic-fence-16x16 and were reworked to follow the colour palette [Art Guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines).
 
 ### Gate
 A gate placeable has a similar function to fence however, the player is able to 'open' and 'close' the gate by pressing 'e'. When in the open state, ground entities can pass through. 
@@ -21,7 +21,7 @@ A gate placeable has a similar function to fence however, the player is able to 
 ![gate-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/gate.png)
 ![gate-sprite](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/main/assets/wiki/placeables/fences/gate_open.png)
 
-The gate sprites were made independently but were inspired by the the Minecraft gate design. These were also designed in a way which conforms to the design guidelines https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines. 
+The gate sprites were made independently but were inspired by the the Minecraft gate design. These were also designed in a way which conforms to the design guidelines [Art Guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines). 
 
 ### Sprinkler
 
