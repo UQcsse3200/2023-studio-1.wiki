@@ -73,4 +73,4 @@ Effects
 
 ## UML Diagrams
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/weatherSystemUML.png">
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/weatherSystemUML.png">
