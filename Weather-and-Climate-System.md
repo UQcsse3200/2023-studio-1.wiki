@@ -75,4 +75,4 @@ Effects
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-![lightingSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/weatherSystemSystemUML.png)
+![weatherSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/weatherSystemUML.png)
