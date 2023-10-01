@@ -24,8 +24,16 @@ A gate placeable has a similar function to fence however, the player is able to 
 The gate sprites were made independently but were inspired by the the Minecraft gate design. These were also designed in a way which conforms to the design guidelines [Art Guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines). 
 
 ### Sprinkler
+A sprinkler automates the watering of crops. Sprinklers look and behave like a system of pipes, with each individual sprinkler watering 2 tiles in every directed excluding diagonals.
+For a sprinkler to be capable of watering crops, it must be powered.
+Pumps provide power to sprinklers, and sprinklers transfer that power to other connected sprinklers. The whole system behaves like an electrical circuit.
+**will add image soon**
 
 ### Pump
+A pumps sole purpose is to power sprinklers.
+Pumps placed next to sprinklers will connect to and power those sprinklers, which will then power any other connected sprinklers.
+The pump can be placed anywhere on the map (It does not need to be placed in water).
+**will add image soon**
 
 ### Chest
 The chest placeable object stores items outside of the player's inventory with a storage size of (TBD), and can be accessed using the interact key 'e'. The chest can be picked up again after being placed, as it is for all placeables but only when there are no items stored within. Players can acquire chests through completing quests.
