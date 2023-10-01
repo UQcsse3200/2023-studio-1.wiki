@@ -73,7 +73,7 @@ A `MultiReward` is constructed with a list of rewards (e.g., 2 `ItemReward`s and
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/missionSystemUML)
+![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/missionSystemUML.png)
 ![questsUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/questsUML.png)
 ![rewardsUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/rewardsUML.png)
 
