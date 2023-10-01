@@ -217,19 +217,18 @@ The UI has been implemented in the same way as the menu screens so therefore it 
 
 ## Lose Game Event
 
-In the constructor for  "MainGameScreen", an listener is registered under the MissionManager entity to call the lose game screen. Initially a Boolean variable `lose` is set to `false` as well.
+In the constructor for  "MainGameScreen", an listener is registered under the MissionManager entity to call the lose game screen. 
 
 ```Java
-lose = false;
-spaceGameArea.getMissionManager().getEvents().addListener("loseScreen", this::playLoseScreen);
+ServiceLocator.getMissionManager().getEvents().addListener("loseScreen", this::playLoseScreen);
 ```
 
-When this event is triggered the function `playLoseScreen()` will be called. All this function does is set `lose = true`. Render will be checking for `lose = true` and when that event is triggered, render will switch the screen to `LOSESCREEN`.
+When this event is triggered the function `playLoseScreen()` will be called. This function changes the screen to the `LOSESCREEN`
 
 ```Java
-if (lose == true) {
-      game.setScreen(GdxGame.ScreenType.LOSESCREEN);
- }
+public void playLoseScreen() {
+        game.setScreen(GdxGame.ScreenType.LOSESCREEN);
+}
 ```
 
 ### How to call the lose event
@@ -237,7 +236,7 @@ if (lose == true) {
 The lose screen can simply be activated by accessing the player handler and triggering the "loseScreen" event.
 
 ```Java
-ServiceLocator.getGameArea().getMissionManager.getEvents().trigger("loseScreen")
+ServiceLocator.getMissionManager().getEvents().trigger("loseScreen");
 ```
 
 ### Custom losing screen text
@@ -254,19 +253,17 @@ The UI has been implemented in the same way as the menu screens so therefore it 
 
 ## Win Game Event
 
-In the constructor for  "MainGameScreen", an listener is registered under the MissionManager entity to call the win game screen. Initially a Boolean variable `win` is set to `false` as well.
+In the constructor for "MainGameScreen", an listener is registered under the MissionManager entity to call the win game screen. 
 
 ```Java
-win = false;
-spaceGameArea.getMissionManager().getEvents().addListener("winScreen", this::playWinScreen);
+ServiceLocator.getMissionManager().getEvents().addListener("winScreen", this::playWinScreen);
 ```
 
-When this event is triggered the function `playWinScreen()` will be called. All this function does is set `win = true`. Render will be checking for `win = true` and when that event is triggered, render will switch the screen to `WINSCREEN`.
-
+When this event is triggered the function `playWinScreen()` will be called. This will switch the current screen to the `WINSCREEN`
 ```Java
-if (win == true) {
-      game.setScreen(GdxGame.ScreenType.WINSCREEN);
- }
+public void playWinScreen() {
+        game.setScreen(GdxGame.ScreenType.WINSCREEN);
+}
 ```
 
 ### How to call the win event
@@ -274,7 +271,7 @@ if (win == true) {
 The win screen can simply be activated by accessing the player handler and triggering the "winScreen" event.
 
 ```Java
-ServiceLocator.getGameArea().getMissionManager.getEvents().trigger("winScreen")
+ServiceLocator.getMissionManager.getEvents().trigger("winScreen")
 ```
 
 # End Credits Screen
