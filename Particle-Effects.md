@@ -1,44 +1,62 @@
-In order to make the game more realistic, the weather events are visible on the player's screen when they are occurring. This has been done by using Particle Effects. These effects remove the need for the current `WeatherEventDisplay` and make the UI significantly cleaner.
+# Particle Effects
 
-# ParticleService
+To enhance the gameplay of the game and to add “Juice” to it, a system that renders particle effects has been added. This system uses the particle effects system provided in the LibGdx framework (see [here](https://libgdx.com/wiki/graphics/2d/2d-particleeffects)); however, various components have wrapper and extended this functionality allowing to be implemented in our game. The addition of these effects alleviates the need for several ui components as game state information can be conveyed via visual effects instead.
 
-The `ParticleService` class renders the particle effects within the game which are triggered when a weather event begins. It acts as a comprehensive manager for all the particle effects in the game. This class includes the implementation of the enum `ParticleEffectType` and provides methods that allow for starting, rendering, and stopping effects based on their type or category, offering flexibility in how these visual effects are controlled during gameplay. Thus, this class ensures that particle effects are efficiently managed, with pooling mechanisms in place to optimize performance.
+## ParticleService
+
+In order to manage all of the games particle effects, the `ParticleService` class has been implemented.
+
+### Rendering
+
+The `ParticleService` keeps track of all of the particle effects that need to be rendered. These effects are rendered using the same `SpriteBatch` as the other rendered components. 
+
+### Pooling
+
+In order to optimise the rendering of particle effects, the LibGdx framework has implemented particle effect pooling. Without this pooling, a new particle effect object needs to be created, then garbage-collected during an effect’s lifecycle. Although this approach is a lot simpler, it adds more work for the garbage collector and leads to memory fragmentation as effects are taking in and out of memory. With pooling, a *pool* of effects are initially created, and instead of creating new effect objects, an effect is then retrieved from this pool. When the effect is no longer needed, the effect is then returned to this pool, without being garbage collected. With this approach, effects loaded into memory are reused. As a result of this, the `ParticleService` also stores all of the effect pools needed.
+
 
 ## ParticleEffectType
 
-The `ParticleEffectType` is an enum within the `ParticleService` class which defines the different types of particle effects in the game. Each type in this enum represents a particle effect that is associated with a category, its source path, and a minimum and maximum capacity of the number of particle effects. The type and the category have been specified in the `ParticleEffectWrapper`. The minimum and maximum capacities define the number of instances of the particle effect that the `ParticleEffectPool` should maintain. The `minCapacity` ensures that there's always a certain number of instances ready for use, while the `maxCapacity` ensures that the pool doesn't grow beyond a certain size, which could waste memory. Moreover, the enum provides a getter method (`getCategory()`) to access the category of the particle effect. This allows other parts of the game engine to retrieve this detail when needed.
+The `ParticleEffectType` is an enum within the `ParticleService` class which defines the different types of particle effects in the game. This enum has the following member variables:
+
+- `effectPath` - the path for the particle effect file that will be loaded by the `ResourceService`
+- `category` - category of the particle effect (eg: Weather event)
+- `minCapacity` - initial size of the pool for the particle effect
+- `maxCapacity` - maximum number of free objects stored in the pool
+
+This enum also providers various getter methods, allowing for it to interact with methods in the `ParticleService`.
 
 ## Member Variables
 
-- `queuedEffects`: An `ArrayList` containing all `ParticleEffectWrapper`s. These act as a container for the actual particle effects that are rendered. 
+- `queuedEffects`: An `ArrayList` containing instances of `ParticleEffectWrapper`. This stores all of the effects that are currently being rendered. 
 
-- `particleEffects`: A `HashMap` mapping each `ParticleEffectType` to its associated `ParticleEffect`. This particle effect is needed in the creation of the `ParticleEffectPool`. In order to ensure that the pool functions correctly, a reference to the particle effect needs to be maintained.
+- `particleEffects`: A `HashMap` mapping each `ParticleEffectType` to its associated `ParticleEffect`. This particle effect is needed in the creation of the `ParticleEffectPool`. In order to ensure that the pool functions correctly, a reference to the particle effect needs to be maintained ensuring that the garbage collector does not remove the effect from memory.
 
 - `particleEffectPool`: A `HashMap` containing `ParticleEffectPool`s for each particle effect type. These are used to organise and reuse particle effects in an effective manner.
 
 
-## Methods
+## Methods:
 
 - Constructor
+The constructor initialises the data structures outlined before and loads all the `ParticleEffect`s using the `AssetManager`. As these particle effects assets are needed during the creation of the pools, the constructor blocks until they are loaded in. After this, `ParticleEffect` and `ParticleEffectPool` instances are created.
 
-The constructor initialises the data structures outlined before and loads all the `ParticleEffect`s. It uses `AssetManager` which provides an efficient way to load particle effects. All teams are encouraged to use the same. Moreover, it appends elements to the lists maintaining particle effects and particle effect pools.
+- `render()`
+The `render` method is responsible for updating and displaying all active particle effects on the screen. This is accomplished by first determining the player's current vector position. Then, the method goes through each `ParticleEffectWrapper` in the `queuedEffects` list and positions the `PooledEffect` accordingly. When a particle effect is complete, the render method ensures that it is reset and available for potential future use. This method is called in the main render loop after all other sprites are rendered, but before lighting. Additionally, the same `SpriteBatch` is used.
 
-- render
+- `startEffect()`
+The startEffect method is used to start a particle effect. It takes a `ParticleEffectType` enum and creates a `ParticleEffectWrapper`, putting this in the effect queue to be rendered.. The effect is then scaled and started.
 
-The `render` method is responsible for displaying all active particle effects on the screen. This is accomplished by first determining the player's current vector position. Then, the method goes through each `ParticleEffectWrapper` in the `queuedEffects` list and positions the `PooledEffect` accordingly. When a particle effect is complete, the render method ensures that it is reset and available for potential future use.
+- `stopEffect()`
+The `stopEffect` method is called when a particle effect is complete and needs to be stopped. It takes a `ParticleEffectType` enum as its parameter. This method frees all of the `PooledEffect` instances, giving them back to the pool. It then removes the effect from list of effects that are queued, ensuring that it is not called upon in the `render()` method.
 
-- startEffect
 
-The startEffect method is used to start a particle effect. It takes a `ParticleEffectType` as its parameter and retrieves an instance from its associated pool and wraps it in a `ParticleEffectWrapper`. Afterwards, the effect is added to the `queuedEffects` list, indicating that it is ready for rendering. The effect is then scaled and started.
+- `stopEffectCategory()`
+This method is similar to the `stopEffect()` method but instead it stops all of the effects in a certain particle effect category.
 
-- stopEffect
 
-The `stopEffect` method is called when a particle effect is complete and needs to be stopped. It takes a `ParticleEffectType` as its parameter. This method uses a predicate to get the corresponding particle effect wrapper and then filters the `queuedEffects` list based on this. The effects associated with them are released are then removed from the `queuedEffects` list.
 
-- stopEffectCategory
-
-The `stopEffectCategory` method allows us to stop all particle effects pertaining to a certain category. Its behaviour is similar to that of the `stopEffect` method, with one important difference: the filtering process is based on the effect's category rather than its type. The method releases particle effects and removes them from the `queuedEffects` list.
 
 # ParticleEffectWrapper
 
-The `ParticleEffectWrapper` class acts as a container or a wrapper around the actual particle effect, which in this context is represented by the `PooledEffect` class from the LibGDX framework. Similar to the `RenderService` class, this class is responsible for managing the current active particle effects, and rendering them in an efficient way in the game's render loop. It also specifies additional data about the particle effect such as `category` and `type`. The category represents the broad classification of the particle effect. For instance, The category for `WeatherEvent` is represented by a String “WEATHER_EVENT” and the type is its implementation i.e. “ACID_RAIN”. This implementation will be useful when more particle effects are added to the game. Moreover, the class also provides getter methods to access the `PooledEffect`, category, and type. This allows other parts of the game engine to retrieve and utilize these details as needed.
+In order to effectively manage the particle effects that need to be rendered in the game, they must have game-related identifiers. As the `PooledEffect` class doesn’t have this, the `ParticleEffectWrapper` class was created. This class adds `type` and `category` metadata to the `PooledEffect` allowing the `ParticleService` to easily control these effects in the `startEffect()` and `stopEffect()` methods. The category represents the broad classification of the particle effect. For instance, The category for `WeatherEvent` is represented by a String “WEATHER_EVENT” and the type is its implementation i.e. “ACID_RAIN”.
+
