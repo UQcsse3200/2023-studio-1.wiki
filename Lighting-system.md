@@ -95,6 +95,8 @@ The order of rendering here is quite simple, as is as follows:
 
 When creating new visual components, you need to determine whether or not they will be drawn before or after the lights are drawn and hence decide whether they should be part of the game stage or not.
 
-## UML Diagrams
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/lightingSystemUML.png">
+# UML Diagram
+Below is a UML overview of the core classes in the system (ignoring specific implementations).
+
+![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/lightingSystemUML.png)
