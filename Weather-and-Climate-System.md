@@ -55,6 +55,15 @@ A `WeatherEvent` is an abstract class representing any form of weather event bey
 There are also a number of getter methods to access the priority, the temperature and humidity modifiers, and the severity.
 
 ## Visuals
+
+### Acid Shower
+
+Using the [particle system](../Particle-Effects), a rain effect is added to the screen. 
+
+### Solar Surge
+
+TODO
+
 Effects
 - UI renderer will listen to `weatherUpdate` event, then when they get the effect from the `ClimateController` then pass to renderer. 
 
