@@ -27,12 +27,14 @@ The gate sprites were made independently but were inspired by the the Minecraft 
 A sprinkler automates the watering of crops. Sprinklers look and behave like a system of pipes, with each individual sprinkler watering 2 tiles in every directed excluding diagonals.
 For a sprinkler to be capable of watering crops, it must be powered.
 Pumps provide power to sprinklers, and sprinklers transfer that power to other connected sprinklers. The whole system behaves like an electrical circuit.
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/09e19194-c827-4d68-a840-532d09bc89d7)
 
 ### Pump
 A pumps sole purpose is to power sprinklers.
 Pumps placed next to sprinklers will connect to and power those sprinklers, which will then power any other connected sprinklers.
 The pump can be placed anywhere on the map (It does not need to be placed in water).
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/e2cd37db-e2ab-4eb5-9aa0-1b2768964e5b)
 
 ### Chest
