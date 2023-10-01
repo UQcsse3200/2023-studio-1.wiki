@@ -99,4 +99,4 @@ When creating new visual components, you need to determine whether or not they w
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/lightingSystemUML.png)
+![lightingSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/lightingSystemUML.png)
