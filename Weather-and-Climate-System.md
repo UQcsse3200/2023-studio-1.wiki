@@ -71,6 +71,8 @@ Effects
 - Solar flare - will increase the temperature of the world drastically
 - Raining - humidity increase - rain can also have a severity which will determine the relative humidity increase.
 
-## UML Diagrams
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/weatherSystemUML.png">
+# UML Diagram
+Below is a UML overview of the core classes in the system (ignoring specific implementations).
+
+![lightingSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/weatherSystemSystemUML.png)
