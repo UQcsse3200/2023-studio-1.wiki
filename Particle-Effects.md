@@ -57,7 +57,8 @@ This method is similar to the `stopEffect()` method but instead it stops all of 
 
 In order to effectively manage the particle effects that need to be rendered in the game, they must have game-related identifiers. As the `PooledEffect` class doesn’t have this, the `ParticleEffectWrapper` class was created. This class adds `type` and `category` metadata to the `PooledEffect` allowing the `ParticleService` to easily control these effects in the `startEffect()` and `stopEffect()` methods. The category represents the broad classification of the particle effect. For instance, The category for `WeatherEvent` is represented by a String “WEATHER_EVENT” and the type is its implementation i.e. “ACID_RAIN”.
 
-## UML Diagrams
+# UML Diagram
+Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/particleSystemUML.png">
+![particleSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/particleSystemUML.png)
 
