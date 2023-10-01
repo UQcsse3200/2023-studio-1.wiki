@@ -280,6 +280,33 @@ The UI has been implemented in the same way as the menu screens so therefore it 
 
 ## End Credits Event
 
+In the constructor for "MainMenuActions", an listener is registered under the entity to call the `onCredits` function. 
+
+```Java
+entity.getEvents().addListener("credits", this::onCredits);
+```
+
+When this event is triggered the function `onCredits()` will be called. This will switch the current screen to the `ENDCREDITS`
+
+```Java
+private void onCredits() {
+    logger.info("Play Credits");
+    game.setScreen(GdxGame.ScreenType.ENDCREDITS);
+}
+```
 
 ### How to call the credits event
 
+The win screen can simply be activated by accessing the player handler and triggering the "credits" event.  Currently this is invoked using the end credits button in the "MainMenuDisplay" as shown below 
+
+```Java
+creditsBtn.addListener(
+                new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent changeEvent, Actor actor) {
+
+                        logger.debug("Credits button clicked");
+                        entity.getEvents().trigger("credits");
+                    }
+});
+```
