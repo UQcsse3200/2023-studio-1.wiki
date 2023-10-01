@@ -94,3 +94,7 @@ The order of rendering here is quite simple, as is as follows:
 3. The game UI is then rendered as it is part of the stage. 
 
 When creating new visual components, you need to determine whether or not they will be drawn before or after the lights are drawn and hence decide whether they should be part of the game stage or not.
+
+## UML Diagrams
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/lightingSystemUML.png">
