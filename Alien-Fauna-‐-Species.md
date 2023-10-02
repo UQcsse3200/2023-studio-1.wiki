@@ -16,7 +16,7 @@ A martian-green colour palette was chosen to emphasise the alien planet theme.
 
 
 **Favourite Food**:
-[Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
+[Ear of Cosmic Cob](Plant-Properties-and-Types#cosmiccob)
 
 
 ### Astrocluck
@@ -37,7 +37,7 @@ Bright colours were chosen for the chicken as to make it easy to see when it is 
 
 
 **Favourite Food**:
-[Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
+[Hammer Flower](Plant-Properties-and-Types#hammerplant)
 
 
 ### Astrolotl
@@ -55,4 +55,4 @@ The purple sprite variant was chosen as to match the player character and make i
 * Is tameable
 
 **Favourite Food**:
-[Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
+[Nightshade Berry](Plant-Properties-and-Types#deadlynightshade)
