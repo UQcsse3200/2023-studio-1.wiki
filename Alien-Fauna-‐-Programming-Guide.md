@@ -1,4 +1,4 @@
-## Introduction 
+# Introduction 
 
 This wiki page will be a handbook on how animals/entities can be created into the game. 
 
