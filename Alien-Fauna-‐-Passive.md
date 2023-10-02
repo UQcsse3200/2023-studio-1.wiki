@@ -1,4 +1,4 @@
-## Animal Species
+## Passive Species
 ### Galactic Grazer
 The Galactic Grazer is the most common animal species found on the planet. 
 
