@@ -12,7 +12,7 @@ Sourced from: https://brewpanda.itch.io/flying-slime
 
 **Characteristics**
 * Consumes oxygen
-* Shoots projectiles at player
+* Shoots projectiles at player if player gets too close
 
 ### Dragonfly
 Attacking both the player and their plants, the dragonfly can be a pesky opponent.
