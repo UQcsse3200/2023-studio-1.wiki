@@ -5,7 +5,14 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 **Taming and feeding integration**
 
 1. Identify a passive, tameable animal's favourite food using the [animal wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/). This example will proceed with the Ear of Cosmic Cob item for taming a cow.
+
+![Screenshot 2023-10-03 at 12 38 33 am](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/972d7d4b-8680-4351-a4e5-8abe66b73423)
+
 2. Locate a cow
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/b9661eb2-f5fd-47db-a864-3fd319e83370)
+
+
 3. Feed as many Ear of Cosmic Cobs to the cow until a green circle appears around the cow. This indicates that the cow has been tamed.
 
 ## How to feed an animal for item drops
