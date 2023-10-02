@@ -3,16 +3,20 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 
 # How to tame an animal
 **Taming and feeding integration**
-* 
+
+1. Identify a passive, tameable animal's favourite food using the [wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/) 
 
 ## How to feed an animal for item drops
 **Taming and item drop integration**
+
 * 
 
 ## How to kill an animal for item drops
 **Combat/Weapons and item drop integration**
+
 * 
 
 ## Observing spawning
 **Spawning and time system integration**
+
 * 
