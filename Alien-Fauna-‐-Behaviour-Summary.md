@@ -37,13 +37,13 @@ Some things that can be dropped by tamed animals:
 
 
 ## Hostile Fauna Behaviours
-Each hostile can hinder the player in a different way. 
+Each hostile can hinder the player in a different way, either by directly attacking them, reducing the oxygen level of the planet, or by destroying the player's plants.
 
 ### Attacking the player
-Watch out! Hostiles can damage the player; keep a keen eye on your health.
+Watch out! Hostiles can damage the player; keep a keen eye on your health. Once damaged, you must eat to replenish your health - beef and chicken are a good source of protein.
 
 ### Consuming oxygen
-Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work.
+Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work. Keep an eye on the oxygen bar to see the change in the planet's oxygen level. An exclamation mark will appear when an oxygen eater is consuming oxygen.
 
 ### Destroying plants
-Hostiles can destroy your plants, hindering your ability to maintain the farm. 
+Hostiles can destroy your plants, hindering your ability to maintain the farm. An exclamation mark will appear when a dragon fly is destroying your plants.
