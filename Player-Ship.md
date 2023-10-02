@@ -43,6 +43,7 @@ Note: any existing unlocks on the ship (e.g. time skip or light) will _not_ be r
 
 # Ship Design
 The most important considerations when designing the ship were to make it clear the connection with both the player and Earth. As such, the ship is the same colour and has the same symbol as the player's helmet. Purple accent colours were also used to make a connection with the player. The colours yellow, blue and green (as well as symbols of the sun, rain and grass) were used to imply the ship is from Earth.
+
 ![ship_0](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/96395293-6338-460a-8147-b1c0cc2cc618)
 ![ship_1](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/09c3e576-5bfd-4b84-ad5c-4fe701d6dcf4)
 ![ship_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/8a53ab6f-fcb8-4ea1-a91b-157a6cd0f748)
