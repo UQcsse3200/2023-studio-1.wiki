@@ -13,7 +13,7 @@ Projectiles main functionality is provided in `ProjectileComponent`. This compon
 # Usage
 To code below outlines how to add an oxygen eater projectile.
 
-Add projectile in ProjectileFactory with necessary components and setters. This projectile will speed of 4, is destroyed on impact, and has a constant velocity.
+Add projectile in ProjectileFactory with necessary components and setters. This projectile will have a speed of 4, is destroyed on impact, and has a constant velocity.
 
 ```
     public static Entity createOxygenEaterProjectile() {
