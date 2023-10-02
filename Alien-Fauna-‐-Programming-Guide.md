@@ -1,11 +1,14 @@
 # Introduction 
 
-This wiki page will be a handbook on how animals/entities can be created into the game.
+This wiki page outlines implementation and usage of alien fauna in the game.
 
 ## Animals
 ## AI Behaviour (Movement stuff)
 ## Taming
+Passive animals are tamed. [TameableComponent](
 ## Animations
+Fo
+
 ## Attack Patterns
 Hostile combat (including melee attacks and projectiles) are implemented using attack patterns. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
 
@@ -35,7 +38,7 @@ After creating the base animal, further components are added to each animal depe
 
 
 ## Animations
-[Alien Fauna ‐ Animations](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations)
+
 
 
 
