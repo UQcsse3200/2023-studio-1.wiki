@@ -37,7 +37,7 @@ A pumps sole purpose is to power sprinklers.
 Pumps placed next to sprinklers will connect to and power those sprinklers, which will then power any other connected sprinklers.
 The pump can be placed anywhere on the map (It does not need to be placed in water).
 
-![gh_sprink](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/101b0b4a-bf6f-49ea-ad71-db91096f591c)
+![gh_on2](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/b4a80834-e73d-43e3-b12a-74ac8b824522)
 
 The pump sprite was made by Cohen (@cmp6, Team 1)
 
