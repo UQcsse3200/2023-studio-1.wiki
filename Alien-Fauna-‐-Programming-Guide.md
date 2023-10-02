@@ -3,13 +3,13 @@
 This wiki page outlines implementation and usage of alien fauna in the game.
 
 ## Adding Animals
-New animals can be added in the NPCFactory. See [Adding Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-Implementation-%E2%80%90-Adding-Animals)
+New animals can be added in the NPCFactory. See [Adding Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-Implementation-%E2%80%90-Adding-Animals).
 
 ## AI Behaviour (Movement stuff)
 An animal's movement behaviour is dictated by adding tasks to the [AITaskComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/AI). 
 
 ## Taming
-Taming passive animals are implemented in `TamableComponent`. See [Taming Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Taming-Animals)
+Taming passive animals are implemented in `TamableComponent`. See [Taming Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Taming-Animals).
 
 ## Animations
 Animal animations are implemented using the [AnimationRenderComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Animations) and are handled using the [AnimalAnimationController](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations)
@@ -18,7 +18,7 @@ Animal animations are implemented using the [AnimationRenderComponent](https://g
 Hostile combat (including melee attacks and projectiles) are implemented using AttackPatternComponent. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
 
 ## Projectiles
-Hostile animal projectiles are implemented using [Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
+Hostile animal projectiles are implemented using [Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns).
 
 ## Indicator
 Indicators appear on the screen to notify the player that there are hostiles in the area that they must defeat. [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
