@@ -45,7 +45,7 @@ The pump sprite was made by Cohen (@cmp6, Team 1)
 The chest placeable object stores items outside of the player's inventory with a storage size of (TBD), and can be accessed using the interact key 'e'. The chest can be picked up again after being placed, as it is for all placeables but only when there are no items stored within. Players can acquire chests through completing quests.
 
 ### Light  
-The Light placeable is used as a way to see in the dark and can be received by completing the quests (ENTER QUEST LINK HERE). The only trigger at night time (after WHAT TIME IS NIGHT TIME) and can be extremely helpful in making sure no (HOSTILE MOB HYPERLINK) are attacking your (PLANT HYPERLINK). 
+The Light placeable is used as a way to see in the dark and can be received by completing the quests. The only trigger at night time 8pm and can be extremely helpful in making sure no [hostiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Hostile-Animals) are attacking your [plants](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types#plant-types). 
 
 The original light sprite was created by Jackson (Team 1):
 
