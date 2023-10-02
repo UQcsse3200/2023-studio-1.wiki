@@ -7,7 +7,7 @@ This wiki page will be a handbook on how animals/entities can be created into th
 ## Taming
 ## Animations
 ## Attack Patterns
-Hostile combat (including melee attacks and projectiles) are implemented using attack patterns. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns).
+Hostile combat (including melee attacks and projectiles) are implemented using attack patterns. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
 
 ## Projectiles
 Hostiles shoot projectiles at the player. [Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
