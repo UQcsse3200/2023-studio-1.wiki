@@ -14,7 +14,7 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 
 3. Feed as many Ear of Cosmic Cobs to the cow until a green circle appears around the cow. This indicates that the cow has been tamed.
 
-
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/de04aa61-5e88-4f25-a7e4-6d3d0a102a4c)
 
 ## How to feed an animal for item drops
 **Taming and item drop integration**
