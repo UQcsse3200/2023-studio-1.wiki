@@ -3,7 +3,7 @@ To make combat in the game more interesting, projectiles were added, in which ho
 Projectiles main functionality is provided in `ProjectileComponent`. This component handles disposing projectile after x seconds, settting speed of projectile, moving projectile in target direction, and impact behaviour.
 
 # Functionality
-- Set time until projectile expired in constructor
+- Set time (seconds) until projectile expired in constructor 
 - `setTargetDirection` start projectile movement towards given target
 - `setConstantVelocity` set if projectile has constant velocity-
 - `setSpeed` set speed of projectile
