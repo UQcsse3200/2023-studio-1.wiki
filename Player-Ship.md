@@ -64,3 +64,6 @@ The majority of individual components have unit tests created to test their full
 Save & load integration testing was done by manually modifying the `saveFile.json` file, then loading the game and checking the expected state was present. 
 
 Further integration testing has been conducted manually by spawning items or tiles in using the debug terminal, then checking the expected functionality works. Written integeration tests will be made in sprint 4.
+
+# Ship UML
+![ship_uml](https://github.com/UQcsse3200/2023-studio-1/blob/bb01db6eb73e7e40f92cf002c070f9aa0d231f17/assets/wiki/uml/shipUML.png)
