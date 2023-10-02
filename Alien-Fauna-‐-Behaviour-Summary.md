@@ -46,4 +46,4 @@ Watch out! Hostiles can damage the player; keep a keen eye on your health. Once 
 Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work. Keep an eye on the oxygen bar to see the change in the planet's oxygen level. An exclamation mark will appear when an oxygen eater is consuming oxygen.
 
 ### Destroying plants
-Hostiles can destroy your plants, hindering your ability to maintain the farm. An exclamation mark will appear when a dragon fly is destroying your plants.
+Hostiles can destroy your plants, hindering your ability to maintain the farm. The dragonfly is an entity that actively seeks out plants to feast on! An exclamation mark will appear when a dragonfly is destroying your plants.
