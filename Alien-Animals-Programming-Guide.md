@@ -1,6 +1,8 @@
-{This page is under construction for Programming guide on how the animal code works in the game }. -- This will cover the animals. 
-
 ## Introduction 
+
+This wiki page will go over how the animations and how we can create the animals/ entities into the game. 
+
+
 
 
  
