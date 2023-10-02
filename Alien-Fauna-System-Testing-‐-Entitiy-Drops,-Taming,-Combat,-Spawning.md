@@ -27,8 +27,16 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 **Combat/Weapons and item drop integration**
 
 1. Select the gun/sword item in the inventory and locate a cow or chicken (they drop food on death)
-2. If you're using a sword, position the player right next to the animal. If you're using a gun, aim at the animal. 
-3. Left click to use the weapon.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/c75e2fe9-142a-4cd6-a154-8f8dc414b165)
+
+2. If you're using a sword, position the player right next to the animal. If you're using a gun, aim at the animal. Left click to use the weapon.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/418ae439-0bf3-4482-9b2f-c63bfb577e9a)
+
+3. Beef or chicken will be dropped.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/185f513f-f48b-44eb-8488-a09b1d24b992)
 
 
 ## Observing spawning
