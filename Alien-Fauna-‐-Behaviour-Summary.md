@@ -1,8 +1,9 @@
+#Passive Fauna
 Animals were added to the game to flesh out the farming theme and add an extra layer of complexity to achieving the win condition e.g., taming, killing animals to get resources to further oxygenate the planet. Animals are NPCs which do not attack the player and exhibit different behaviours. Animals can produce resources and do work for the player while they're alive and will drop resources on death.
 
 From an implementation perspective, most of the animals have very similar code, so if you want to see how to implement and spawn your own animals into the game look at the NPCFactory, AnimalAnimationController and ForestGameArea classes and the /source/core/assets/images/animals directory. Just follow what has been done for existing animals and you should be good.
 
-## Behaviours
+## Passive Fauna Behaviours
 To add novelty and mimic natural wild animal behaviours, animals in the game exhibit different types of behaviours and switch states depending on the situation. Behaviours are implemented as tasks that can be added to the AITaskComponent. Details on how to use this to implement your own behaviours can be found [here](AI). The behaviours are listed below in order of **increasing** priority (i.e., Interested is higher than Wandering).
 
 ### Wandering
@@ -38,3 +39,19 @@ Example of tamed indicator:
 Some things that can be dropped by tamed animals: 
 * Eggs
 * Poop (fertiliser)
+
+
+#Hostile Fauna
+Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. They provide a layer of complexity to the gameplay by actively working against the player's goals. The introduction of hostiles also justifies the inclusion of weapons which adds an additional level of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. 
+
+## Hostile Fauna Behaviours
+Each hostile can hinder the player in a different way. 
+
+### Attacking the player
+Watch out! Hostiles can damage the player; keep a keen eye on your health.
+
+### Consuming oxygen
+Hostiles can reduce the oxygen level of the planet, undoing your plants' hard work.
+
+### Destroying plants
+Hostiles can destroy your plants, hindering your ability to maintain the farm. 
