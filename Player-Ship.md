@@ -53,3 +53,4 @@ The most important considerations when designing the ship were to make it clear 
 ![ship](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/c94ab195-5d10-4a65-aa64-e2595e6f249a)
 ![ship_debris](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3434e601-ed5c-4a1f-87c0-e936db624d94)
 ![ship_part](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/e1709538-e0ce-420a-9958-57c792442b78)
+This Creative Commons Zero resource https://foozlecc.itch.io/void-fleet-pack-1 by Baldur was used in the creation of ship assets.
