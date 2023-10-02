@@ -11,7 +11,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Map System
   * [GameMap class](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-class)
     * [GameMap Test Plan (to update)](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-Test-Plan)
-    * [How to create test instances of GameMap class](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-Test-Instances)
+    * [How to create test instances of GameMap class for JUnit testing](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-Test-Instances)
   * [TerrainTile class](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class)
     * [Terrain Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Terrain-Movement-Modifiers)
   * [Loading the Map](https://github.com/UQcsse3200/2023-studio-1/wiki/Loading-the-Map)
