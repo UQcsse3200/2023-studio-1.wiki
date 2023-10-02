@@ -71,3 +71,37 @@ Purpose:
 
 Usage:
 - Press the action key next to the ready plant and it will be chopped and ready for collection
+
+## Sword
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+Purpose:
+- Used by the player to attack NPC Entities that are located within range of the player
+
+Usage:
+- Press the action key with the mouse aiming towards the NPC and the NPC will lose health
+
+## Gun
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+<img src="" width="100" />
+
+Purpose:
+- Used by the player to attack NPC Entities from a distance
+
+Usage:
+- Press the action key with the mouse aiming towards the NPC and a bullet entity will be spawned and travel in that direction
