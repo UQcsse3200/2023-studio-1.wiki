@@ -1,1 +1,1 @@
-s
+Some methods have been introduced to help create test GameMap instances for use in JUnit testing (to get that sweet code coverage easily). An additional method has also been included to load an alternate map into the SpaceGameArea class while player testing.
