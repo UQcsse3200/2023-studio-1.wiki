@@ -6,7 +6,7 @@ This wiki page outlines implementation and usage of alien fauna in the game.
 New animals can be added in the NPCFactory. See [Adding Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-Implementation-%E2%80%90-Adding-Animals)
 
 ## AI Behaviour (Movement stuff)
-An animal's movement behaviour is dictated by adding tasks to the AITask Component. 
+An animal's movement behaviour is dictated by adding tasks to the [AITaskComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/AI). 
 
 ## Taming
 Taming passive animals are implemented in [TameableComponent](
