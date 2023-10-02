@@ -14,6 +14,9 @@ This wiki page will be a handbook on how animals/entities can be created into th
 To implement Hostile Attack Patterns
 [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
 
+## Projectile
+[Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
+
 ## Adding interactions with animals and other non-tile entities
 Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
 
