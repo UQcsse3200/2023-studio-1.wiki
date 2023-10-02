@@ -37,7 +37,7 @@ Some things that can be dropped by tamed animals:
 
 
 ## Hostile Fauna Behaviours
-Each hostile can hinder the player in a different way, either by directly attacking them, reducing the oxygen level of the planet, or by destroying the player's plants.
+Hostiles were included in the game to add opposition and therefore make success within the game more rewarding. To add depth and realism to the hostile fauna, these hostiles exhibit various behaviors and adapt to different situations.  Each hostile can hinder the player in a different way, either by directly attacking them, reducing the oxygen level of the planet, or by destroying the player's plants. Hostiles can respond to the player, some run away when you approach and others choose to fight. 
 
 ### Attacking the player
 Watch out! Hostiles can damage the player; keep a keen eye on your health. Once damaged, you must eat to replenish your health - beef and chicken are a good source of protein.
