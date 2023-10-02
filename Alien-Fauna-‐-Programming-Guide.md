@@ -9,7 +9,7 @@ New animals can be added in the NPCFactory. See [Adding Animals](https://github.
 An animal's movement behaviour is dictated by adding tasks to the [AITaskComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/AI). 
 
 ## Taming
-Taming passive animals are implemented in [TameableComponent](
+Taming passive animals are implemented in `TamableComponent`. See [Taming Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Taming-Animals)
 
 ## Animations
 Animal animations are implemented using the [AnimationRenderComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Animations) and are handled using the [AnimalAnimationController](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations)
