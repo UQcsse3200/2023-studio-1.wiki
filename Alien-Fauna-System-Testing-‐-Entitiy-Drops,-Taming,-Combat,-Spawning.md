@@ -35,7 +35,7 @@ This is a guide to system testing for taming, item dropping, spawning and combat
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/418ae439-0bf3-4482-9b2f-c63bfb577e9a)
 
-3. Beef or chicken will be dropped.
+3. The death drop item will be dropped and the entity will be disposed of.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/185f513f-f48b-44eb-8488-a09b1d24b992)
 
