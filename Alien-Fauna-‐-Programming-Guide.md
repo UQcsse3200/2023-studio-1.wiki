@@ -93,6 +93,9 @@ This ensures that the position `entityPos.X - OFFSET` is within the specified ra
 
 ![ProjectileComponent](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/dc6e3e6f-256c-4b78-90b7-a52349062d2e)
 
+## Adding interactions with animals and other non-tile entities
+Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
+
 
 
  
