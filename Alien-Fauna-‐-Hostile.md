@@ -8,14 +8,14 @@ The Oxygen Eater lives up to its name, making it critical to kill as soon as pos
 <img width="153" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/84a34327-2f80-4cb3-967f-b5a86cbaaf05">
 Sourced from: https://brewpanda.itch.io/flying-slime
 
-#### Characteristics
+**Characteristics**
 * Consumes oxygen
 
 ### Dragonfly
 <img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
 Sourced from: https://elthen.itch.io/2d-pixel-art-dragonfly-sprites
 
-#### Characteristics
+**Characteristics**
 * Attack plants
 * Will attack the player with projectiles if it gets too close
 
@@ -23,5 +23,5 @@ Sourced from: https://elthen.itch.io/2d-pixel-art-dragonfly-sprites
 <img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
 Sourced from: https://im-dagon.itch.io/bat-animations-pixel-art-2d-free 
 
-#### Characteristics
+**Characteristics**
 * Attacks the player with a melee attack
