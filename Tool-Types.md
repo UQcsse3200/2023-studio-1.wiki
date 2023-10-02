@@ -73,8 +73,7 @@ Usage:
 - Press the action key next to the ready plant and it will be chopped and ready for collection
 
 ## Sword
-<img src="" width="100" />
-![tool_sword](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/7ad74cc0-7d6a-4b60-8099-b25ed847a17c)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/b31b87dc-6d21-4831-abb9-9ea660f682d5" width="100" />
 
 <img src="" width="100" />
 
