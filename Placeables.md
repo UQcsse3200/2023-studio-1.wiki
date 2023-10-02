@@ -28,7 +28,8 @@ A sprinkler automates the watering of crops. Sprinklers look and behave like a s
 For a sprinkler to be capable of watering crops, it must be powered.
 Pumps provide power to sprinklers, and sprinklers transfer that power to other connected sprinklers. The whole system behaves like an electrical circuit.
 
-![gh_sprink_off](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/97cfc294-a800-464d-9201-0530fc0bada9)
+![gh_off2](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/c4f96b8d-dcf1-404f-b92a-756967d52dd7)
+
 The sprinkler sprites were made by Cohen (@cmp6, Team 1)
 
 ### Pump
@@ -37,6 +38,7 @@ Pumps placed next to sprinklers will connect to and power those sprinklers, whic
 The pump can be placed anywhere on the map (It does not need to be placed in water).
 
 ![gh_sprink](https://github.com/UQcsse3200/2023-studio-1/assets/93989941/101b0b4a-bf6f-49ea-ad71-db91096f591c)
+
 The pump sprite was made by Cohen (@cmp6, Team 1)
 
 ### Chest
