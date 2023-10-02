@@ -27,4 +27,4 @@ Here is the `animateRun` method.
 A prefix (in this case RUN_PREFIX) is defined here as is the case cross all animation methods.`direction` is a variable that is set according to the direction the animal is moving and will update as needed. This design pattern was chosen as it reduces duplication (no need for left and right variation of method) and is simple to understand and replicate.
 
 # Hostiles
-Hostile animals use `HostileAnimationController` instead. It inherits from `AnimalAnimationController` but also requires an attack animation. Triggering the animation using `entity.getEvents().trigger("attackStart") will override the existing animation. Once the attack animation is finished, it will play the current movement animation (idle, walk, run).
+Hostile animals use `HostileAnimationController` instead. It inherits from `AnimalAnimationController` but also requires an attack animation. Triggering the animation using `entity.getEvents().trigger("attackStart")` will override the existing animation. Once the attack animation is finished, it will play the current movement animation (idle, walk, run).
