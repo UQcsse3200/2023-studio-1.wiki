@@ -31,7 +31,7 @@ Bright colours were chosen for the chicken as to make it easy to see when it is 
 
 **Characteristics**
 * Wanders
-* Is tameable. Once tamed, will lay eggs twice as many eggs and will drop golden eggs once fed.
+* Is tameable. Once tamed, will lay twice as many eggs and will drop golden eggs once fed.
 * Drops chicken on death
 * Runs away from player
 * Lays eggs when tamed
