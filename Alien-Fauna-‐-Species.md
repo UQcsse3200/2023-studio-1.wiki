@@ -10,7 +10,8 @@ A martian-green colour palette was chosen to emphasise the alien planet theme.
 
 **Characteristics**
 * Wanders
-* Is tameable
+* Is tameable. Once tamed, will drop twice as much fertiliser and will drop milk once fed.
+* Drops beef on death
 * Drops fertiliser once tamed
 <img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/a139d2a2-dcc9-4618-8f8f-93e0b4a4fd1f">
 
@@ -30,7 +31,8 @@ Bright colours were chosen for the chicken as to make it easy to see when it is 
 
 **Characteristics**
 * Wanders
-* Is tameable
+* Is tameable. Once tamed, will lay eggs twice as many eggs and will drop golden eggs once fed.
+* Drops chicken on death
 * Runs away from player
 * Lays eggs when tamed
 <img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/419ca31e-ced0-4741-98b3-c46b8a8728e5">
