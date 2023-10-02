@@ -2,14 +2,12 @@
 
 ## Save
 ### Saving your progress
-### **// TO BE MADE BY TEAM 5 AS DISCUSSED IN DISCORD**
 To save simply bring up the menu screen (press escape [Esc]) and click 'Save', the rest will take of it self!
 
 _(the in-game terminal may also be used, simply press the F1 key and type 'save')_
 
 ## Load
 ### Loading your progress
-### ** // PAUSE SCREEN INTEGRATION WILL BE DONE BY TEAM 5 AS DISCUSSED IN DISCORD **
 To load the game simply click the 'continue' button on the main menu or 'load' on the pause screen, this should load you into where you left off!
 
 _(the in-game terminal may also be used, simply press the F1 key and type 'load')_
