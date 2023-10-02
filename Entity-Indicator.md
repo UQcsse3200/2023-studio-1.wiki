@@ -52,3 +52,8 @@ It will convert the entities centre position to a 3D position and then project t
 This ensures that the position `entityPos.X - OFFSET` is within the specified range. If the position is less than `OFFSET` then it sets the indicator to `OFFSET`. If its greater than `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET` then it is set to `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET`. This makes sure that the indicator only moves along the edge of the screen,
 
 ### UML Diagram
+![UML](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/d823d77d-17ae-408b-a1f7-e45c7da1bfe1)
+
+![OxygenEaterAttackPattern](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/5f983520-116e-433c-a0ea-75de13ea6e4d)
+
+![ProjectileComponent](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/dc6e3e6f-256c-4b78-90b7-a52349062d2e)
