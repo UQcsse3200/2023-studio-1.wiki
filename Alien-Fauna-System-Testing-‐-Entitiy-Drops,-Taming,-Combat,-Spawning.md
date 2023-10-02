@@ -20,8 +20,8 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 **Taming and item drop integration**
 
 1. Tame a cow
-2. Feed the cow two Ear of Cosmic Cobs
-3. This will drop space cow milk that the player can pick up
+2. Feed the cow two Ear of Cosmic Cobs. This will drop space cow milk that the player can pick up
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/5965e26c-eecb-47d3-897f-6890575f9972)
 
 ## How to kill an animal for item drops
 **Combat/Weapons and item drop integration**
