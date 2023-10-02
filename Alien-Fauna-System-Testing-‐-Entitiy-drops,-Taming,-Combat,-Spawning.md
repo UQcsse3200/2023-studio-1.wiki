@@ -4,7 +4,7 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 # How to tame an animal
 **Taming and feeding integration**
 
-1. Identify a passive, tameable animal's favourite food using the [wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/). This example will proceed with the Ear of Cosmic Cob item for taming a cow.
+1. Identify a passive, tameable animal's favourite food using the [animal wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/). This example will proceed with the Ear of Cosmic Cob item for taming a cow.
 2. Locate a cow
 3. Feed as many Ear of Cosmic Cobs to the cow until a green circle appears around the cow. This indicates that the cow has been tamed.
 
@@ -18,9 +18,14 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 ## How to kill an animal for item drops
 **Combat/Weapons and item drop integration**
 
-1. 
+1. Select the gun/sword item in the inventory and locate a cow or chicken (they drop food on death)
+2. If you're using a sword, position the player right next to the animal. If you're using a gun, aim at the animal. 
+3. Left click to use the weapon.
+
 
 ## Observing spawning
 **Spawning and time system integration**
 
-* 
+* Spawning for hostile fauna only begins once the hostile quest is completed.
+* Passive fauna spawn periodically from the beginning of the game. Refer to the [animal wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/) for exact details on each animals spawning behaviour. Animals spawn semi-randomly on traversable tiles throughout the map. Spawning cycles span days, so it is recommended to speed up the in game time to observe spawning at a faster rate.
+
