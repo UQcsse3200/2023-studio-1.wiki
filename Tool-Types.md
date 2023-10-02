@@ -83,6 +83,8 @@ Usage:
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/ff760c6b-4e79-42d6-a1e6-21b6a6df473f" width="100" />
 
+[Source of pre-edited animation](https://elthen.itch.io/2d-pixel-art-female-adventurer-sprites)
+
 Purpose:
 - Used by the player to attack NPC Entities that are located within range of the player
 
