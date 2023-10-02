@@ -90,6 +90,7 @@ Usage:
 - Press the action key with the mouse aiming towards the NPC and the NPC will lose health
 
 ## Gun
+Gun Sprite and Animations to be added next sprint
 <img src="" width="100" />
 
 <img src="" width="100" />
