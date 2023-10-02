@@ -22,9 +22,6 @@ Hostile animal projectiles are implemented using [Projectiles](https://github.co
 ## Indicator
 Indicators appear on the screen to notify the player that there are hostiles in the area that they must defeat. [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
 
-## Animal Components
-
-
 
 
 ## UML Diagrams
