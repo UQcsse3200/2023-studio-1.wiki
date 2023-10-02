@@ -43,5 +43,5 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 **Spawning and time system integration**
 
 * Spawning for hostile fauna only begins once the hostile quest is completed.
-* Passive fauna spawn periodically from the beginning of the game. Refer to the [animal wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/) for exact details on each animals spawning behaviour. Animals spawn semi-randomly on traversable tiles throughout the map. Spawning cycles span days, so it is recommended to speed up the in game time to observe spawning at a faster rate.
+* Passive fauna spawning occurs periodically from the beginning of the game. Refer to the [animal wiki](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/) for exact details on each animals spawning behaviour. Animals spawn semi-randomly on traversable tiles throughout the map. Spawning cycles span days, so it is recommended to speed up the in game time to observe spawning at a faster rate.
 
