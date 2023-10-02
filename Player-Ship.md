@@ -55,3 +55,12 @@ The most important considerations when designing the ship were to make it clear 
 ![ship_part](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/e1709538-e0ce-420a-9958-57c792442b78)
 
 This Creative Commons Zero resource https://foozlecc.itch.io/void-fleet-pack-1 by Baldur was used in the creation of ship assets.
+
+# Testing Plan
+The majority of individual components have unit tests created to test their full functionality. These have achieved full coverage of the implemented functionality. The following require more unit tests to be created and will be done during sprint 4:
+- `ClueReward`
+- `CoordinateDisplay`
+
+Save & load integration testing was done by manually modifying the `saveFile.json` file, then loading the game and checking the expected state was present. 
+
+Further integration testing has been conducted manually by spawning items or tiles in using the debug terminal, then checking the expected functionality works. Written integeration tests will be made in sprint 4.
