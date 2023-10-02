@@ -3,8 +3,17 @@
 This wiki page will be a handbook on how animals/entities can be created into the game.
 
 ## Animals
-## AI Behaviour
-## 
+## AI Behaviour (Movement stuff)
+## Taming
+## Animations
+## Attack Patterns
+Hostile combat (including melee attacks and projectiles) are implemented using attack patterns. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns).
+
+## Projectiles
+Hostiles shoot projectiles at the player. [Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
+
+## Indicator
+Indicators appear on the screen to notify the player that there are hostiles in the area that they must defeat. [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
 
 ## Animal Components
 
@@ -29,15 +38,13 @@ After creating the base animal, further components are added to each animal depe
 [Alien Fauna ‐ Animations](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations)
 
 
-## Entity Indicator
-[Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
 
 ## Attack Patterns
 To implement Hostile Attack Patterns
-[Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
+
 
 ## Projectile
-[Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
+
 
 ## Adding interactions with animals and other non-tile entities
 Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
