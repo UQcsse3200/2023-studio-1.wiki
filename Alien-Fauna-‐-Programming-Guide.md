@@ -2,8 +2,9 @@
 
 This wiki page will be a handbook on how animals/entities can be created into the game. 
 
-
 ## Animal Components
+
+
 ### Base Animal
 When creating each animal, a base animal entity is used to add components that are shared across each animal.
 <img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
