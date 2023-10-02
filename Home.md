@@ -14,7 +14,6 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [TerrainTile class](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class)
     * [Terrain Movement Modifiers](https://github.com/UQcsse3200/2023-studio-1/wiki/Terrain-Movement-Modifiers)
   * [Loading the Map](https://github.com/UQcsse3200/2023-studio-1/wiki/Loading-the-Map)
-  * [(Old) Map System](https://github.com/UQcsse3200/2023-studio-1/wiki/Old-Map-System)
 * [Menu Screens](https://github.com/UQcsse3200/2023-studio-1/wiki/Menu-Screens)
 * [Pause System](https://github.com/UQcsse3200/2023-studio-1/wiki/Pause-System)
 * [UI Skin](https://github.com/UQcsse3200/2023-studio-1/wiki/UI-Skin)
