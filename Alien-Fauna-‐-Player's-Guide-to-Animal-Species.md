@@ -1,0 +1,59 @@
+
+## Animal Species
+### Galactic Grazer
+The Galactic Grazer is the most common animal species found on the planet. 
+
+<img width="246" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/c5a6f167-f1bf-4cdb-afca-d8fc7c36e5e1">
+
+A martian-green colour palette was chosen to emphasise the alien planet theme.
+
+[Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
+
+**Characteristics**
+* Wanders
+* Is tameable
+* Drops fertiliser once tamed
+<img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/a139d2a2-dcc9-4618-8f8f-93e0b4a4fd1f">
+
+
+**Favourite Food**:
+[Heirloom Mars Tomatoes](Plant-Properties-and-Types#heirloom-mars-tomatoes)
+
+
+### Astrocluck
+The Astrocluck is the other common animal species found on the planet. Chickens are skittish and will run from you.
+
+<img width="178" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/aaf77ab3-ba84-47b0-87d1-3e2a0213e674">
+
+Bright colours were chosen for the chicken as to make it easy to see when it is running away from the player. It also matches the primary colour palette of the game to ensure aesthetic cohesion.
+
+[Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
+
+**Characteristics**
+* Wanders
+* Is tameable
+* Runs away from player
+* Lays eggs when tamed
+<img width="75" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/419ca31e-ced0-4741-98b3-c46b8a8728e5">
+
+
+**Favourite Food**:
+[Omicron Fire Breather](Plant-Properties-and-Types#omicron-fire-breather)
+
+
+### Astrolotl
+The Astrolotl is the player's primary companion and is the easiest animal to tame. They are rare, so make sure to keep them safe.
+
+<img width="176" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/57bdfa44-ad0a-4a78-b750-4934e06f5195">
+
+The purple sprite variant was chosen as to match the player character and make it evident to the player that the astrolotl is a friend.
+
+[Source of sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
+
+**Behaviours**
+* Wanders
+* Follows the player
+* Is tameable
+
+**Favourite Food**:
+[Cosmic Cob](Plant-Properties-and-Types#cosmic-cob)
