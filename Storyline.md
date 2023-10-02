@@ -7,7 +7,7 @@ The story is split into 3 acts:
 - Act II (Max 10 Days) - The player is attempting to make contact with the rest of humanity after gaining Jarrael’s trust
 - Act III (15 Days) - The player is attempting to increase the oxygen content of the atmosphere enough to allow humanity to live on the planet
 
-Note the duration of each act *should* be revised by Sprint 4, since the game’s current duration is probably too long for what content is currently in the game (as a lower-bound estimate, assuming 2 in-game days for Act I, 2 in-game days for Act II, and 14 in-game days for Act III, we have ~3.2 hours of real-world playtime).
+Note the duration of each act *might* be revised by Sprint 4, since the current game’s duration is probably too long for what content is currently in the game (for a lower bound estimate, assume 2 in-game days for Act I, 2 in-game days for Act II, and 14 in-game days for Act III, then we have ~3.2 hours of playtime, which is probably a lot longer than what is fun).
 
 ## Alien NPC (called Jarrael until further discussions with Studio)
 The Alien NPC (a.k.a., Jarrael), was an engineer of the Karreshiq people, who was send to the site where the player crash landed to cultivate crops and repair the atmosphere of the planet.
@@ -183,7 +183,7 @@ Type: `PlantInteractionQuest` (using interaction type `HARVEST_CROP`)
 
 Task: Tend to the 6 `Cosmic Cob` plants using the `Watering Can` and harvest them with the `Scythe`
 
-Rewards: Dialogue Screen, `Sprinkler` Item, `Sprinkler Pump` Item, `Making Friends` Quest Accepted
+Rewards: Dialogue Screen, `Sprinkler` Item (x2), `Sprinkler Pump` Item (sprinkler item quantities to be decided by team 1), `Making Friends` Quest Accepted
 
 #### Dialogue
 > “Good job. You have proven capable of tending to crops. But in isolation, that means nothing. Now prove to me that you can use the fruits of your labour for the benefit of this planet. You may have noticed some COW LIKE CREATURES roaming about - show me you can gain their trust.” You are suspicious that this ANGRY ALIEN CREATURE knows of cows…
@@ -213,12 +213,12 @@ Type: `FertilisingFiesta`
 
 Task: Fertilise a crop tile using `Fertiliser` dropped from a tamed cow
 
-Rewards: Dialogue Screen, `Space Snapper Seed` Item (x2), `Weapon` Item, `Fence` Item, `Gate` Item, Triggers a wave of hostile enemies to spawn, Triggers passive hostile enemy spawning, `Aliens Attack` Quest Accepted
+Rewards: Dialogue Screen, `Space Snapper Seed` Item (x2), `Weapon` Item, `Fence` Item (x20), `Gate` Item (x3), Triggers a wave of hostile enemies to spawn, Triggers passive hostile enemy spawning, `Aliens Attack` Quest Accepted
 
 #### Dialogue
 “It seems like you’re getting the hang of this. There’s only one more thing you must do, before I know to trust you. Some of our wildlife are not so kind. In particular, there are 3 HOSTILE CREATURES we consider pests. Take this WEAPON, and defend our work. I will also give you this SPACE SNAPPER SEED. When grown, the SPACE SNAPPER will happily munch on any creatures nearby, even non-hostile creatures.”
 
-`“It seems like you’re getting the hang of this. There’s only one more thing you must do, before I know to trust you. Some of our wildlife are {COLOR=RED}not so kind{COLOR=WHITE}. In particular, there are 3 {COLOR=#76428A}HOSTILE CREATURES{COLOR=WHITE} we consider pests. Take this {COLOR=#76428A}WEAPON{COLOR=WHITE}, and defend our work. I will also give you this {COLOR=#76428A}SPACE SNAPPER SEED{COLOR=WHITE}. When grown, the {COLOR=#76428A}SPACE SNAPPER{COLOR=WHITE} will happily munch on any creatures nearby, even non-hostile creatures.”`
+“It seems like you’re getting the hang of this. There’s only one more thing you must do, before I know to trust you. Some of our wildlife are {COLOR=RED}not so kind{COLOR=WHITE}. In particular, there are 3 {COLOR=#76428A}HOSTILE CREATURES{COLOR=WHITE} we consider pests. Take this {COLOR=#76428A}WEAPON{COLOR=WHITE}, and defend our work. I will also give you this {COLOR=#76428A}SPACE SNAPPER SEED{COLOR=WHITE}. When grown, the {COLOR=#76428A}SPACE SNAPPER{COLOR=WHITE} will happily munch on any creatures nearby, even non-hostile creatures.”
 
 ## Aliens Attack
 This is a `ManageHostilesQuest` which is accepted upon collecting the reward from `Fertilising Fiesta`. The player needs to kill 5 hostile creatures using either a fully grown `Space Snapper` plant or the `Weapon` (both gained in `Fertilising Fiesta`), and talk to the Alien NPC.
@@ -245,11 +245,11 @@ Duration: 5 Days
 
 Task: Complete and collect the rewards for `Clearing Your Mess`, `Sowing Your First Seeds`, `Reaping Your Rewards`, `Making Friends`, `Fertilising Fiesta` and `Aliens Attack`
 
-Rewards: Dialogue Screen, `Light` Item, `Chest` Item, `Connection` Quest Accepted.
+Rewards: Dialogue Screen, `Light` Item (x8), `Chest` Item, `Connection` Quest Accepted.
 #### Dialogue
 > For the first time since your landing, the ALIEN CREATURE’s vicious scowl fades. “I apologise for my initial hostility. My name is Jarrael. I am- was a member of the Karreshiq people. I was sent here for a special purpose, after The Night of the Black Sun. Our people had interacted with your civilization many millennia ago, but we found a home here after we were driven out. So imagine my shock when you came crashing down from the sky. What happened?” You begin to explain your predicament to Jarrael…
 
-`For the first time since your landing, the {COLOR=#76428A}ALIEN CREATURE{COLOR=WHITE}’s vicious scowl fades. {WAIT}“I apologise for my initial hostility. {WAIT}My name is Jarrael. {WAIT}I am- {WAIT}was a member of the Karreshiq people. {WAIT}I was sent here for a special purpose, after {COLOR=RED}The Night of the Black Sun{COLOR=WHITE}. {WAIT}Our people had interacted with your civilisation many millennia ago, but we found a home here after we were {COLOR=RED}driven out{COLOR=WHITE}. {WAIT}So imagine my shock when you came crashing down from the sky. {WAIT}What happened?” {WAIT}You begin to explain your predicament to Jarrael…`
+For the first time since your landing, the {COLOR=#76428A}ALIEN CREATURE{COLOR=WHITE}’s vicious scowl fades. {WAIT}“I apologise for my initial hostility. {WAIT}My name is Jarrael. {WAIT}I am- {WAIT}was a member of the Karreshiq people. {WAIT}I was sent here for a special purpose, after {COLOR=RED}The Night of the Black Sun{COLOR=WHITE}. {WAIT}Our people had interacted with your civilisation many millennia ago, but we found a home here after we were {COLOR=RED}driven out{COLOR=WHITE}. {WAIT}So imagine my shock when you came crashing down from the sky. {WAIT}What happened?” {WAIT}You begin to explain your predicament to Jarrael…
 
 # Act II
 This act of the game serves as an introduction to Ship Repairs, but generally gives the player more freedom to do as they wish.
@@ -390,4 +390,3 @@ Duration: 15 Days
 Task: Complete and collect the rewards for `Air and Algae` and `Stratospheric Sentinel`
 
 Rewards: Win Screen is Triggered (Game Over)
-
