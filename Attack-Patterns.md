@@ -1,5 +1,7 @@
 The `AttackPatternComponent` is responsible for managing the attack patterns of entities within the game. It allows entities to initiate attacks with a specified frequency and provides methods for starting and scheduling attacks.
 
+It is recommended to use AI tasks for movement and only add attacking behaviour in this class.
+
 # Functionality
 - Set attack frequency (seconds) in constructor
 - `startAttack` - start attack loop if not started already, triggered when entity detected in InteractionDetector
