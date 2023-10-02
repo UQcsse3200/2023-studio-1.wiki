@@ -13,6 +13,9 @@ A martian-green colour palette was chosen to emphasise the alien planet theme.
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
 
+**Spawning**
+* Spawns every day between 12pm and 4pm
+
 **Characteristics**
 * Wanders
 * Is tameable. Once tamed, will drop twice as much fertiliser and will drop milk once fed.
@@ -33,6 +36,9 @@ The Astrocluck is the other common animal species found on the planet. Chickens 
 Bright colours were chosen for the chicken as to make it easy to see when it is running away from the player. It also matches the primary colour palette of the game to ensure aesthetic cohesion.
 
 [Source of pre-edited sprite](https://cupnooble.itch.io/sprout-lands-asset-pack)
+
+**Spawning**
+* Spawns every 2 days between 8am and 12pm
 
 **Characteristics**
 * Wanders
@@ -56,7 +62,10 @@ The purple sprite variant was chosen as to match the player character and make i
 
 [Source of sprite](https://pop-shop-packs.itch.io/axolotl-pixel-asset-pack)
 
-**Behaviours**
+**Spawning**
+* Spawns once every 10 days at 12am
+
+**Characteristics**
 * Wanders
 * Follows the player
 * Is tameable
