@@ -24,9 +24,11 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Tools
   * [Tool Types](Tool-Types)
   * [Tractor](Tractor)
-* Animals
-  * [Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals)
-  * [Hostile Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Hostile-Animals)
+* Alien Fauna
+  * [Behaviour Summary](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Behaviour-Summary)
+  * [Passive Fauna](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/)
+  * [Hostile Fauna](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Hostile)
+  * [Programming Guide](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Programming-Guide)
   * [Fireflies](Fireflies)
 * Plants
   * [Plant Component](Plant-Component)
