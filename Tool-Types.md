@@ -75,13 +75,13 @@ Usage:
 ## Sword
 <img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/b31b87dc-6d21-4831-abb9-9ea660f682d5" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/e27fb7ff-f025-44a4-8c0b-be0ff4210832" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/7e53fba5-c700-45ec-817b-bc141d4266ce" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/a5a1cdf3-a717-41d7-9e88-b859d3460498" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/ff760c6b-4e79-42d6-a1e6-21b6a6df473f" width="100" />
 
 Purpose:
 - Used by the player to attack NPC Entities that are located within range of the player
