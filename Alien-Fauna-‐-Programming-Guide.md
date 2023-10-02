@@ -12,7 +12,7 @@ An animal's movement behaviour is dictated by adding tasks to the [AITaskCompone
 Taming passive animals are implemented in `TamableComponent`. See [Taming Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Taming-Animals).
 
 ## Animations
-Animal animations are implemented using the [AnimationRenderComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Animations) and are handled using the [AnimalAnimationController](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations)
+Animal animations are implemented using the [AnimationRenderComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Animations) and are handled using the [AnimalAnimationController](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Animations).
 
 ## Attack Patterns
 Hostile combat (including melee attacks and projectiles) are implemented using AttackPatternComponent. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
