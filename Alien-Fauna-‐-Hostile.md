@@ -14,6 +14,7 @@ Sourced from: https://brewpanda.itch.io/flying-slime
 * Consumes oxygen
 
 ### Dragonfly
+Attacking both the player and their plants, the dragonfly can be a pesky opponent.
 
 <img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
 
@@ -24,6 +25,7 @@ Sourced from: https://elthen.itch.io/2d-pixel-art-dragonfly-sprites
 * Will attack the player with projectiles if it gets too close
 
 ### Bat
+The bat is a hostile with one purpose - attack you. Make sure to keep a weapon close.
 
 <img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
 
