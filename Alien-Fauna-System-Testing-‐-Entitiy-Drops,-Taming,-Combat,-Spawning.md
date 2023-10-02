@@ -1,5 +1,5 @@
 # Introduction
-This is a guide to system testing for the taming, item dropping, spawning and combat related to alien fauna. This guide proceeds with the assumption that the player already has the necessary items (e.g., food, weapons) to complete the following actions. For testing purposes the items can be directly spawned into the player's inventory in SpaceGameArea. To attain these items within the game, the player needs to complete quests and follow the wiki as required.
+This is a guide to system testing for taming, item dropping, spawning and combat related to alien fauna. This guide proceeds with the assumption that the player already has the necessary items (e.g., food, weapons) to complete the following actions. For testing purposes the items can be directly spawned into the player's inventory in SpaceGameArea. To attain these items within the game, the player needs to complete quests and follow the wiki as required.
 
 ## How to tame an animal
 **Taming and feeding integration**
@@ -12,7 +12,7 @@ This is a guide to system testing for the taming, item dropping, spawning and co
 
 <img width="350" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/19b86e84-1b95-4281-a07d-c3c7a15ad203">
 
-3. Feed, by left clicking, as many Ear of Cosmic Cobs to the cow until a green circle appears around the cow (this is a semi-random amount). This indicates that the cow has been tamed.
+3. Feed, by left clicking, as many Ear of Cosmic Cobs to the cow until a green circle appears around the cow (this process will randomised). This indicates that the cow has been tamed.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/c9f5b9c8-08e8-4f66-83b8-4e7b31938907)
 
