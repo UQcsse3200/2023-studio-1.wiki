@@ -40,3 +40,15 @@ Currently the player will be able to find this location by seeing the [`ShipDebr
 The `ShipEater` is an entity that has a chance of spawning when a player destroys a [`ShipDebris` Entity](./Player-Ship#shipdebris-entity). Upon spawning, they move towards the  [`Ship` Entity](./Player-Ship#ship-entity). Once close enough, they will periodically _decrease_ the repair state of the ship. `ShipEater` Entities will only have a chance to spawn once the player unlocks weapons (part of the [Home Sick Quest](../Storyline#quest-home-sick)) so that they can have a chance to defeat them.
 
 Note: any existing unlocks on the ship (e.g. time skip or light) will _not_ be removed as the repair state decreases, but further progress will be hindered. 
+
+# Ship Design
+The most important considerations when designing the ship were to make it clear the connection with both the player and Earth. As such, the ship is the same colour and has the same symbol as the player's helmet. Purple accent colours were also used to make a connection with the player. The colours yellow, blue and green (as well as symbols of the sun, rain and grass) were used to imply the ship is from Earth.
+![ship_0](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/96395293-6338-460a-8147-b1c0cc2cc618)
+![ship_1](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/09c3e576-5bfd-4b84-ad5c-4fe701d6dcf4)
+![ship_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/8a53ab6f-fcb8-4ea1-a91b-157a6cd0f748)
+![ship_3](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/b93c39c9-f423-4120-8de0-474aa3b2fec6)
+![ship_4](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/b23db96f-9020-416a-8add-41f5398702b3)
+![ship_5](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/7eea06dc-7df3-4338-8ef8-dbe0e14774fd)
+![ship](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/c94ab195-5d10-4a65-aa64-e2595e6f249a)
+![ship_debris](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3434e601-ed5c-4a1f-87c0-e936db624d94)
+![ship_part](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/e1709538-e0ce-420a-9958-57c792442b78)
