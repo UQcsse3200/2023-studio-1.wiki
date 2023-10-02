@@ -1,6 +1,10 @@
 # Introduction 
 
-This wiki page will be a handbook on how animals/entities can be created into the game. 
+This wiki page will be a handbook on how animals/entities can be created into the game.
+
+## Animals
+## AI Behaviour
+## 
 
 ## Animal Components
 
@@ -38,6 +42,8 @@ To implement Hostile Attack Patterns
 ## Adding interactions with animals and other non-tile entities
 Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
 
+![OxygenEaterAttackPattern](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/5f983520-116e-433c-a0ea-75de13ea6e4d)
 
+![ProjectileComponent](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/dc6e3e6f-256c-4b78-90b7-a52349062d2e)
 
  
