@@ -30,33 +30,40 @@ addCommand("debug", new DebugCommand());
 
 ## Commands
 
-These are the following commands that are available in the game.
+These are the following commands that are available in the game. These can be accessed in the `commands` folder. 
 
 | Game Command           | Description                                               | Parameters                      |
 | ---------------------- | --------------------------------------------------------- | ------------------------------- |
 | `setTime <time>` | This command will set the game time to the specified time |<ul> <li>`time`:game time (0-23)</li></ul>|
 | `addItem <itemName>` | This command adds an item to the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> See [here](#Add-Item)|
 | `spawn <entity> <x> <y>` | This command will spawn a living entity at a given position | <ul><li>`entity`: name of the entity to be spawn See [here](#Spawn)</li><li>`x` and `y`: optional position argument</li></ul>|
-| `setDay <day>` | This command will set the in-game day to the given argument.| <ul><li>`day`: in-game day value</li></ul>|
-| `addWeatherEvent <weatherEvent>` | This command will set the in-game day to the given argument.| <ul><li>`day`: in-game day value</li></ul>|
-| `setTimeScale <timeScale> <numHoursUntil> <duration> <priority> <severity>` | This command will set the in-game time scale to the given argument.| <ul><li>`timeScale`: in-game time scale > 0</li><li>`numHoursUntil`: hours until event</li><li>`duration`: duration of event</li><li>`priority`: priority of the event</li><li> `severity`: severity of the event</li></ul>|
+| `setDay <day>` | This command will set the in-game day to the given argument| <ul><li>`day`: in-game day value</li></ul>|
+| `addWeatherEvent <weatherEvent>` | This command will set the in-game weather according to the given arguments| <ul><li>`weatherEvent`: </li></ul>|
+| `setTimeScale <timeScale> <numHoursUntil> <duration> <priority> <severity>` | This command will set the in-game time scale to the given argument| <ul><li>`timeScale`: in-game time scale > 0</li><li>`numHoursUntil`: hours until event</li><li>`duration`: duration of event</li><li>`priority`: priority of the event</li><li> `severity`: severity of the event</li></ul>|
 
 ### Add Item
 
-The current implementation of the `addItem` command only adds player tools to their inventory. More information on these can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types). The `itemName` parameter and their associated tools are as follows:
+The current implementation of the `addItem` command only works on items that are included in `AddItemCommand.java`. The currently implemented `itemName` parameters and their associated items are as follows:
 
 * `hoe` - Hoe
 * `shovel` - Shovel
 * `can` - Watering Can
 * `scythe` - Scythe
+* `sprinkler` - Sprinkler
+* `pump` - Pump
+* `fence` - Fence
+* `gate` - Gate
+* `chest` - Chest
+* `shipPart` - Ship Part
 
 ### Spawn
 
-The current implementation of the `spawn` command only spawns in two animals. More information on these can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Animals). Possible values for the `entity` parameter are as follows:
+The current implementation of the `spawn` command only spawns in animals that are included in `SpawnCommand.java`. The currently implemented `entity` parameters are as follows:
 
 * `cow` - Cow
 * `chicken` - Chicken
 * `astrolotl` - Astrolotl
+* `oe` - Oxygen Eater
 
 ### Weather
 
