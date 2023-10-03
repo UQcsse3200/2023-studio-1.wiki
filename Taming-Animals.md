@@ -8,9 +8,10 @@ To begin to tame the animal, an event listener that would listen out for the "fe
   }
 
 ```
-The main logic for taming is that it uses pseudo random number generator to determine if the animal is tamed or not. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. 
 
 ### Taming Logic
+The main logic for taming is that it uses pseudo random number generator to determine if the animal is tamed or not. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. 
+
 ```java 
   private void feedAnimal() {
       if (isTamed) {
