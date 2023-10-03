@@ -34,6 +34,5 @@ import com.csse3200.game.components.plants.PlantAreaOfEffectComponent;
 plant.addComponent(new PlantAreaOfEffectComponent(2f, "decay"));
 ```
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/473cf144-4a51-479e-9141-e3b31b30f953)
-
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/23aca6eb-3740-4420-977b-f1993c02af81)
 
