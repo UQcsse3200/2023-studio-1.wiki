@@ -18,4 +18,4 @@ This component is used to display relevant information about the current status 
 - `private void makeFirstContactWindow()`: Show a message that is displayed in the window until the player makes first contact with the questgiver.
 
 # UML
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/plant_uml/PlantInfoDisplay_UML.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/plants_uml/PlantInfoDisplay_UML.png)
