@@ -27,6 +27,5 @@ The display is done in a similar manner to the `GameTimeDisplay`, which creates 
 
 ## UML Diagram
 The classes for displaying the oxygen bar and the logic behind it are modularised and separate, since `OxygenDisplay` uses listeners to keep track of the oxygen updates hourly. This is possible by connecting `PlanetOxygenService` to an event handler.
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/713cc583-602e-4846-8823-f57b4a7ca005)
-
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/ef5365c2-865f-4bfd-8db5-9ff116e0e9c1)
 
