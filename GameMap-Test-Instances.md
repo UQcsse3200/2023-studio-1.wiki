@@ -28,6 +28,7 @@ private static final ResourceService resourceService = new ResourceService();
 In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class), the `ResourceService` instance should be loaded with assets and the `GameMap` instance should be used to load a test map using the **loadTestTerrain** method. A mock `TerrainComponent` instance will need to be instantiated for the **loadTestTerrain** method.
 ***
 resourceService.loadTextures(TerrainFactory.mapTextures);
+
 resourceService.loadAll();
 ServiceLocator.registerResourceService(resourceService);
 
