@@ -14,3 +14,8 @@ To define a sound that is playable within the game, you need to modify either th
 # `BackgroundMusicService`
 
 # `EffectsMusicService`
+
+# `UML Diagram`
+The UML diagram for the Sound System shows how the different classes, interfaces and enumerations interact with each other. `EffectsMusicService` and `BackgroundMusicService` both implement `MusicService`, which are both instantiated by `SoundService`. Two enumeration files, `BackgroundSoundFile` and `BackgroundMusicType` are both called within `BackgroundMusicService` as well.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/636ba226-809d-499c-a731-e68424e3e6cf)
