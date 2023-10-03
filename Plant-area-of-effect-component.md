@@ -23,7 +23,7 @@ This component allows plants to have an area that can detect other entities and 
 - `public void setEffectType()`: Update the current effect being executed.
 
 # Usage
-To incorporate the PlantAreaOfEffectClass into the plant system:
+To incorporate the PlantAreaOfEffectComponent into the plant system:
 
 **1. Import the necessary classes**
 ``` Java
@@ -31,7 +31,7 @@ import com.csse3200.game.components.plants.PlantAreaOfEffectComponent;
 ```
 **2. Add the PlantAreaOfEffectComponent to a plant entity **
 ``` Java
-plant.addComponent(new PlantAreaOfEffectComponent(2f, "decay");
+plant.addComponent(new PlantAreaOfEffectComponent(2f, "decay"));
 ```
 
 
