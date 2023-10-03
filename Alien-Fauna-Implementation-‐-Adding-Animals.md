@@ -1,4 +1,4 @@
-New animals can be created within the NPCFactory. The code below outlines the necessary components for chicken animal.
+New animals can be created within the `NPCFactory`. The code below outlines the necessary components for chicken animal.
 ```
   /**
    * Creates a chicken entity
