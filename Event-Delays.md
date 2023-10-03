@@ -49,7 +49,7 @@ public void attack() {
 ```
 
 # How it works
-When an event is scheduled, it is added to the `scheduledEvents` list in the `EventHandler`. Every time event handler `update()`, is called, it will check if each scheduled event can be triggered based on the current game time and the end time of the event.
+When an event is scheduled, it is added to the `scheduledEvents` list in the `EventHandler`. Every time event handler `update()`, is called, it will check if each scheduled event can be triggered based on the current game time and the end time of the event. The event is then removed from the list
 
 ```
   public void update() {
