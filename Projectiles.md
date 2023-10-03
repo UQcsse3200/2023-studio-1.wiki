@@ -46,4 +46,7 @@ The projectile is spawned in the oxygen eater's `shoot()` function towards a tar
 ```
 # System Overview
 Projectiles are created using the `ProjectileFactory`. A standard projectile should have the following components.
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/a927ae20-ffb8-46ff-91be-04c87a476c57)
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/7401d399-5fde-43bb-bbfe-49336da95726)
+
+When a projectile is directed, it can be sent towards position using `setTargetDirection`. Once it has collided with a target entity of the set `PhysicsLayer`, the `TouchAttackComponent` will damage `CombatStatsComponent` and apply knockback to its `PhysicsComponent`. `PhysicsLayer`. It will also start an impact event. This event will start the impact animation in `ProjectileAnimationController`. It will also cause `ProjectileComponent` to stop movement, and if set as true, start checking to destroy the ProjectileEntity. Once the impact animation has finished in `AnimationRenderComponent`, the `ProjectileComponent` will handle disposing of the entity. 
