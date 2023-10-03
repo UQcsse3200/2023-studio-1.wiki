@@ -3,7 +3,10 @@
 All placeables follow the same basic framework to add cohesiveness and comply better with the ECS model. This includes all stemming from a basic BasePlaceable which adds key components that almost all placeables will share. This allows easy use with [save / load](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game) as everything is very similar in terms of the way they are built. There are also many similarties with the way [CropTiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles) were made and as such further aides in the save/loading of them. You can also remove a placeable by interacting on it with the [shovel](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types#shovel)
   
 
-ADD A UML DIAGRAM LIKE THE TOOL ONE OF WHAT BASEPLACEABLE HAS IN IT
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/b6caed0d-fd42-4101-a6bd-a4a91dde579e)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/e677c260-039e-42ef-ad64-6ad1245ba637)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/dbdfdc20-3312-4746-a342-82f16c8c3485)
+
 
 ## List of Placeables
 Each placeable below extends the BasePlaceable and provides unique features that allow for more interesting game mechanics and features that overall aide in enhancing the feel of the game.  
