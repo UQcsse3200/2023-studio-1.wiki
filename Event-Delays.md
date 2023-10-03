@@ -48,6 +48,25 @@ public void attack() {
 }
 ```
 
+# How it works
+When an event is scheduled, it is added to the `scheduledEvents` list in the `EventHandler`. Every time event handler `update()`, is called, it will check if each scheduled event can be triggered based on the current game time and the end time of the event.
+
+```
+  public void update() {
+    if (timeSource == null) {
+      return;
+    }
+
+    List<ScheduledEvent> eventsToTrigger = new ArrayList<>(scheduledEvents);
+    eventsToTrigger.removeIf(event -> !(timeSource.getTime() >= event.endTime()));
+
+    eventsToTrigger.forEach(this::triggerScheduledEvent);
+
+    // remove in separate loop to avoid concurrent modification error
+    scheduledEvents.removeIf(eventsToTrigger::contains);
+  }
+```
+
 # Reasoning behind Implementation
 The implementation of the scheduled events was driven by several key factors:
 
