@@ -36,6 +36,8 @@
 * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
 * [PlantAreaOfEffectComponent](Plant-area-of-effect-component)
 * [Plant info display component](Plant-info-display-component)
+* [Plant mouse hover component](Plant-mouse-hover-component)
+* [Plant proximity component](Plant-proximity-compoent)
 </details>
 
 <details>
