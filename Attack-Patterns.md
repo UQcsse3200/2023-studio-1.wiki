@@ -35,4 +35,3 @@ In attack function, get nearest entity to oxygen eater and shoot at that directi
     }
 ```
 
-
