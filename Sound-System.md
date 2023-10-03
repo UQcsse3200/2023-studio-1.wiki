@@ -6,6 +6,27 @@ See the **How to Play Sounds** section to learn how to play sounds that have alr
 Follow the steps below to play either background music or sound effects. These steps assume that the sounds have been defined in the relevant enums.
 
 ## Background Music
+1. Register the `SoundService` in the `*Screen` class of whatever screen you're playing the sound (This is done by default in the `MainGameScreen`).
+```java
+ServiceLocator.registerSoundService(new SoundService());
+```
+2. Load the necessary `SoundFile`s
+```java
+try {
+    ServiceLocator.getSoundService().getBackgroundMusicService()
+              .loadSounds(Arrays.asList(BackgroundSoundFile.values()));
+} catch (InvalidSoundFileException e) {
+    throw new RuntimeException(e);
+}
+```
+3. Play the sound file
+```java
+ServiceLocator.getSoundService().getBackgroundMusicService().play(BackgroundMusicType.NORMAL);
+```
+4. When disposing the screen, also call dispose on the `EffectsMusicService` to free resources.
+```java
+ServiceLocator.getSoundService().getEffectsMusicService().dispose()
+```
 
 ## Sound Effects
 1. Register the `SoundService` in the `*Screen` class of whatever screen you're playing the sound (This is done by default in the `MainGameScreen`).
