@@ -39,6 +39,8 @@ New animals can be created within the NPCFactory. The code below outlines the ne
   }
 ```
 
+The chicken animal has associated sprites and animations, tasks (e.g. runaway from player), drops, health stats and can be tamed.
+
 ### Base Animal
 When creating each animal, a base animal entity is used to add components that are shared across each animal.
 <img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
