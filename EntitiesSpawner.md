@@ -14,7 +14,7 @@ To set up the `EntitiesSpawner`, pass it a `List<EntitySpawner>` containing all 
 This example code takes place in `create()` of `SpaceGameArea`. This configuration spawns in initially 4 chickens every second day between 8am and 12pm. After each spawn, the number of chickens spawned per cycle will increase by 1 until it spawns 6 chickens per spawn.
 
 ```java
-//Spawning behaviour for passive animals
+    //Spawning behaviour for passive animals
     List<EntitySpawner> passiveSpawners = new ArrayList<>();
     passiveSpawners.add(new EntitySpawner(6, NPCFactory::createChicken, player,
             1, 4, 8, 4, 2));
