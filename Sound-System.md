@@ -60,7 +60,83 @@ The `BackgroundMusicService` handles playback for long background music files wh
 
 A maximum of 10 tracks can be loaded at any given time, with only one track playing.
 
+The `play(BackgroundMusicType type)` function allows a collection of tracks of a given type to be played in a randomised order, replicating the effect of shuffling a playlist in a music app. Types can be defined for various in game events, which allows relevant music to be played without any additional logic. This functionality could be updated to a queue based on gameplay needs.
 
+## Functions
+- `play(BackgroundMusicType type)`
+  - Begins playing loaded Music instances of the provided type, randomly cycling through a sequence of tracks defined in the enum.
+  - Parameters:
+    - `type`: The type of background music to be played.
+  - Throws:
+    - `IllegalStateException`: If there are no available Music instances of the given type.
+  
+- `play(SoundFile sound, boolean looping)`
+  - Plays a given sound file with specified looping behavior.
+  - Parameters:
+    - `sound`: An enum value that implements the SoundFile interface.
+    - `looping`: A flag to control if the sound loops.
+  - Returns:
+    - `long`: 0 (no play ID is returned for background music instances).
+  - Throws:
+    - `InvalidSoundFileException`: If the sound file is not an instance of BackgroundSoundFile or is unplayable.
+
+- `play(SoundFile sound)`
+  - Plays a given sound file without specifying looping (defaults to false).
+  - Parameters:
+    - `sound`: An enum value that implements the SoundFile interface.
+  - Returns:
+    - `long`: 0 (no play ID is returned for background music instances).
+  - Throws:
+    - `InvalidSoundFileException`: If the sound file is not an instance of BackgroundSoundFile or is unplayable.
+
+- `pause(SoundFile sound)`
+  - Pauses a specific track.
+  - Parameters:
+    - `sound`: The SoundFile to pause.
+  - Throws:
+    - `InvalidSoundFileException`: If the given SoundFile is not active.
+  
+- `pause()`
+  - Pauses whichever track is currently playing.
+
+- `unPause()`
+  - Unpauses current music if it is paused.
+
+- `stop(SoundFile sound)`
+  - Stops playback for a given sound file.
+  - Parameters:
+    - `sound`: An enum value that implements the SoundFile interface.
+  - Throws:
+    - `InvalidSoundFileException`: If the sound file is not playing.
+
+- `setMuted(boolean muted)`
+  - Sets the mute status of the background music.
+  - Parameters:
+    - `muted`: The boolean state to set.
+
+- `isMuted()`
+  - Returns the current mute status.
+  - Returns:
+    - `boolean`: The current mute status.
+
+- `isPlaying(SoundFile sound)`
+  - Checks if the given sound file is playing.
+  - Parameters:
+    - `sound`: An enum value that implements the SoundFile interface.
+  - Returns:
+    - `boolean`: True if playing, false if not.
+  - Throws:
+    - `InvalidSoundFileException`: If the sound file is not loaded or not an instance of BackgroundSoundFile.
+
+- `loadSounds(List<SoundFile> sounds)`
+  - Loads a list of sound files into memory (up to 10 tracks).
+  - Parameters:
+    - `sounds`: A list of SoundFiles to be loaded into memory.
+  - Throws:
+    - `InvalidSoundFileException`: If the provided list contains non-BackgroundSoundFile instances.
+
+- `dispose()`
+  - Disposes of all loaded Music instances and resets internal maps.
 
 # `EffectsMusicService`
 The `EffectsMusicService` handles playback for short (less than or equal to 5s) sound effects that are played from memory. The implementation provides a convenient interface over the `Gdx.Audio.Sound` class and adds some additional management data structures.
