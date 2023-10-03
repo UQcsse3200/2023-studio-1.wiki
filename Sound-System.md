@@ -3,6 +3,35 @@ The Sound System allows you to play background music and sound effects in the ga
 See the **How to Play Sounds** section to learn how to play sounds that have already been defined, or read the **`SoundFile`**, **`BackgroundMusicService`** or **`EffectMusicService`** sections to learn more.
 
 # How to Play Sounds
+Follow the steps below to play either background music or sound effects.
+
+## Background Music
+
+## Sound Effects
+1. Register the `SoundService` in the `*Screen` class of whatever screen you're playing the sound (This is done by default in the `MainGameScreen`).
+```java
+ServiceLocator.registerSoundService(new SoundService());
+```
+2. Load the necessary `SoundFile`s
+```java
+// Add effects that are needed
+List<SoundFile> effects = new ArrayList();
+// Replace TractorHonk with whatever sound effect you wish to play
+effects.add(EffectSoundFile.TractorHonk);
+try {
+    ServiceLocator.getSoundService().getEffectsMusicService().loadSounds(effects);
+} catch (InvalidSoundFileException e) {
+    throw new RuntimeException(e);
+}
+```
+3. Play the sound file
+```java
+try {
+    ServiceLocator.getSoundService().getEffectsMusicService().play(EffectSoundFile.TractorHonk);
+} catch (InvalidSoundFileException e) {
+    throw new RuntimeException(e);
+}
+```
 
 # `SoundFile`
 The `SoundFile` interface is the basis upon which the `BackgroundSoundFile` and `EffectSoundFile` enums are built. It requires classes to provide one function - `getFilePath()` which allows the respective `MusicService` to load the sound file so that it is playable. 
