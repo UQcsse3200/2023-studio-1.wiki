@@ -8,7 +8,11 @@ Loading in a map from the _assets/configs/TestMaps/_ folder can be done using th
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/SpaceGameAreaWithTestMap.png)
 
+The below screenshot shows how the game has loaded with a different map layout, but it still usable.
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/900b08f6de2e4ef922da957e313b73f8fe056fe9/assets/wiki/Map_System/SpaceGameAreaLoadedWithTestMap.png)
+
+**It is important to note** that creating maps that are too small while play testing may crash the game. This is because teams have designed components to fit within the original 100x100 tiled map, meaning smaller maps may have some oddities occuring.
 
 ### JUnit testing with the `GameMap` class
 s
