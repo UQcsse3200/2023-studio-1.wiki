@@ -25,4 +25,15 @@ private static final GameMap gameMap = new GameMap(new TerrainFactory(new Camera
 private static final ResourceService resourceService = new ResourceService();
 ***
 
-s
+In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class), the `ResourceService` instance should be loaded with assets and the `GameMap` instance should be used to load a test map using the **loadTestTerrain** method. A mock `TerrainComponent` instance will need to be instantiated for the **loadTestTerrain** method.
+***
+resourceService.loadTextures(TerrainFactory.mapTextures);
+resourceService.loadAll();
+ServiceLocator.registerResourceService(resourceService);
+
+TerrainComponent terrainComponent = mock(TerrainComponent.class);
+doReturn(TerrainFactory.worldTileSize).when(terrainComponent).getTileSize();
+gameMap.setTerrainComponent(terrainComponent);
+
+gameMap.loadTestTerrain("configs/TestMaps/gameMapTest_map.txt");
+***
