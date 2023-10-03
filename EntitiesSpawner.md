@@ -2,7 +2,7 @@
 The entities spawner handles periodic spawning of multiple entities within the `GameArea`. The spawner can be configured in various ways to customise the quantity of entities spawned and the frequency of their spawning. 
 
 ## Configuring spawner
-The `EntitiesSpawner` class takes a list of EntitySpawners which defines its behaviour. The EntitySpawners' behaviour can be customised by configuring the parameters passed to class' constructor. An explanation of how this works follows.
+The `EntitiesSpawner` class takes a list of EntitySpawners which defines its behaviour. The EntitySpawners' behaviour can be customised by configuring the parameters passed to the class' constructor. An explanation of how this works follows.
 
 * The time that the spawning will occur falls randomly in the interval [`spawnHour`, `spawnHour` ± `randomRange`]
 * The initial number of entities spawned in a spawn cycle is `initialSpawnCount` and will grow linearly each spawn cycle by `growthRate` until it reaches `maxSpawnCount`
