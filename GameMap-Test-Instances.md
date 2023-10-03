@@ -30,10 +30,13 @@ In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class
 resourceService.loadTextures(TerrainFactory.mapTextures);
 
 resourceService.loadAll();
+
 ServiceLocator.registerResourceService(resourceService);
 
 TerrainComponent terrainComponent = mock(TerrainComponent.class);
+
 doReturn(TerrainFactory.worldTileSize).when(terrainComponent).getTileSize();
+
 gameMap.setTerrainComponent(terrainComponent);
 
 gameMap.loadTestTerrain("configs/TestMaps/gameMapTest_map.txt");
