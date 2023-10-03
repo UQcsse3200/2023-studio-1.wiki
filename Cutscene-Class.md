@@ -17,4 +17,5 @@ To actually spawn the cutscene (get it to display), you need to call the spawnCu
 `cutscene.spawnCutscene();`
 
 Doing so will generate a cutscene like the below.
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/CutsceneSystem/Cutscene%20Alien%20Example.PNG)
