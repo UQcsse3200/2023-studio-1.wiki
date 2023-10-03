@@ -30,6 +30,6 @@ A prefix (in this case RUN_PREFIX) is defined here as is the case cross all anim
 Hostile animals use `HostileAnimationController` instead. It inherits from `AnimalAnimationController` but also requires an attack animation. Triggering the animation using `entity.getEvents().trigger("attackStart")` will override the existing animation. Once the attack animation is finished, it will play the current movement animation (idle, walk, run).
 
 # System Overview
-The animal animations are handled by the following components.
+The animal animations are handled by the following classes.
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/19383421-a3ba-4db2-bd18-9c926a26beaf)
 
