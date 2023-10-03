@@ -34,6 +34,7 @@
 * [Plant Properties and Types](Plant-Properties-and-Types)
 * [Plant Configs](PlantConfigs)
 * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
+* [PlantAreaOfEffectComponent](Plant-area-of-effect-component)
 </details>
 
 <details>
