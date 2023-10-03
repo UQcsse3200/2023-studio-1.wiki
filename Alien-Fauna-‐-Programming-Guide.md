@@ -28,4 +28,10 @@ Indicators appear on the screen to notify the player that there are hostiles in 
 
 ## Adding interactions with animals and other non-tile entities
 Detecting animals in range of player, as well as the animals detecting player / plants to attack is implemented using InteractionDetector. Please read https://github.com/UQcsse3200/2023-studio-1/wiki/Interaction-with-non%E2%80%90tile-entities
+
+## Animal Drops
+Animal drops occur either periodically or due to events (such as feeding or killing an animal). This is handled by the MultiDropHandler
+
+## Animal Spawning
+Animal drops occur either periodically or due to events (such as starting a quest). This is handled by the ...
  
