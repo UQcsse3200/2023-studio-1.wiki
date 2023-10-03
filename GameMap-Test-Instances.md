@@ -25,7 +25,8 @@ private static final GameMap gameMap = new GameMap(new TerrainFactory(new Camera
 private static final ResourceService resourceService = new ResourceService();
 ***
 
-In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class), the `ResourceService` instance should be loaded with assets and the `GameMap` instance should be used to load a test map using the **loadTestTerrain** method. A mock `TerrainComponent` instance will need to be instantiated for the **loadTestTerrain** method.
+In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class), the `ResourceService` instance should be loaded with assets and the `GameMap` instance should be used to load a test map using the **loadTestTerrain** method. A mock `TerrainComponent` instance will need to be instantiated for the **loadTestTerrain** method. This will enable using the **getTile** and other methods provided by the `GameMap` class in your JUnit tests.
+
 ***
 resourceService.loadTextures(TerrainFactory.mapTextures);
 
@@ -40,4 +41,12 @@ doReturn(TerrainFactory.worldTileSize).when(terrainComponent).getTileSize();
 gameMap.setTerrainComponent(terrainComponent);
 ***
 gameMap.loadTestTerrain("configs/TestMaps/gameMapTest_map.txt");
+***
+
+At the end of your JUnit tests, in a static @AfterAll method (the **cleanUp** method in the `GameMapTest` class), the resources loaded for the test have to be unloaded. This entails using the **unloadAssets** and **dispose** methods for the `ResourceService` instance.
+
+***
+resourceService.unloadAssets(TerrainFactory.mapTextures);
+
+resourceService.dispose();
 ***
