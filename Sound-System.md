@@ -56,6 +56,11 @@ To define a sound that is playable within the game, you need to modify either th
 `BackgroundSoundFile`s have one additional requirement. When defining a new `BackgroundSoundFile` enum value, you must also assign it a `BackgroundMusicType` which allows playlists/sequences of background music to be played without any additional logic.
 
 # `BackgroundMusicService`
+The `BackgroundMusicService` handles playback for long background music files which are streamed from disk.
+
+A maximum of 10 tracks can be loaded at any given time, with only one track playing.
+
+
 
 # `EffectsMusicService`
 The `EffectsMusicService` handles playback for short (less than or equal to 5s) sound effects that are played from memory. 
@@ -63,6 +68,69 @@ The `EffectsMusicService` handles playback for short (less than or equal to 5s) 
 All files must ideally be in the WAV format to ensure consistent playback (looping is unstable for other file formats).
 
 There is no limit on the number of sound effects that can be loaded, but loading too many will cause performance issues, so please be judicious.
+
+## Functions 
+- **`play(SoundFile soundFile, boolean looping)`**
+  - Plays a specified sound effect.
+  - **Parameters:**
+    - `soundFile`: Enum value implementing `EffectSoundFile` interface.
+    - `looping`: Boolean flag indicating whether the sound effect should loop.
+  - **Returns:**
+    - `long`: ID of the playing sound instance.
+
+- **`play(SoundFile sound)`**
+  - Overloaded method for playing a non-looping sound effect.
+  - **Parameters:**
+    - `sound`: Enum value implementing `EffectSoundFile` interface.
+  - **Returns:**
+    - `long`: ID of the playing sound instance.
+
+- **`pause(SoundFile sound)`**
+  - Pauses a specified sound effect (equivalent to `stop(sound)`).
+
+- **`stop(SoundFile soundFile)`**
+  - Stops all instances of a specified sound effect.
+  - **Parameters:**
+    - `soundFile`: Enum value implementing `EffectSoundFile` interface.
+
+- **`stop(SoundFile soundFile, long id)`**
+  - Stops a specific instance of a sound effect.
+  - **Parameters:**
+    - `soundFile`: Enum value implementing `EffectSoundFile` interface.
+    - `id`: ID of the sound instance to stop.
+
+- **`setMuted(boolean muted)`**
+  - Sets the mute status for sound playback.
+  - **Parameters:**
+    - `muted`: Boolean flag indicating mute status.
+
+- **`isMuted()`**
+  - Checks if sound playback is muted.
+  - **Returns:**
+    - `boolean`: Mute status.
+
+- **`isPlaying(SoundFile sound)`**
+  - Checks if any instance of a specified sound effect is currently playing.
+  - **Parameters:**
+    - `sound`: Enum value implementing `EffectSoundFile` interface.
+  - **Returns:**
+    - `boolean`: Playback status.
+
+- **`isPlaying(SoundFile sound, long id)`**
+  - Checks if a specific instance of a sound effect is playing.
+  - **Parameters:**
+    - `sound`: Enum value implementing `EffectSoundFile` interface.
+    - `id`: ID of the sound instance to check.
+  - **Returns:**
+    - `boolean`: Playback status.
+
+- **`loadSounds(List<SoundFile> sounds)`**
+  - Loads sound files into memory for playback.
+  - **Parameters:**
+    - `sounds`: List of enum values implementing `EffectSoundFile` interface.
+
+- **`dispose()`**
+  - Disposes of all loaded sound resources.
 
 # `UML Diagram`
 The UML diagram for the Sound System shows how the different classes, interfaces and enumerations interact with each other. `EffectsMusicService` and `BackgroundMusicService` both implement `MusicService`, which are both instantiated by `SoundService`. Two enumeration files, `BackgroundSoundFile` and `BackgroundMusicType` are both called within `BackgroundMusicService` as well.
