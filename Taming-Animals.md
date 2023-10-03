@@ -8,7 +8,7 @@ To begin to tame the animal, an event listener that would listen out for the "fe
   }
 
 ```
-
+The main logic for taming is that it uses pseudo random number generator to determine if the animal is tamed or not. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. 
 
 ### Taming Logic
 ```java 
@@ -49,12 +49,6 @@ To begin to tame the animal, an event listener that would listen out for the "fe
   }
 
 ```
-This is feedAnimal is the logic for taming. It uses pseudo random number generator to determine if the animal is tamed. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. 
-
-
-
-
-
 
 ### Tamable Component UML Diagram 
 <img width="650" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/1085ae79-8f5b-471a-b89d-c6587169bb95">
