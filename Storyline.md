@@ -132,6 +132,11 @@ This screen will show a message saying that the player has won, and will have a 
 This act of the game serves as both an introduction to the story and the basic mechanics of the game.
 
 The main quest for this act is `An Agreement`, which is triggered by an `AutoQuest` whose reward is collected as soon as the player spawns in (see `First Contact`).
+
+Here is a diagram giving an overview of the `Quest` progression for this act:
+
+![Act I Quest Progression](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/21804f75-0503-4a0e-9e1f-47885b4b0c26)
+
 ## First Contact
 This is an `AutoQuest` which is accepted as soon as the player spawns in.
 
@@ -249,13 +254,16 @@ Rewards: Dialogue Screen, `Light` Item (x8), `Chest` Item, `Connection` Quest Ac
 #### Dialogue
 > For the first time since your landing, the ALIEN CREATURE’s vicious scowl fades. “I apologise for my initial hostility. My name is Jarrael. I am- was a member of the Karreshiq people. I was sent here for a special purpose, after The Night of the Black Sun. Our people had interacted with your civilization many millennia ago, but we found a home here after we were driven out. So imagine my shock when you came crashing down from the sky. What happened?” You begin to explain your predicament to Jarrael…
 
-
 `For the first time since your landing, the {COLOR=#76428A}ALIEN CREATURE{COLOR=WHITE}'s vicious scowl fades. {WAIT}"I apologise for my initial hostility. {WAIT}My name is Jarrael. {WAIT}I am- {WAIT}was a member of the Karreshiq people. {WAIT}I was sent here for a special purpose, after {COLOR=RED}The Night of the Black Sun{COLOR=WHITE}. {WAIT}Our people had interacted with your civilisation many millennia ago, but we found a home here after we were {COLOR=RED}driven out{COLOR=WHITE}. {WAIT}So imagine my shock when you came crashing down from the sky. {WAIT}What happened?" {WAIT}You begin to explain your predicament to Jarrael...`
 
 # Act II
 This act of the game serves as an introduction to Ship Repairs, but generally gives the player more freedom to do as they wish.
 
 The main quest for this act is `Making Contact`, which is triggered by an `AutoQuest` whose reward is collected as soon as the player completes `An Agreement` from Act I (see `Connection`).
+
+Here is a diagram giving an overview of the `Quest` progression for this act:
+
+![Act II Quest Progression](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/91d5bfd8-8045-4c02-8ff0-fe3199deb347)
 
 ## Connection
 This is an `AutoQuest` which is accepted upon collecting the reward from `An Agreement`.
@@ -337,6 +345,10 @@ This act of the game finishes introducing all in-game mechanics to the player, a
 
 The main quest for this act is `Weather the Storm`, which is triggered by an `AutoQuest` whose reward is collected as soon as the player completes `Making Contact` from Act II (see `An Imminent Threat`).
 
+Here is a diagram giving an overview of the `Quest` progression for this act:
+
+![Act III Quest Progression](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/112be56d-dfc7-4684-8350-012d1a284370)
+
 ## An Imminent Threat
 This is an `AutoQuest` which is accepted upon collecting the reward from `An Agreement`.
 
@@ -391,3 +403,4 @@ Duration: 15 Days
 Task: Complete and collect the rewards for `Air and Algae` and `Stratospheric Sentinel`
 
 Rewards: Win Screen is Triggered (Game Over)
+
