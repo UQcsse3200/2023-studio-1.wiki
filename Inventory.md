@@ -77,6 +77,21 @@ The toolbar interface has been upgraded to show the hotkey numbering as well as 
 The inventory now is located closer to the bottom of the screen, making the toggle animation smoother, and more like the inventory is opening up and expanding as opposed to the toolbar and inventory UI being completely different tables on the screen.  It has all of the same upgrades as the toolbar as well in terms of displaying items and their counts 
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/Inventoryv2.png)
 
+# Sprint Three Implementation
+## Features Implementation
+Within the third sprint the inventory functionality and user interface was refined to improve the efficiency and implement functionality as requested by other teams. This included:
+- ***Displaying Item Count***: Within Sprint Two, item count was implemented, but it was not entirely functional. Within Sprint Three we improved it so that it would always display when the count is above one and when an item is removed the display handles it correctly.
+- ***Improving Performance and Render Logic***: After Sprint Two's completion it was evident the logic for re-drawing the `inventoryDisplay` to display the itemSlots caused significant performance issues. Initially we, used an approach which when the `inventoryComponent` triggered an event of an item being added or removed it would create new `itemSlots` and re-add them into a new table, window, and stage. This was inefficient, within this Sprint we simplified it to create an array of `itemSlot` called slots which would update each individual slot and thus, cause the display to update. This removed the need to create many new itemSlots each time and rather only updated the created classes. Further simplifications to the render stage is possible, however, will be implemented within Sprint Four.
+- ***Multi-Inventory Display***: In Sprint Three, functionality was added to enable the display of multiple `inventoryDisplay` at once. This was achieved through the `inventoryDisplayManager` class which tracks all `inventoryDisplay` which is created within the `GameAreaDisplay` and tracks all 
+`inventoryDisplay` instances. This class was added as it allowed us to progress to the point where we could handle chests and other entities with inventories and display their inventory. Within Sprint Four, transferring via drag and drop will be added.
+- ***Inventory Component Improvements***: To further iterate on work completed in Sprint Two, `inventoryComponent` was targeted to be reworked with upgraded needs as the needed functionality had significantly changed since Sprint One. Thus, many improvements and simplifications were made to `inventoryComponent` to ensure that it would meet upgraded specifications as the scope of the game has increased. One such example of this is `pershable` items.
+
+***Sprint Three Multi-Inventory Display***
+
+
+## User Interface
+The user interface for the second sprint refines that of the first in terms of the functionality and features added.  The player is now able to see the items in their inventory as well as their toolbar when they pick them up by colliding with them. The player can see what items are selected within the toolbar, the item count as well as the hotkey numbering.  
+
 # UML Diagram
 This diagram outlines all of the major relationship between the objects that make up the inventory system as a whole, showing how they interact and extend each other. It covers the following classes: `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `ToolbarDisplay`, `PlayerFactory`, `ItemPickupComponent`, `PlayerActions`.  
 
