@@ -66,4 +66,4 @@ For a complete list of methods and their descriptions, refer to the source code 
 * Test methods for changing growth level
 
 ## UML
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/5c21bc5b-6579-4935-86cc-14de796da20f)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/7e53a332-221e-4d55-93dd-c65bf6f78924)
