@@ -10,8 +10,7 @@ The aim of this revamped time version is to give entities the ability to perform
 
 ## UML Diagram
 Compared to the V1 time system, there are a lot fewer interactions between the `GameTime`, `GameTimeDisplay` and `TimeService`.  
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/7c6a4a04-aef5-4534-a5c3-9bb450ddb0d0)
-
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/40f6ef99-8292-4798-92bf-4580546cb827)
 
 ## Implementation
 
