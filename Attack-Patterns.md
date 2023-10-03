@@ -12,6 +12,7 @@ The code below outlines how to make Oxygen Eater shoot projectiles at player. Th
 
 In attack function, get nearest entity to oxygen eater and shoot at that direction, call `super.attack()` to schedule next attack.
 ```java
+    @Override
     protected void attack() {
         Entity nearestEntity = interactionDetector.getNearest(interactionDetector.getEntitiesInRange());
 
