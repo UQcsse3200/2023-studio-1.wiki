@@ -1,0 +1,25 @@
+Animals in the game can drop items. This is handled by the `MultiDropComponent`. This component that enables animals to drop different items on different triggers. Each item can be dropped at a different rate.
+
+# Usage
+The following example code demonstrates how to make chickens drop periodically and on death. During entity creation in NPCFactory. Create a list of `SingleDropHandlers`, and add desired items and drops. The constructor takes in 
+- Factory function to create item
+- Number of triggers until item is dropped
+- Method to add new listener
+- Trigger that will prompt item drop
+
+```java
+    List<SingleDropHandler> singleDropHandlers = new ArrayList<>();
+    MultiDropComponent multiDropComponent = new MultiDropComponent(singleDropHandlers, true);
+    //Chickens untamed drop eggs
+    singleDropHandlers.add(new SingleDropHandler(ItemFactory::createEgg, 24,
+            ServiceLocator.getTimeService().getEvents()::addListener, "hourUpdate", false));
+    //Once tamed, chickens drop one extra egg
+    singleDropHandlers.add(new SingleDropHandler(ItemFactory::createEgg, 24,
+            ServiceLocator.getTimeService().getEvents()::addListener, "hourUpdate", true));
+    //Once tamed, chickens can be fed to drop golden eggs
+    singleDropHandlers.add(new SingleDropHandler(ItemFactory::createGoldenEgg, 3,
+            chicken.getEvents()::addListener, "feed", true));
+    //Drop chicken on death
+    singleDropHandlers.add(new SingleDropHandler(ItemFactory::createChickenMeat, 1,
+            chicken.getEvents()::addListener, "death", false));
+```
