@@ -44,3 +44,6 @@ The projectile is spawned in the oxygen eater's `shoot()` function towards a tar
         projectileComponent.setTargetDirection(position);
     }
 ```
+# System Overview
+Projectiles are created using the ProjectileFactory. A standard projectile should have the following components.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/a927ae20-ffb8-46ff-91be-04c87a476c57)
