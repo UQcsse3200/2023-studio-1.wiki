@@ -55,7 +55,7 @@ There is a lot of inventory functionality that was missing during the first spri
 The next sprint should be sued to add these additional functionalities to the inventory so that it can be completed and working effectively within the broader game. 
 
 # Sprint Two Implementation
-## Features Implementation
+## Features Implemented
 Within the second sprint the inventory functionality and user interface was refined to its full functionality, the following features were effectively implemented:
 - ***Displaying Items***: Items within the inventory can now be seen displayed in the toolbar and inventory UI components specifically `ToolbarDisplay` and `InventoryDisplay`. This new display also comes with the addition of a new class used to hold information regarding item in the inventory that being `ItemSlot`, which is an extension of the `Stack` class.  Meaning it is possible to stack multiple images and label into and onto an instance of `ItemSlot`.  
 - ***Picking Up Items***: Now once a player collides with an item that is on the map, they item will disappear and appear in the next empty slot of the player's inventory. This was implemented through the addition of a new class `itemPickupComponent` created by the items teams that places the item inside the `InventoryCompoennt` via the addItem method. 
@@ -78,7 +78,7 @@ The inventory now is located closer to the bottom of the screen, making the togg
 ![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/Inventoryv2.png)
 
 # Sprint Three Implementation
-## Features Implementation
+## Features Implemented
 Within the third sprint the inventory functionality and user interface was refined to improve the efficiency and implement functionality as requested by other teams. This included:
 - ***Displaying Item Count***: Within Sprint Two, item count was implemented, but it was not entirely functional. Within Sprint Three we improved it so that it would always display when the count is above one and when an item is removed the display handles it correctly.
 - ***Improving Performance and Render Logic***: After Sprint Two's completion it was evident the logic for re-drawing the `inventoryDisplay` to display the itemSlots caused significant performance issues. Initially we, used an approach which when the `inventoryComponent` triggered an event of an item being added or removed it would create new `itemSlots` and re-add them into a new table, window, and stage. This was inefficient, within this Sprint we simplified it to create an array of `itemSlot` called slots which would update each individual slot and thus, cause the display to update. This removed the need to create many new itemSlots each time and rather only updated the created classes. Further simplifications to the render stage is possible, however, will be implemented within Sprint Four.
