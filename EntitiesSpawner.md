@@ -2,7 +2,10 @@
 The entities spawner handles periodic spawning of multiple entities within the `GameArea`. The spawner can be configured in various ways to customise the quantity of entities spawned and the frequency of their spawning. 
 
 ## Configuring spawner
-The `EntitiesSpawner` class takes a list of EntitySpawner which defines its behaviour. EntitySpawner's can be configured in the following ways. The time that the spawning will occur falls randomly in the interval by [`spawnHour`, `spawnHour` ± `randomRange`]
+The `EntitiesSpawner` class takes a list of EntitySpawner which defines its behaviour. The EntitySpawners' behaviour can be customised by configuring the parameters passed to class' constructor. An explanation of how this works follows.
+
+* The time that the spawning will occur falls randomly in the interval [`spawnHour`, `spawnHour` ± `randomRange`]
+* The initial number of entities spawned in a spawn cycle is `initialSpawnCount` and will grow linearly each spawn cycle by `growthRate` until it reaches `maxSpawnCount`
 
 ## Usage
 To set up the `EntitiesSpawner`, pass it a `List<EntitySpawner>` containing all the entities that you want to spawned - configure per above section. From there, call `setGameAreas(<GameArea to spawn entities on>)` on the `EntitiesSpawner`. The spawner is now set up and can be used to spawn entities instantly or start periodic spawning. To start periodic spawning, call `startPeriodicSpawning`. To spawn entities without waiting (which you may want to do for the initial spawning when setting up the game) call `spawnNow`.
