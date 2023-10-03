@@ -29,3 +29,7 @@ Add this component to the entity.
    chicken.addComponnent(multiDropComponent)
 ```
 The chicken will now drop eggs, can be fed to drop golden eggs, and will drop meat on death.
+
+# System Overview
+The entity drops feature is handled by the following classes
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/08f91195-5f5c-482c-9f81-2dce69cfb2c6)
