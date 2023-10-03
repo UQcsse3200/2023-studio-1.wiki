@@ -1,3 +1,10 @@
+The `GameMap` class can be tested by both playtesting and JUnit tests. Using the **createTestTerrainComponent** method instead of the **createTerrainComponent** methods in the **spawnTerrain** method in the `SpaceGameArea` class can be used to load different maps into the actual game itself. This can be used to test how different tiles spawn and how the composition of tiles appears. 
+
+Both the **createTerrainComponent** and **createTestTerrainComponent** methods are tested like this, using visual confirmation of the map layout to confirm that the map spawned in correctly. This is because JUnit tests often lack all of the components necessary to create a TerrainComponent necessary for not just the terrain rendering but for the map loading. More on this and `GameMap` testing [here](https://github.com/UQcsse3200/2023-studio-1/wiki/GameMap-Test-Instances).
+
+
+
+
 To test the `GameMap` class, a dummy 4x4 map (constructed using a T`iledMapTileLayer`) was used. It was then populated with 16 tiles in a certain order.
 
 The main focus of the tests were on the `getTile`, `vectorToTileCoordinates`, `tileCoordinatesToVector`, `getTraversableTileCoordinates` and `getNonTraversableTileCoordinates` methods. 
