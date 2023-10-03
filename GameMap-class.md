@@ -27,3 +27,7 @@ The `GameMap` class has the following public functions:
 
 ## UML Diagram of Map System
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/MapSystemUML2.png)
+
+## Sequence Diagram of Map System
+The following sequence diagram is heavily simplified. It does not go into depth with the createGameTiles method, the creation of the TiledMapRenderer renderer instance, nor the utilisation of the TerrainComponent entity in the `SpaceGameArea` class.
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/GameMapSequenceDiagram.png)
