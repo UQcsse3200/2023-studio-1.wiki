@@ -1,5 +1,5 @@
 New animals can be created within the `NPCFactory`. The code below outlines the necessary components for chicken animal.
-```
+```java
   /**
    * Creates a chicken entity
    * @param player player entity
