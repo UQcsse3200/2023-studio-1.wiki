@@ -7,6 +7,8 @@ Test maps are stored in the _assets/configs/TestMaps/_. When using test maps sto
 * **DirtWithWaterBorder20x20_map.txt**: a 20x20 map of dirt tiles surrounded by DeepWater tiles that are not traversable.
 * **exampleTestMap.txt**: a 120x120 map of dirt tiles.
 
+You can create your own map files for JUnit or play testing, either through manually creating a textile and matching characters to their TerrainTile equivalents or by using a Tiled level editor program (more can be found about TerrainTiles and map loading [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Loading-the-Map)).
+
 ### Loading in a different map into the `SpaceGameArea`
 Loading in a map from the _assets/configs/TestMaps/_ folder can be done using the **createTestTerrainComponent** method. The file path is the only argument for this method. You should comment out the **createTerrainComponent** method in the **spawnTerrain** method in the `SpaceGameArea` class and replace it with the **createTestTerrainComponent** method.
 
