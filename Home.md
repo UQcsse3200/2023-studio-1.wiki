@@ -38,6 +38,11 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Plant Properties and Types](Plant-Properties-and-Types)
   * [Plant Configs](PlantConfigs)
   * [Creating Plants using PlantFactory.java](Creating-Plants-using-PlantFactory.java)
+  * [PlantAreaOfEffectComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-area-of-effect-component)
+  * [Plant info display component](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-info-display-component)
+  * [Plant mouse hover component](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-mouse-hover-component)
+  * [Plant proximity component](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-proximity-compoent)
+  
 * [[Missions (Achievements and Quests) System]]
   * [[How-to Guide: Creating a Mission]] 
   * [[How-to Guide: Creating a Reward]]
