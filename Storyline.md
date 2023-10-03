@@ -24,6 +24,8 @@ These mandatory quests (a.k.a., main quests) are completed by completing other *
 
 As rewards for completing story quests and main quests, the player is presented with one of a variety of screens. These screens are summarised in the next section.
 
+Note - If studio members would like to add their own `Quest`s to the game, we recommend they add their quests as a reward to one of the story quests (so that they are added to the game when a story quest is completed). We recommend they add them such that the added quest becomes selectable from the Alien NPC’s selectable quests UI (all story quests are automatically accepted when the `QuestReward` for each story quest is collected). This can be done by appending the `Quest` to the `questsToAdd` variable in one of the story quests. Act II and Act III are the best places to add non-story/custom quests.
+
 ## Screens
 These screens will display sprites and possibly small animations, along with text and a skip button. The text displayed on these screens will be used to convey storyline information to the player.
 
