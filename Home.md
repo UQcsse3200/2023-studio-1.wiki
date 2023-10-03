@@ -49,6 +49,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [[How-to Guide: Creating a Mission]] 
   * [[How-to Guide: Creating a Reward]]
 * [Player Ship](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Ship)
+  * [Player Ship Implementation](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Ship-Implementation)
 * [Weather and Climate System](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System)
 * [Oxygen System](https://github.com/UQcsse3200/2023-studio-1/wiki/Oxygen-System)
 * [Lighting System](Lighting-System)
