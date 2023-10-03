@@ -1,18 +1,18 @@
-The Player Ship aims to bring together most of the systems implemented in our game in a way that gives the player purpose. It will extend on already implemented tiles, items, rewards & entitites, and will work closely with the quest framework in hopes of creating a meaningful player experience. 
+The Player Ship aims to bring together most of the systems implemented in our game in a way that gives the player purpose. It extends on already implemented systems such as tiles, items, rewards & entitites, and will work closely with the quest framework in the hopes of creating a meaningful player experience. 
 
-This page details the higher level design of how components will extend on existing functionality, how they will interact with each other, and how they will interact with the quest framework & storyline.
+This page details the higher level design of how the components extend on existing functionality, how they will interact with each other, and how they will interact with the quest framework & storyline.
 
 # `Ship` Entity
-The `Ship` Entity will be a physical structure placed on the map. It will be able to be interacted with by the player, and will visually update to match its current 'repair' state. Along with the already implemented `PhysicsComponent` and `ColliderComponent`, the `Ship` Entity will contain the following new components:
+The `Ship` Entity is a physical structure placed on the map. The player is able to interact with it, and will visually update to match its current 'repair' state. Along with the already implemented `PhysicsComponent` and `ColliderComponent`, the `Ship` Entity contains the following new components:
 
 ### `ShipProgressComponent`
-This component will handle the `Ship`'s internal state of repair. It will listen for `addPart` events on the [`Ship` Entity](./Player-Ship#ship-entity), which will pass the number of [`ShipPart` Items](./Player-Ship#ship-part-item) the player is using on the ship, and increment its internal state of repair by that amount. It will also trigger a `progressUpdated` event on the [`Ship` Entity](./Player-Ship#ship-entity) along with the current state of repar for other components to use.
+This component handles the `Ship`'s internal state of repair. It listens for `addPart` events on the [`Ship` Entity](./Player-Ship#ship-entity), which will pass the number of [`ShipPart` Items](./Player-Ship#ship-part-item) the player is using on the ship, and increment its internal state of repair by that amount. It also triggers a `progressUpdated` event on the [`Ship` Entity](./Player-Ship#ship-entity) along with the current state of repair for other components to use. Certain features will be unlocked once the repair progress reaches the required threshold. 
 
 ### `ShipTimeSkipComponent`
-After a certain number of repairs is reached, the player will be able to 'sleep' through the night by interacting with the ship. This component will handle listening for the `progressUpdated` events triggered by the [`ShipProgressComponent`](./Player-Ship#shipprogresscomponent), and will 'unlock' the sleeping functionality after the threshold has been reached. It will also listen for `timeSkip` events which will be triggered by the player interacting with the ship. Once the sleeping functionality is unlocked and a `timeSkip` event is triggered, this component will handle calling the time service to skip to the next morning. 
+After a certain number of repairs is reached, the player will be able to 'sleep' through the night by interacting with the ship. This component handles listening for the `progressUpdated` events triggered by the [`ShipProgressComponent`](./Player-Ship#shipprogresscomponent), and will 'unlock' the sleeping functionality after the threshold has been reached. It also listens for `timeSkip` events which are triggered by the player interacting with the ship. Once the sleeping functionality is unlocked and a `timeSkip` event is triggered, this component will handle calling the time service to skip to the next morning. 
 
 ### `ShipAnimationController`
-This component will function as a way of visually showing the [`Ship` Entity's](./Player-Ship#ship-entity) repair state. It will listen for `progressUpdated` events, and change the current animation depending on thresholds that are reached. For sprint 3, these will be simply showing more parts of a single sprite, but in the future this would control actual animations. 
+This component functions as a way of visually showing the [`Ship` Entity's](./Player-Ship#ship-entity) repair state. It listens for `progressUpdated` events, and changes the current animation depending on thresholds that are reached. For sprint 3, these will be simply showing more parts of a single sprite, but in the future this could control actual animations. 
 
 ### `ShipLightComponent` [sprint 3 bonus]
 Similar to the sleeping functionality, once a certain number of repairs is reached the ship will be able to emit a light. This will extend on the `AuraLightComponent` with the additional functionality of handling when the light is unlocked.
@@ -21,18 +21,18 @@ Similar to the sleeping functionality, once a certain number of repairs is reach
 This component will help the player understand the ship functionality and minimise the need for multiple hotkeys for sleep, light & repair functionality.
 
 # `ShipPart` Item
-This will be an item added to the `ItemFactory`, and can be obtained either as a quest reward, or by digging up a tile with a [`ShipPartTileComponent`](./Player-Ship#shipparttilecomponent). If the player is carrying one or more of these, they can interact with the ship to increase its repair state.
+This is an item added to the `ItemFactory`, and can be obtained either as a quest reward, or by digging up a tile with a [`ShipPartTileComponent`](./Player-Ship#shipparttilecomponent). If the player is carrying one or more of these, they can interact with the ship to increase its repair state.
 
 # `ShipDebris` Entity
-Upon starting the game, a fixed amount of `ShipDebris` will be spawned around the `Ship`. It will take up the size of a block similar to a plant. `ShipDebris` can be removed ('cleared') from the map by the player using a shovel, but it does _not_ drop any items and therefore cannot be placed by the player. It will trigger a `debrisCleared` event on the `MissionManager` as clearing it will be a requirement for certain quests. 
+Upon starting the game, a fixed amount of `ShipDebris` spawns around the `Ship`. Each debris takes up the size of a block similar to a plant. `ShipDebris` can be removed ('cleared') from the map by the player using a shovel, but it does _not_ drop any items and therefore cannot be placed by the player. It triggers a `debrisCleared` event on the `MissionManager` as clearing it will be a requirement for certain quests. 
 
 When a quest reward is a [`ShipPartClue` Item](./Player-Ship#ship-part-clue-item) that generates a tile with a [`ShipPartTileComponent`](./Player-Ship#shipparttilecomponent) on the map, a `ShipDebris` Entity will also spawn on top of the tile containing a [`ShipPartTileComponent`](./Player-Ship#shiparttilecomponent) to make its position obvious to the player.
 
 # `ShipPartTileComponent`
-These tiles will generate once a player receives a [`ShipPartClue` Item](./Player-Ship#ship-part-clue-item) as a quest reward. Similar to the Crop Tiles, these will take up the space of one Terrain Tile, and are able to be interacted with through a `shovel` event. Upon a player successfully using a shovel on the tile, a [`ShipPart` Item](./Player-Ship#ship-part-item) will be dropped, and the tile destroyed. The corresponding [`ShipPartClue` Item](./Player-Ship#ship-part-clue-item) in the player's inventory will also be destroyed.
+These tiles will generate once a player receives a [`ShipPartClue` Item](./Player-Ship#ship-part-clue-item) as a quest reward. Similar to the Crop Tiles, these will take up the space of one Terrain Tile, and are able to be interacted with through a `shovel` event. Upon a player successfully using a shovel on the tile, a [`ShipPart` Item](./Player-Ship#ship-part-item) will be dropped, and the tile destroyed. The corresponding [`ShipPartClue` Item](./Player-Ship#ship-part-clue-item) in the player's inventory will also be removed.
 
 # `ShipPartClue` Item
-This will be an item added to the `ItemFactory`, and can be obtained either as a quest reward. It will have an internal state that contains a random, valid tile location for spawning an part. Upon collection by the player, the item will trigger a tile to spawn with a [`ShipPartTileComponent`](./Player-Ship#shipparttilecomponent) at its stored location. A [`ShipDebris` Entity](./Player-Ship#shipdebris-entity) will also spawn in this same location. 
+This is an item added to the `ItemFactory`, and can be obtained either as a quest reward. It has an internal state that contains a random, valid tile location for spawning an part. Upon collection by the player, the item will trigger a tile to spawn with a [`ShipPartTileComponent`](./Player-Ship#shipparttilecomponent) at its stored location. A [`ShipDebris` Entity](./Player-Ship#shipdebris-entity) will also spawn in this same location. 
 
 Currently the player will be able to find this location by seeing the [`ShipDebris` Entity](./Player-Ship#shipdebris-entity), however ideally there would be some sort of HUD that shows a user friendly location (e.g. north-west) while the player has a `ShipPartClue` Item in their inventory.
 
