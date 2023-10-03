@@ -14,14 +14,12 @@ The PlantConfigs class contains instances of the BasePlantConfig class for vario
 
 The available plant configurations include:
 
-* cosmicCob: Configuration for the Cosmic Cob plant (Food type).
+* cosmicCob: Configuration for the Cosmic Cob plant (FOOD type).
 * aloeVera: Configuration for the Aloe Vera plant (HEALTH type).
 * hammerPlant: Configuration for the Hammer Plant (REPAIR type).
-* atropaBelladonna: Configuration for the Atropa Belladonna plant (DEADLY type).
-* nicotianaTabacum: Configuration for the Nicotiana Tabacum plant (DEADLY type).
-* venusFlyTrap: Configuration for the Venus Fly Trap plant (DEFENCE type).
-* waterWeed: Configuration for the Water Weed plant (PRODUCTION type).
-* sunFlower: Configuration for the Sunflower plant (PRODUCTION type).
+* spaceSnapper: Configuration for the Space Snapper plant (DEFENCE type).
+* atomicAlgae: Configuration for the Atomic Algae plant (PRODUCTION type).
+* deadlyNightshade: Configuration for the Deadly Nightshade plant (DEADLY type).
 
 Developers can utilize these pre-defined configurations as templates when creating new instances of plants. By modifying these configurations, the behavior and attributes of various plants in the game can be adjusted easily.
 
