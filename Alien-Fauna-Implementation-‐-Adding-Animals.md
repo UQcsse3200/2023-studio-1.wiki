@@ -1,3 +1,44 @@
+New animals can be created within the NPCFactory. The code below outlines the necessary components for chicken animal.
+```
+  /**
+   * Creates a chicken entity
+   * @param player player entity
+   * @return chicken entity
+   */
+  public static Entity createChicken(Entity player) {
+    Entity chicken = createBaseAnimal(EntityType.Chicken);
+    BaseAnimalConfig config = configs.chicken;
+
+    AnimationRenderComponent animator = new AnimationRenderComponent(
+            ServiceLocator.getResourceService().getAsset("images/animals/chicken.atlas", TextureAtlas.class),
+            16f
+    );
+
+    // Add desired animations
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+    // Add desired tasks
+
+    List<SingleDropHandler> singleDropHandlers = new ArrayList<>();
+    MultiDropComponent multiDropComponent = new MultiDropComponent(singleDropHandlers, true);
+    
+    // Add drop handlers
+
+    chicken
+            .addComponent(aiTaskComponent)
+            .addComponent(multiDropComponent)
+            .addComponent(animator)
+            .addComponent(new AnimalAnimationController())
+            .addComponent(new CombatStatsComponent(10, 0))
+            .addComponent(new TamableComponent(player, config.tamingThreshold,
+                    config.tamingProbability, config.favouriteFood));
+
+    // configure components
+
+    return chicken;
+  }
+```
+
 ### Base Animal
 When creating each animal, a base animal entity is used to add components that are shared across each animal.
 <img width="1061" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/50dab88b-3df8-4021-ad1f-60d295d71560">
