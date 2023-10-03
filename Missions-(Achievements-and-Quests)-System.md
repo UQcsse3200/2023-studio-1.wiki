@@ -93,11 +93,11 @@ Below is UML overview of the core classes in the system (ignoring specific imple
 
 ![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/missionSystemUML.png)
 
-Here is a UML diagram showing the core `Quest` classes implemented for the main storyline of the game (that is, the `MainQuest`, `AutoQuest` and the `QuestReward` which triggers them). See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game.
+Here is a UML diagram showing the core `Quest` classes implemented for the main storyline of the game (that is, the `MainQuest`, `AutoQuest` and the `QuestReward` which triggers them). See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game. For more information about all of the specific `Quest` implementations for the storyline of the game, please read the [JavaDocs](https://uqcsse3200.github.io/2023-studio-1/com/csse3200/game/missions/quests/package-summary.html)
 
 ![questsUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/questsUML.png)
 
-Here is a UML diagram showing the `Reward` classes implemented for the main storyline of the game. See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game.
+Here is a UML diagram showing the `Reward` classes implemented for the main storyline of the game. See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game. For more information about all of the specific `Reward` implementations for the storyline of the game, please read the [JavaDocs](https://uqcsse3200.github.io/2023-studio-1/com/csse3200/game/missions/rewards/package-summary.html)
 
 ![rewardsUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/rewardsUML.png)
 
