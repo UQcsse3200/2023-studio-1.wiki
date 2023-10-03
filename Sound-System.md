@@ -19,13 +19,13 @@ try {
     throw new RuntimeException(e);
 }
 ```
-3. Play the sound file
+3. Play a chosen `BackgroundMusicType`
 ```java
 ServiceLocator.getSoundService().getBackgroundMusicService().play(BackgroundMusicType.NORMAL);
 ```
-4. When disposing the screen, also call dispose on the `EffectsMusicService` to free resources.
+4. When disposing the screen, also call dispose on the `BackgroundMusicService` to free resources.
 ```java
-ServiceLocator.getSoundService().getEffectsMusicService().dispose()
+ServiceLocator.getSoundService().getBackgroundMusicService().dispose()
 ```
 
 ## Sound Effects
