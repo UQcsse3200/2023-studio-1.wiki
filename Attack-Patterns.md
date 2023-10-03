@@ -35,4 +35,7 @@ In attack function, get nearest entity to oxygen eater and shoot at that directi
         super.attack();
     }
 ```
-
+# System Overview
+The diagram below outlines how this component is used in the game.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/3875b9a3-ca04-4322-9e50-e288e41aa3fb)
+This structure allows for each hostile entity to have different attack patterns, including melee attacks, and shooting projectiles in customisable ways.
