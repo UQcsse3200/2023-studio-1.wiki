@@ -10,7 +10,7 @@ To begin to tame the animal, an event listener that would listen out for the "fe
 ```
 
 ### Taming Logic
-The main logic for taming is that it uses pseudo random number generator to determine if the animal is tamed or not. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. Down below is just a code segment of the tame logic. To feed the animal, the player **must** be holding the Animal's favourite food. This info is found here 
+The main logic for taming is that it uses pseudo random number generator to determine if the animal is tamed or not. Each animal species will have different tame levels, making it easier/harder to tame a specific animal. Down below is just a code segment of the tame logic. To feed the animal, the player **must** be holding the Animal's favourite food. This info is found in [Alien Fauna Passive] (https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive)
 
 ```java 
 // Generate RNG number for taming
