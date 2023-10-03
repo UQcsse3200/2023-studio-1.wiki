@@ -6,7 +6,7 @@ Store test maps in assets/configs/TestMaps/, file paths should read "configs/Tes
 ### Loading in a different map into the `SpaceGameArea`
 s
 
-![image}(assets/wiki/Map_System/SpaceGameAreaWithTestMap.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/SpaceGameAreaWithTestMap.png)
 
 ### JUnit testing with the `GameMap` class
 s
