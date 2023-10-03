@@ -2,10 +2,10 @@ Animals in the game can drop items. This is handled by the `MultiDropComponent`.
 
 # Usage
 The following example code demonstrates how to make chickens drop periodically and on death. During entity creation in NPCFactory. Create a list of `SingleDropHandlers`, and add desired items and drops. The constructor takes in 
-- Factory function to create item
-- Number of triggers until item is dropped
-- Method to add new listener
-- Trigger that will prompt item drop
+- `createItem` Method that creates item to be dropped
+- `triggersToNextDrop` Number of triggers until item is dropped
+- `listener` Method to add new listener
+- `trigger` Trigger that will prompt item drop
 
 ```java
     List<SingleDropHandler> singleDropHandlers = new ArrayList<>();
