@@ -9,7 +9,7 @@ Test maps are stored in the _assets/configs/TestMaps/_. When using test maps sto
 
 You can create your own map files for JUnit or playtesting, either through manually creating a textile and matching characters to their TerrainTile equivalents or by using a Tiled level editor program (more can be found about TerrainTiles and map loading [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Loading-the-Map)). When creating our initial map, we used this [tile editor](https://www.mapeditor.org/). You can load tile images into the editor and assign them corresponding characters. The map can then be exported as a CSV file, which will have to be converted into a txt file for the map loading function to be able to read the provided file. You will also have to provide the x and y dimensions at the top of the txt map file. **If creating any new maps**, make sure to add them to the _assets/configs/TestMaps/_ folder and to follow the current naming convention.
 
-### Loading in a different map into the `SpaceGameArea`
+### Loading a different map into the `SpaceGameArea`
 Loading in a map from the _assets/configs/TestMaps/_ folder can be done using the **createTestTerrainComponent** method. The file path is the only argument for this method. You should comment out the **createTerrainComponent** method in the **spawnTerrain** method in the `SpaceGameArea` class and replace it with the **createTestTerrainComponent** method.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/SpaceGameAreaWithTestMap.png)
