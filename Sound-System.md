@@ -3,7 +3,7 @@ The Sound System allows you to play background music and sound effects in the ga
 See the **How to Play Sounds** section to learn how to play sounds that have already been defined, or read the **`SoundFile`**, **`BackgroundMusicService`** or **`EffectMusicService`** sections to learn more.
 
 # How to Play Sounds
-Follow the steps below to play either background music or sound effects.
+Follow the steps below to play either background music or sound effects. These steps assume that the sounds have been defined in the relevant enums.
 
 ## Background Music
 
@@ -32,6 +32,21 @@ try {
     throw new RuntimeException(e);
 }
 ```
+4. When disposing the screen, also call dispose on the `EffectsMusicService` to free resources.
+```java
+ServiceLocator.getSoundService().getEffectsMusicService().dispose()
+```
+
+# `SoundService`
+This is the parent class which encapsulates the `BackgroundMusicService` and the `EffectsMusicService`. It does not provide any additional functionality of its own. Instead it simplifies access to the two `MusicService`s
+
+The `SoundService` needs to be added to the `ServiceLocator` so that it can be accessed in the game.
+
+```java
+ServiceLocator.registerSoundService(new SoundService());
+```
+
+Instantiating the SoundService also instantiates the two `MusicService`s.
 
 # `SoundFile`
 The `SoundFile` interface is the basis upon which the `BackgroundSoundFile` and `EffectSoundFile` enums are built. It requires classes to provide one function - `getFilePath()` which allows the respective `MusicService` to load the sound file so that it is playable. 
@@ -43,6 +58,7 @@ To define a sound that is playable within the game, you need to modify either th
 # `BackgroundMusicService`
 
 # `EffectsMusicService`
+
 
 # `UML Diagram`
 The UML diagram for the Sound System shows how the different classes, interfaces and enumerations interact with each other. `EffectsMusicService` and `BackgroundMusicService` both implement `MusicService`, which are both instantiated by `SoundService`. Two enumeration files, `BackgroundSoundFile` and `BackgroundMusicType` are both called within `BackgroundMusicService` as well.
