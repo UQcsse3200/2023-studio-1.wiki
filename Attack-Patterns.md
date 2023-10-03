@@ -8,7 +8,7 @@ It is recommended to use AI tasks for movement and only add attacking behaviour 
 - `attack` - Attacks (no action by default) and schedules next attack.
 
 # Usage
-The code below outlines how to make Oxygen Eater shoot projectiles at player.
+The code below outlines how to make Oxygen Eater shoot projectiles at player. The `OxygenEaterAttackPattern` inherits from `AttackPatternComponent`.
 
 In attack function, get nearest entity to oxygen eater and shoot at that direction, call `super.attack()` to schedule next attack.
 ```java
