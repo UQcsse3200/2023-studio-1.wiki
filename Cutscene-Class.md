@@ -19,3 +19,6 @@ To actually spawn the cutscene (get it to display), you need to call the spawnCu
 Doing so will generate a cutscene like the below.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Cutscene%20Alien%20Example.PNG)
+
+## Cutscene UML Diagram
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Cutscene%20UML%20Diagram.drawio.png)
