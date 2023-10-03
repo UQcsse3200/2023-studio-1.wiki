@@ -58,7 +58,11 @@ To define a sound that is playable within the game, you need to modify either th
 # `BackgroundMusicService`
 
 # `EffectsMusicService`
+The `EffectsMusicService` handles playback for short (less than or equal to 5s) sound effects that are played from memory. 
 
+All files must ideally be in the WAV format to ensure consistent playback (looping is unstable for other file formats).
+
+There is no limit on the number of sound effects that can be loaded, but loading too many will cause performance issues, so please be judicious.
 
 # `UML Diagram`
 The UML diagram for the Sound System shows how the different classes, interfaces and enumerations interact with each other. `EffectsMusicService` and `BackgroundMusicService` both implement `MusicService`, which are both instantiated by `SoundService`. Two enumeration files, `BackgroundSoundFile` and `BackgroundMusicType` are both called within `BackgroundMusicService` as well.
