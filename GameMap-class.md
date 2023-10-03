@@ -26,4 +26,4 @@ The `GameMap` class has the following public functions:
 
 
 ## UML Diagram of Map System
-![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/MapSystemUML.png)
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/MapSystemUML2.png)
