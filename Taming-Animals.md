@@ -1,5 +1,5 @@
 ### Begin Taming
-To begin to tame the animal, an event listener was added to the game. When the "feed" event has been triggered, it will enter the main logic for taming. More information about how to add events and events listener can be found at [Event Systems](https://github.com/UQcsse3200/2023-studio-1/wiki/Event-System)
+To begin to tame the animal, an event listener that would listen out for the "feed event was added to the game. When this event has been triggered, it will enter the main logic for taming. More information about the addition of events and events listener can be found at [Event Systems](https://github.com/UQcsse3200/2023-studio-1/wiki/Event-System)
 
 
 
