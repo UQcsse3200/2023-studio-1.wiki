@@ -33,5 +33,5 @@ Detecting animals in range of player, as well as the animals detecting player / 
 Animal drops occur either periodically or due to events (such as feeding or killing an animal). This is handled by the [MultiDropComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Drops)
 
 ## Animal Spawning
-Animals can be spawned by spawning entities in `SpaceGameArea`. Animals also spawn periodically. This is handled by the [EntitySpawner](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Spawner)
+Animals can be spawned by spawning entities in `SpaceGameArea`. Animals also spawn periodically. This is handled by the [EntitySpawner](https://github.com/UQcsse3200/2023-studio-1/wiki/EntitiesSpawner)
  
