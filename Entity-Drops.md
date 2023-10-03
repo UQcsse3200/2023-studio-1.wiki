@@ -23,3 +23,9 @@ The following example code demonstrates how to make chickens drop periodically a
     singleDropHandlers.add(new SingleDropHandler(ItemFactory::createChickenMeat, 1,
             chicken.getEvents()::addListener, "death", false));
 ```
+
+Add this component to the entity.
+```java
+   chicken.addComponnent(multiDropComponent)
+```
+The chicken will now drop eggs, can be fed to drop golden eggs, and will drop meat on death.
