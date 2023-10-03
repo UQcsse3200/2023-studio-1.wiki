@@ -63,11 +63,15 @@ A maximum of 10 tracks can be loaded at any given time, with only one track play
 
 
 # `EffectsMusicService`
-The `EffectsMusicService` handles playback for short (less than or equal to 5s) sound effects that are played from memory. 
+The `EffectsMusicService` handles playback for short (less than or equal to 5s) sound effects that are played from memory. The implementation provides a convenient interface over the `Gdx.Audio.Sound` class and adds some additional management data structures.
 
 All files must ideally be in the WAV format to ensure consistent playback (looping is unstable for other file formats).
 
 There is no limit on the number of sound effects that can be loaded, but loading too many will cause performance issues, so please be judicious.
+
+Unlike the `BackgroundMusicService`, multiple `EffectSoundFile`s can be played at the same time. Moreover, multiple instances of the same `EffectSoundFile` (for example gunshots) can also be played at the same time. These instances are referred to by their `long` integer id, which is returned by the `play()` function.
+
+Due to the limitations of LibGDX, the progress of sound effects cannot be tracked. So like a gunshot, once the sound effect is played you only have very limited control over it. Looping sound effects can be controlled to some extent, because they are tracked by the `EffectsMusicService`'s internal data structure.
 
 ## Functions 
 - **`play(SoundFile soundFile, boolean looping)`**
