@@ -15,4 +15,4 @@ The below screenshot shows how the game has loaded with a different map layout, 
 **It is important to note** that creating maps that are too small while play testing may crash the game. This is because teams have designed components to fit within the original 100x100 tiled map, meaning smaller maps may have some oddities occuring.
 
 ### JUnit testing with the `GameMap` class
-s
+The **loadTestTerrain** method was added to the `GameMap` class to facilitate JUnit testing when the components necessary for TerrainComponent creation were not available. The method goes through the same processes as the **createTestTerrainComponent** method but does not create a TerrainComponent. An example of how a test `GameMap` instance is created and used can be found in the _test/com/csse3200/game/areas/terrain/GameMapTest.java_ file.
