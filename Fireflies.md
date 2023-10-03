@@ -21,6 +21,6 @@ This design wasn't seen as quite fluid enough to mimic fireflies, so another des
 ![fireflies](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/cd62cbfd-ef76-4e67-a93f-c27a799e5b61)
 
 ### Light
-The colour and size of the light was picked to output a warm and soft light but not enough to fully illuminate areas of the map. This was decided to be as they are not intended to be a light source, although they output light. They use a AuraLightComponent (LINK HERE) as this provided the necessary function / feel with minimal setup. 
+The colour and size of the light was picked to output a warm and soft light but not enough to fully illuminate areas of the map. This was decided to be as they are not intended to be a light source, although they output light. They use a [AuraLightComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/Lighting-system#auralightcomponent) as this provided the necessary function / feel with minimal setup. 
 ## Programming decisions
-Originally Fireflies would "run away" (de-spawn) from the player however this was changed as it felt better looks wise to have them around til morning / day time. They also use minimal component and use the ECS (LINK HERE) to remain consistent with other animals whilst not impacting the performance of the game allowing more fireflies to be spawned in.
+Originally Fireflies would "run away" (de-spawn) from the player however this was changed as it felt better looks wise to have them around til morning / day time. They also use minimal component and use the [ECS](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Component-System-(ECS)) to remain consistent with other animals whilst not impacting the performance of the game allowing more fireflies to be spawned in.
