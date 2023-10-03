@@ -86,13 +86,13 @@ Within the third sprint the inventory functionality and user interface was refin
 `inventoryDisplay` instances. This class was added as it allowed us to progress to the point where we could handle chests and other entities with inventories and display their inventory. Within Sprint Four, transferring via drag and drop will be added.
 - ***Inventory Component Improvements***: To further iterate on work completed in Sprint Two, `inventoryComponent` was targeted to be reworked with upgraded needs as the needed functionality had significantly changed since Sprint One. Thus, many improvements and simplifications were made to `inventoryComponent` to ensure that it would meet upgraded specifications as the scope of the game has increased. One such example of this is `pershable` items.
 
-##Sprint Three Multi-Inventory Display
+## Sprint Three Multi-Inventory Display
 
 When only a single inventory is displayed, it will be centered in the middle of the screen and the name now includes the entity type as a way to ensure that the user always knows what inventory they are looking at.
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/InventorySprint3.png)
+![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/e2bece944e8235171a2a0bd558b8c7ed2350813e/assets/wiki/InventorySprint3.png)
 
 When multiple inventory are displayed, it will display the inventory opened first above the inventory opened second. `inventoryDisplayManager`simplifies it so that one displays that are open are counted into this factoring and this allows us to neatly show the user both inventory.
-![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/6c0739a24b95f28e36852291765e2eabf95f9ec7/assets/wiki/InventorySprint3.png)
+![inventory](https://github.com/UQcsse3200/2023-studio-1/blob/e2bece944e8235171a2a0bd558b8c7ed2350813e/assets/wiki/InventorySprint3Multi.png)
 
 
 # UML Diagram
