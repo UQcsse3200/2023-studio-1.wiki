@@ -10,7 +10,6 @@ To set up the `EntitiesSpawner`, pass it a `List<EntitySpawner>` containing all 
 ## Example
 This example code takes place in `create()` of `SpaceGameArea`.
 ```
-java
 //Spawning behaviour for passive animals
     List<EntitySpawner> passiveSpawners = new ArrayList<>();
     passiveSpawners.add(new EntitySpawner(1, NPCFactory::createAstrolotl, player,
@@ -26,3 +25,4 @@ java
     passiveSpawner.spawnNow();
     passiveSpawner.startPeriodicSpawning();
 ```
+java
