@@ -1,7 +1,7 @@
 Some methods have been introduced to help create test `GameMap` instances for use in JUnit testing (to get that sweet code coverage). An additional method has also been included to load an alternate map into the `SpaceGameArea` class during player testing. The methods introduced for JUnit testing do not create a `TerrainComponent` to render the terrain since that would only add unnecessary complications. An example of how to create a test instance for JUnit testing will be shown below.
 
 ### Creating your own maps for testing
-s
+Store test maps in assets/configs/TestMaps/, file paths should read "configs/TestMaps/[map name].txt" when being passed to methods <--- need to improve.
 
 ### Loading in a different map into the `SpaceGameArea`
 s
