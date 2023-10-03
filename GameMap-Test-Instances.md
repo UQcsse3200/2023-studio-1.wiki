@@ -4,7 +4,7 @@ Some methods have been introduced to help create test `GameMap` instances for us
 Store test maps in assets/configs/TestMaps/, file paths should read "configs/TestMaps/[map name].txt" when being passed to methods <--- need to improve.
 
 ### Loading in a different map into the `SpaceGameArea`
-Loading in a map from the _assets/configs/TestMaps/_ folder can be done using the **createTestTerrainComponent** method. The file path is the only argument for this method. You should comment out the **createTerrainComponent** method in the 
+Loading in a map from the _assets/configs/TestMaps/_ folder can be done using the **createTestTerrainComponent** method. The file path is the only argument for this method. You should comment out the **createTerrainComponent** method in the **spawnTerrain** method in the `SpaceGameArea` class and replace it with the **createTestTerrainComponent** method.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Map_System/SpaceGameAreaWithTestMap.png)
 
