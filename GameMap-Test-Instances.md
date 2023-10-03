@@ -21,6 +21,7 @@ When creating `GameMap` variables to be used in JUnit tests, they should be init
 
 ***
 private static final GameMap gameMap = new GameMap(new TerrainFactory(new CameraComponent()));
+
 private static final ResourceService resourceService = new ResourceService();
 ***
 
