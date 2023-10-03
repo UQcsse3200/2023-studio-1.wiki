@@ -31,5 +31,5 @@ Hostile animals use `HostileAnimationController` instead. It inherits from `Anim
 
 # System Overview
 The animal animations are handled by the following components.
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/75cc8332-5b5d-48f2-8012-eda0554e45dd)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/19383421-a3ba-4db2-bd18-9c926a26beaf)
 
