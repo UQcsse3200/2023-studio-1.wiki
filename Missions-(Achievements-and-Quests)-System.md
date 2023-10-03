@@ -93,7 +93,7 @@ Below is UML overview of the core classes in the system (ignoring specific imple
 
 ![missionSystemUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/missionSystemUML.png)
 
-Here is a UML diagram showing the `Quest` classes implemented for the main storyline of the game. See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game.
+Here is a UML diagram showing the core `Quest` classes implemented for the main storyline of the game (that is, the `MainQuest`, `AutoQuest` and the `QuestReward` which triggers them). See the [storyline wiki page](https://github.com/UQcsse3200/2023-studio-1/wiki/Storyline) explaining how the storyline is told in the game.
 
 ![questsUML](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/uml/questsUML.png)
 
