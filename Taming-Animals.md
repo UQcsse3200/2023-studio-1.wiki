@@ -30,4 +30,4 @@ if (numTimesFed == tamingThreshold || randomDecimal > tamingProbability) {
 
 ### System Overview
 The taming feature in the game is handled by the following classes.
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/063f11c9-4864-4d9a-91cc-1ed5d9bccacc)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/7a034345-d552-4f46-8a09-1daa880c74a7)
