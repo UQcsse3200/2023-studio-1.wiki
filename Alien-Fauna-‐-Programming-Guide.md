@@ -5,7 +5,7 @@ This wiki page outlines implementation and example usage of alien fauna in the g
 ## Adding Animals
 New animals can be added in the NPCFactory. See [Adding Animals](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-Implementation-%E2%80%90-Adding-Animals).
 
-## AI Behaviour (Movement stuff)
+## Animal Movement Behaviour
 An animal's movement behaviour is dictated by adding tasks to the [AITaskComponent](https://github.com/UQcsse3200/2023-studio-1/wiki/AI).
 ### Running Away Task
 <img width="650" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7bb3622f-5050-426b-ace9-b4c16f9a43cf" >
@@ -33,5 +33,5 @@ Detecting animals in range of player, as well as the animals detecting player / 
 Animal drops occur either periodically or due to events (such as feeding or killing an animal). This is handled by the MultiDropHandler
 
 ## Animal Spawning
-Animal drops occur either periodically or due to events (such as starting a quest). This is handled by the ...
+Animal drops occur either periodically or due to events (such as starting a quest). This is handled by the EntitySpawner
  
