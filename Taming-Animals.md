@@ -27,3 +27,8 @@ if (numTimesFed == tamingThreshold || randomDecimal > tamingProbability) {
 
 ### Tamable Component UML Diagram 
 <img width="650" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/1085ae79-8f5b-471a-b89d-c6587169bb95">
+
+### System Overview
+The taming feature in the game is handled by the following classes.
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/ddc867df-136f-4793-8eda-dc90bbd461e7)
+
