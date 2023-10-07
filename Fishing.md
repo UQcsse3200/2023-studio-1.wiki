@@ -1,5 +1,5 @@
 # Fishing
-There are currently two places you can fish within Gardeners of the Galxaxy, the [ocean](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing#ocean-fishing) and the [volcano / lava pool](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class#lava) and each one has unique rewards!
+There are currently two places you can fish within Gardeners of the Galxaxy, the [ocean](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing#ocean-fishing) and the [volcano / lava pool](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing#lava-fishing) and each one has unique rewards!
 
 ## How to fish
 To fish you first need to obtain a [fishing rod](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types#fishing-rod), this is done by completing the ENTER QUEST NAME HERE. From there head to any beach of lava pool and left click to cast your rod, from there you don't need to input further unless you want to stop fishing (left click again).
