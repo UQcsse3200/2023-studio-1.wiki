@@ -1,6 +1,14 @@
 # Tools
 All art below was made by Team 1. They all fit size constraints set by the design committee, as well as complying with the colour palette set. 
 
+## Fishing Rod
+
+Purpose: 
+- To catch fish in the lava and oceans parts of the map
+
+Usage:
+- Cast the line with Left Click and wait for a fish, to cancel the cast Left Click again.
+
 ## Shovel
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Shovel-export.png" width="100" />
 
