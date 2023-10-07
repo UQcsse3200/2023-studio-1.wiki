@@ -22,3 +22,5 @@ Below is a map of the world with the [lava](https://github.com/UQcsse3200/2023-s
 ### Rewards
 The fish / items that can be caught here are as follows:
 * Lava Eel
+* Sprinkler
+* Nothing
