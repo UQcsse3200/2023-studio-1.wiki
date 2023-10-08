@@ -1,4 +1,6 @@
 # Fish
+![big_fish_grouped](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/c09f314d-c2a0-4d35-9cbb-eacd2ab26654)
+
 they go blop blop blop
 ## Ocean fish
 ###NAME HERE
