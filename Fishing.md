@@ -13,7 +13,7 @@ Below is a map of the world with the [ocean](https://github.com/UQcsse3200/2023-
 
 ### Rewards
 The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that can be caught here are as follows:
-* Salmon
+* [Fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish#Ocean-fish)
 * Any type of seed
 
 ## Lava fishing
@@ -21,6 +21,6 @@ The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that c
 Below is a map of the world with the [lava](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class#lava) highlighted
 ### Rewards
 The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that can be caught here are as follows:
-* Lava Eel
+* [Fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish#Lava-fish)
 * Sprinkler
 * Nothing
