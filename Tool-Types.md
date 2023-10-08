@@ -21,10 +21,10 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel3.gif" width="100" />
 
 Purpose:
-- Used by the player to undo actions done on the ground, i.e. remove the hoed ground or remove a [plant](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
+- Used by the player to undo actions done on the ground, i.e. remove the [hoed ground](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles) or remove a [plant](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
-- While holding the shovel, press the action key next to the soil tile to "dig" it up
+- While holding the shovel, press the action key next to the [soil tile](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles) to "dig" it up
 
 
 ## Hoe
@@ -60,7 +60,7 @@ Purpose:
 - Used by the player to water the [plants](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
-- Fill the watering can up by pressing the action key near the tap
+- Fill the watering can up by pressing the action key near the water
 - Press the action key next to the desired [plant](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 ## Scythe
