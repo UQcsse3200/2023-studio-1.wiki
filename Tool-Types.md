@@ -21,7 +21,7 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/shovel3.gif" width="100" />
 
 Purpose:
-- Used by the player to undo actions done on the ground, i.e. remove the hoed ground or remove a plant
+- Used by the player to undo actions done on the ground, i.e. remove the hoed ground or remove a [plant](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
 - While holding the shovel, press the action key next to the soil tile to "dig" it up
@@ -39,7 +39,7 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/hoe3.gif" width="100" />
 
 Purpose:
-- Used by the player to prepare the soil for planting
+- Used by the player to prepare the soil for [planting](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
 - While holding the hoe, press the action key next to the soil tile to "prepare" the ground for planting
@@ -57,11 +57,11 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/water3.gif" width="100" />
 
 Purpose:
-- Used by the player to water the plants
+- Used by the player to water the [plants](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
 - Fill the watering can up by pressing the action key near the tap
-- Press the action key next to the desired plant
+- Press the action key next to the desired [plant](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 ## Scythe
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe-export.png" width="100" />
@@ -75,7 +75,7 @@ Usage:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/scythe3.gif" width="100" />
 
 Purpose:
-- Used by the player to harvest plants
+- Used by the player to harvest [plants](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
 - Press the action key next to the ready plant and it will be chopped and ready for collection
