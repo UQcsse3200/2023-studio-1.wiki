@@ -3,7 +3,7 @@ All art below was made by Team 1. They all fit size constraints set by the desig
 
 ## Fishing Rod
 
-Purpose: 
+[Purpose:](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing) 
 - To catch fish in the lava and oceans parts of the map
 
 Usage:
