@@ -42,7 +42,7 @@ Purpose:
 - Used by the player to prepare the soil for [planting](https://github.com/UQcsse3200/2023-studio-1/wiki/Plant-Properties-and-Types)
 
 Usage:
-- While holding the hoe, press the action key next to the soil tile to "prepare" the ground for planting
+- While holding the hoe, press the action key next to the [soil tile](https://github.com/UQcsse3200/2023-studio-1/wiki/Crop-Tiles) to "prepare" the ground for planting
 - The soil will change colour to indicate it has been prepped
 
 ## Watering Can
