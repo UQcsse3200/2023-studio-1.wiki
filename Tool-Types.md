@@ -1,5 +1,5 @@
 # Tools
-All art below was made by Team 1. They all fit size constraints set by the design committee, as well as complying with the colour palette set. 
+All art below was made by Team 1 (excluding weapons (sword & gun)). They all fit size constraints set by the design committee, as well as complying with the colour palette set. 
 
 ## Fishing Rod
 
