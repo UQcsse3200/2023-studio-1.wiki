@@ -79,6 +79,13 @@
   * [Tractor](Tractor)
 </details>
 
+<details>
+  <summary>Fishing</summary>
+
+  * [Fishing](Fishing)
+  * [Fish](Fish)
+</details>
+
 [Save and Load the game](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
 
 ## Game Engine
