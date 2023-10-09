@@ -5,7 +5,7 @@ All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell t
 ## Ocean fish
 ### Netty
 
-![fish_1](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/netty.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/netty.png" width="100" />
 
 
 ### Larry
