@@ -6,55 +6,53 @@ All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell t
 ### Netty
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/netty.png" width="100" />
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Shovel-export.png" width="100" 
-
 
 ### Larry
 
-![fish_3](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/larry_the_lobster.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/larry_the_lobster.png" width="100" />
 
 ### Braydan
 
-![fish_4](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/braydan.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/braydan.png" width="100" />
 
 ### Harry
 
-![fish_5](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/harry.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/harry.png" width="100" />
 
 
 ### Mr Krabs
 
-![fish_6](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/mr_krabs.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/mr_krabs.png" width="100" />
 
 
 ### Bryton
 
-![fish_8](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/bryton.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/bryton.png" width="100" />
 
 
 
 ## Lava fish
 ### Sanders
 
-![fish_9](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/sanders.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/sanders.png" width="100" />
 
 
 ### Phar Lap
 
-![fish_10](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/phar_lap.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/phar_lap.png" width="100" />
 
 
 ### Yak 3  
 
-![fish_11](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/yak3.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/yak3.png" width="100" />
 
 
 ### Lola
 
-![fish_2](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/lola.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/lola.png" width="100" />
 
 
 ### Churchill
 
-![fish_7](https://github.com/UQcsse3200/2023-studio-1/assets/wiki/fish_wiki/churchill.png)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/churchill.png" width="100" />
 
