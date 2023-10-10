@@ -37,6 +37,7 @@
 * [PlantAreaOfEffectComponent](Plant-area-of-effect-component)
 * [Plant info display component](Plant-info-display-component)
 * [Plant mouse hover component](Plant-mouse-hover-component)
+* [Plant sound proximity component](Plant-sound-proximity-component)
 </details>
 
 <details>
