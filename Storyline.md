@@ -3,9 +3,9 @@
 15 years ago, humanity fled earth due to a world-ending calamity. Ever since, the remainder of the survivors have been aboard a ship bound for Alpha Centauri. Upon arrival, a ship called the Mothership has been searching the solar system for habitable planets. The player was a scout, looking at the habitability of one particular planet. However, an unforeseen massive solar flare fried the ship’s electronics as the player character was entering the upper atmosphere, causing them to crash down onto the surface of the planet.
 
 The story is split into 3 acts:
-- Act I (Max 5 Days) - The player is trying to gain Jarrael’s trust after crash landing and destroying their work
-- Act II (Max 10 Days) - The player is attempting to make contact with the rest of humanity after gaining Jarrael’s trust
-- Act III (15 Days) - The player is attempting to increase the oxygen content of the atmosphere enough to allow humanity to live on the planet
+- Act I (Max 3 Days) - The player is trying to gain Jarrael’s trust after crash landing and destroying their work
+- Act II (Max 6 Days) - The player is attempting to make contact with the rest of humanity after gaining Jarrael’s trust
+- Act III (8 to 9 Days) - The player is attempting to increase the oxygen content of the atmosphere enough to allow humanity to live on the planet
 
 Note the duration of each act *might* be revised by Sprint 4, since the current game’s duration is probably too long for what content is currently in the game (for a lower bound estimate, assume 2 in-game days for Act I, 2 in-game days for Act II, and 14 in-game days for Act III, then we have ~3.2 hours of playtime, which is probably a lot longer than what is fun).
 
