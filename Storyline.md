@@ -238,9 +238,9 @@ Task: Defeat 5 hostile alien creatures by letting them be eaten by fully grown `
 Rewards: Dialogue Screen, `Hammer Plant Seed` Item, `Aloe Vera Seed` Item
 
 #### Dialogue
-> “Impressive. I see you’ve inherited your species’ aggressive tendencies. Now that you’ve shown you can be trusted, there is more I must reveal to you. Come back and speak to me when you are ready. In the mean time, take these seeds - the ALOE VERA plant produces a nectar which can heal you, and the HAMMER PLANT heals nearby creatures and plants when fully grown.”
+> "Impressive. I see you've inherited your species' aggressive tendencies. Now that you've shown you can be trusted, there is more I must reveal to you. Come back and speak to me when you are ready. In the mean time, take these 3 boons. The ALOE VERA plant produces a nectar which can heal you. The HAMMER PLANT heals nearby creatures and plants when fully grown. This GUN might make dealing with hostile creatures easier."
 
-`"Impressive. {WAIT}I see you've inherited your species' aggressive tendencies. {WAIT}Now that you've shown you can be trusted, there is more I must reveal to you. {WAIT}Come back and speak to me when you are ready. In the mean time, take these seeds - the {COLOR=#76428A}ALOE VERA{COLOR=WHITE} plant produces a nectar which can heal you, and the {COLOR=#76428A}HAMMER PLANT{COLOR=WHITE} heals nearby creatures and plants when fully grown."`
+`"Impressive. {WAIT}I see you've inherited your species' aggressive tendencies. {WAIT}Now that you've shown you can be trusted, there is more I must reveal to you. {WAIT}Come back and speak to me when you are ready. {WAIT}In the mean time, take these 3 boons. {WAIT}The {COLOR=#76428A}ALOE VERA{COLOR=BLACK} plant produces a nectar which can heal you. {WAIT}The {COLOR=#76428A}HAMMER PLANT{COLOR=BLACK} heals nearby creatures and plants when fully grown. {WAIT}This {COLOR=#76428A}GUN{COLOR=BLACK} might make dealing with hostile creatures easier."`
 
 ## An Agreement
 This is a `MainQuest` which is accepted upon collecting the reward from `First Contact`. The player needs to complete `Clearing Your Mess`, `Sowing Your First Seeds`, `Reaping Your Rewards`, `Making Friends`, `Fertilising Fiesta` and `Aliens Attack`, and talk to the Alien NPC to get the next quest (`Connection`).
