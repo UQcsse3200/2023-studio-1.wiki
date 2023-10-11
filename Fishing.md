@@ -10,7 +10,7 @@ There area various fishing quests to catch [fishes](https://github.com/UQcsse320
 ## Ocean fishing
 ### Areas
 Below is a map of the world with the [ocean](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class#deep-water) highlighted
-
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/ocean_fish.png" width="100" />
 ### Rewards
 The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that can be caught here are as follows:
 * [Fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish#Ocean-fish)
