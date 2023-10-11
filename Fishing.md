@@ -19,7 +19,7 @@ The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that c
 ## Lava fishing
 ### Areas
 Below is a map of the world with the [lava](https://github.com/UQcsse3200/2023-studio-1/wiki/TerrainTile-Class#lava) highlighted  
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/ocean_fish.png" width="500" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/lava_ocean.png" width="500" />
 ### Rewards
 The [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) / items that can be caught here are as follows:
 * [Fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish#Lava-fish)
