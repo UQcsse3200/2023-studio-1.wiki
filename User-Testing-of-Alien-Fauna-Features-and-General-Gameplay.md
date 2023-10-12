@@ -17,16 +17,16 @@ The specific tasks and the questions asked to users after their completion of ea
 # Results
 ## Think-out-loud
 The results from the think-out-loud are summarised below. Similar comments are grouped together.
-|                    Feedback                    |            Context / Stage of Game            | Evidence |
-| --------------------------------------------- | --------------------------------------------- |
-| Movement speed is too slow for map size     | At the very start when users are exploring the map    |
-|                  ~                 |                  ~                 |
-|                  ~                 |                  ~                 |
 
-## 
+|                    Feedback                    |            Context / Stage of Game            | Evidence |
+| ---------------------------------------------- | --------------------------------------------- | -------- |
+| Movement speed is too slow for map size     | At the very start when users are exploring the map    |
+|                  ~                 |                  ~                 | |
+|                  ~                 |                  ~                 | |
+
+## List of tasks
 
 # Discussion and Response
-
 
 # Recommendation for Future Testing
 
