@@ -21,9 +21,10 @@ The results from the think-out-loud are summarised below. Similar comments are g
 |                    Feedback                    |            Context / Stage of Game            | Evidence |
 | ---------------------------------------------- | --------------------------------------------- | -------- |
 | Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"|
-|There is not much going on to keep players engaged| After completing first few quests but before the hostiles spawn|"This is kinda boring"|
+|There is not much going on to keep players engaged| After completing first few quests but before the hostiles spawn|"This is just a bunch of fetch quests"|
 |Controls are intuitive to use|Players were comfortable walking, accessing the inventory, and using items|No comments on difficulty regarding controls|
-|Gameplay lacks complexity|~|~|
+|The UI is overly cluttered|Throughout the game|"All the different bars are a bit much"|
+|The colour palette is too dark and may not be aethetically pleasing||"Everything looks muddy", "The colours could match better"|
 
 ## List of tasks
 
