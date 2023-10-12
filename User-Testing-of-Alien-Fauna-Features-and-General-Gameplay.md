@@ -11,10 +11,6 @@ As much of the alien fauna features are locked behind quest completion or gettin
 ## User breakdown
 The user testing was performed by four users who had no experience with the game and who were all within the age range of 20 to 22 years old. Two of the users were male and two were female. The users were all experienceed with technology and games. These users were chosen as to be as representative of the game's expected demograhpic as possible. As the game is still in very early development, the feedback of the expected demographic was prioritised as to ensure the game can at least appeal to its most likely customers. 
 
-_what makes it effective_
-
-_what you were looking to achieve from testing_
-
 ## Data collection method
 * Questions to ask for list of tasks
 
