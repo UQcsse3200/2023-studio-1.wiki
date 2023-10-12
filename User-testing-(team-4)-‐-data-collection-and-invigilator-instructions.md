@@ -12,17 +12,19 @@ User's name:
 
 
 # List of tasks and questions
-Feeding
+### Feeding - Feed a cow
 
-Taming
+### Taming - Tame a chicken
 
-Combat
+### Combat - Fight one of each hostile
 
+Questions:
 * Easy to identify hostiles?
 
-Spawning and drop rates
+### Getting drops - Obtain a golden egg
 
-Post tasks questions
+### Spawner interaction - Wait for a new hositle spawn cycle
+
+### Post tasks questions
 * Designs of animals
-
 
