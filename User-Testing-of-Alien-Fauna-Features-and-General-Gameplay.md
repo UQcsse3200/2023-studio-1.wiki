@@ -16,9 +16,8 @@ The specific tasks and the questions asked to users after their completion of ea
 
 # Collated Results
 
-# Discussion
+# Discussion and Response
 
-# Response
 
 # Recommendation for Future Testing
 
