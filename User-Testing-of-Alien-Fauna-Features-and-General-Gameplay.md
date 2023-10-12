@@ -4,10 +4,10 @@ This page documents the user testing conducted during Sprint 4 by team 4. The pr
 # Methodology
 The testing consisted of two main tasks that the users had to complete - a think-out-loud play through and a list of specific tasks that the user had to complete. The think-out-loud was conducted to test the general gameplay, and the list of tasks was conducted to test the alien fauna features. This division of the tests was necessary as the game was too long for users to play through organically and still complete all the alien fauna tasks that this report wanted to investigate. 
 
-## General Gameplay: Think-out-loud
+### General Gameplay: Think-out-loud
 The think-out-loud involved users playing the game uninterrupted from the very start, during which they were instructed to vocalise their thoughts to the testing invigilators. They were briefed before hand to emphasise times when they felt board, confused or frustrated. The invigilators noted down meaningful comments made by the users and the context in which said comment was made. Each think-out-loud lasted for five minutes.
 
-## Alien Fauna Features: List of tasks
+### Alien Fauna Features: List of tasks
 As much of the 
 
 
