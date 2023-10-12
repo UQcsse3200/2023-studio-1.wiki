@@ -6,12 +6,9 @@ User's name:
 
 |                    Comment                    |            Context / Stage of Game            |
 | --------------------------------------------- | --------------------------------------------- |
-|                                   |                                   |
-|                                   |                                   |
-|                  Content Cell                 |                  Content Cell                 |
-|                  Content Cell                 |                  Content Cell                 |
-|                  Content Cell                 |                  Content Cell                 |
-|                  Content Cell                 |                  Content Cell                 |
+|                  ~                 |                  ~                 |
+|                  ~                 |                  ~                 |
+|                  ~                 |                  ~                 |
 
 
 # List of tasks and questions
