@@ -1,0 +1,2 @@
+# Introduction
+This page documents the user testing and validation activities conducted during Sprint 4 by team 4. The testing and validation focused on both the alien fauna features and the game as a whole. The conducted trials aimed to provide feedback on the the 
