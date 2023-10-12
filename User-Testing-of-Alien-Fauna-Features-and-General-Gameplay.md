@@ -12,7 +12,7 @@ As much of the alien fauna features are locked behind quest completion or gettin
 The user testing was performed by four users who had no experience with the game and who were all within the age range of 20 to 22 years old. Two of the users were male and two were female. The users were all experienceed with technology and games. These users were chosen as to be as representative of the game's expected demograhpic as possible. As the game is still in very early development, the feedback of the expected demographic was prioritised as to ensure the game can at least appeal to its most likely customers. 
 
 ## Data collection methods
-The specific tasks and the questions asked to users after their completion of each task can be found [here](). The template used to record the think-out-loud can be found [here]().
+The specific tasks and the questions asked to users after their completion of each task can be found [here](). The template used to record the think-out-loud can be found [here](User-testing-(team-4)-‐-data-collection-and-invigilator-instructions#think-out-load-template).
 
 # Collated Results
 
