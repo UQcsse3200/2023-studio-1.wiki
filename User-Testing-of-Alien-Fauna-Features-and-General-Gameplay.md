@@ -14,7 +14,16 @@ The user testing was performed by four users who had no experience with the game
 ## Data collection methods
 The specific tasks and the questions asked to users after their completion of each task can be found [here](User-testing-(team-4)-‐-data-collection-and-invigilator-instructions#list-of-tasks). The template used to record the think-out-loud can be found [here](User-testing-(team-4)-‐-data-collection-and-invigilator-instructions#think-out-load-template).
 
-# Collated Results
+# Results
+## Think-out-loud
+The results from the think-out-loud are summarised below. Similar comments are grouped together.
+|                    Feedback                    |            Context / Stage of Game            | Evidence |
+| --------------------------------------------- | --------------------------------------------- |
+| Movement speed is too slow for map size     | At the very start when users are exploring the map    |
+|                  ~                 |                  ~                 |
+|                  ~                 |                  ~                 |
+
+## 
 
 # Discussion and Response
 
