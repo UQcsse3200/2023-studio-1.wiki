@@ -21,8 +21,9 @@ The results from the think-out-loud are summarised below. Similar comments are g
 |                    Feedback                    |            Context / Stage of Game            | Evidence |
 | ---------------------------------------------- | --------------------------------------------- | -------- |
 | Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"|
-|There is not much going on to keep players engaged| After completing first few quests |""|
-|                  ~                 |                  ~                 | |
+|There is not much going on to keep players engaged| After completing first few quests but before the hostiles spawn|"This is kinda boring"|
+|Controls are intuitive to use|Players were comfortable walking, accessing the inventory, and using items|No comments on difficulty regarding controls|
+|Gameplay lacks complexity|~|~|
 
 ## List of tasks
 
