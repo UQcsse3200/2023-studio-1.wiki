@@ -20,8 +20,8 @@ The results from the think-out-loud are summarised below. Similar comments are g
 
 |                    Feedback                    |            Context / Stage of Game            | Evidence |
 | ---------------------------------------------- | --------------------------------------------- | -------- |
-| Movement speed is too slow for map size     | At the very start when users are exploring the map    |
-|                  ~                 |                  ~                 | |
+| Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"|
+|There is not much going on to keep players engaged| After completing first few quests |""|
 |                  ~                 |                  ~                 | |
 
 ## List of tasks
