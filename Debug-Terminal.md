@@ -39,7 +39,7 @@ These are the following commands that are available in the game. These can be ac
 | `removeItem <itemName>` | This command removes an item from the player's inventory |<ul> <li> `itemName`: name of the game item</li></ul> See [here](#Remove-Item)|
 | `spawn <entity> <x> <y>` | This command will spawn a living entity at a given position | <ul><li>`entity`: name of the entity to be spawn See [here](#Spawn)</li><li>`x` and `y`: optional position argument</li></ul>|
 | `setDay <day>` | This command will set the in-game day to the given argument| <ul><li>`day`: in-game day value</li></ul>|
-| `addWeatherEvent <weatherEvent>` | This command will set the in-game weather according to the given arguments| <ul><li>`weatherEvent`: </li></ul>|
+| `addWeatherEvent <weatherEvent> <numHoursUntil> <duration> <priority> <severity>` | This command will set the in-game weather according to the given arguments| <ul><li>`weatherEvent`: </li></ul>|
 | `setTimeScale <timeScale> <numHoursUntil> <duration> <priority> <severity>` | This command will set the in-game time scale to the given argument| <ul><li>`timeScale`: in-game time scale > 0</li><li>`numHoursUntil`: hours until event</li><li>`duration`: duration of event</li><li>`priority`: priority of the event</li><li> `severity`: severity of the event</li></ul>|
 | `plant <growth stage>` | This command will set all plants in the game to a desired growth stage. | <ul><li>`seedling`: All plants become seedlings </li><li>`sprout`: All plants become sprouts </li><li>`juvenile`: All plants become juvenile </li><li>`adult`: All plants become adults </li><li>`decay`: All plants start to decay </li><li>`dead`: All plants die
 
