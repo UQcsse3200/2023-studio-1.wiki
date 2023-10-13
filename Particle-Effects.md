@@ -57,6 +57,10 @@ This method is similar to the `stopEffect()` method but instead it stops all of 
 
 In order to effectively manage the particle effects that need to be rendered in the game, they must have game-related identifiers. As the `PooledEffect` class doesn’t have this, the `ParticleEffectWrapper` class was created. This class adds `type` and `category` metadata to the `PooledEffect` allowing the `ParticleService` to easily control these effects in the `startEffect()` and `stopEffect()` methods. The category represents the broad classification of the particle effect. For instance, The category for `WeatherEvent` is represented by a String “WEATHER_EVENT” and the type is its implementation i.e. “ACID_RAIN”.
 
+# ParticleEffectComponent
+
+In order to render particle effects on entities, the `ParticleEffectComponent` was created. This component can be added to an entity and effects can be staged to render using the `startEffect()` method which takes in an effect type. This particle effect is centred on the player when created and will not follow the player. From this, the particle effect will be added to the `ParticleService` and all rendering will be handled. This effect can also be stopped using the `stopEffect()` method and the `stopAllEffects()` method.
+
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
 
