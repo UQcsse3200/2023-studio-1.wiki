@@ -15,7 +15,7 @@ The user testing was performed by four users who had no experience with the game
 The specific tasks that the users had to complete and the SUS template that they had to fill out afterward can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#list-of-tasks-and-sus-statements). The template used to record the think-aloud can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#think-aloud-template).
 
 # Results
-## Think-aloud key results
+## Think-aloud collated results
 The results from the think-aloud are summarised below. Similar comments are grouped together.
 
 |                    Feedback                    |            Context / Stage of Game            | Evidence | Insight |
