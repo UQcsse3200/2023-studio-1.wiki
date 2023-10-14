@@ -22,9 +22,14 @@
 <details>
 <summary>Animals</summary>
 
-* [Animals](Animals)
-* [Hostile Animals](Hostile-Animals)
+* [Behaviour Summary](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Behaviour-Summary)
+* [Passive Fauna](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Passive/)
+* [Hostile Fauna](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Hostile)
+* [Programming Guide](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Programming-Guide)
+* [Integration of features](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-System-Testing-%E2%80%90-Entitiy-Drops%2C-Taming%2C-Combat%2C-Spawning/
+)
 * [Fireflies](Fireflies)
+
 </details>
 
 <details>
