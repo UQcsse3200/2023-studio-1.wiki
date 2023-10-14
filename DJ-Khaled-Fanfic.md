@@ -61,7 +61,7 @@ I thought it was a good pitch but I got ignored 😢; However the positive from 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443) 
 
 #### Alternative Fireflies
-🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
+🤓 According to the lore of DJ Khaled we watches you in the night by basking in the [fireflies](https://github.com/UQcsse3200/2023-studio-1/wiki/Fireflies) and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
@@ -75,7 +75,7 @@ These both took inspiration from Jackson's earlier DJ Khaled sprites and were im
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8ba9667f-6087-4a6a-9c6c-859539b4af89)
 
 #### Cutscene
-To Plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
+To plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif)
 
 DJ Khaled himself arose from the magical summons of Jackson (Team 1). His hugging powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
@@ -100,7 +100,7 @@ An overview of the Secret Khaled System™️ is shown in the UMLs below:
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/ddd76273-9c40-4555-b24f-a223162246f4)
 
 #### Golden Fish & Golden Statue
-The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
+The Golden [Fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) [item](https://github.com/UQcsse3200/2023-studio-1/wiki/Items) implements the [placeable item framework](https://github.com/UQcsse3200/2023-studio-1/wiki/Placeables) to allow the fish to be placed on use and turn into the Golden Statue entity. 
 
 The Golden Statue uses the following components:
 * `AnimationRenderComponent` to handle its [animation](./DJ-Khaled-Fanfic#golden-fish--golden-statue)
@@ -108,14 +108,14 @@ The Golden Statue uses the following components:
 * [`DialogueComponent`](./DJ-Khaled-Fanfic#DialogueComponent) to handle triggering the ending cutscene and credits
 
 #### `DialogueComponent`
-The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black. On creation, a `cutscene` entity is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.
+The `DialogueComponent` handles the main functionality of the Golden Statue. This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final [animation](https://github.com/UQcsse3200/2023-studio-1/wiki/Animations), and finally triggering the credits screen after fading to black. On creation, a `cutscene` [entity](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Component-System-(ECS)) is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.
 
 **Interaction** 
 
 The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [dialogue](./Cutscene-Class) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
 * Removes the player from the map
 * Sets the camera to track the `cutscene` entity
-* Turns off all UI elements
+* Turns off all [UI](https://github.com/UQcsse3200/2023-studio-1/wiki/UI) elements
 * Update the component’s `waitingForCredits` state to `true`
 * Starts playing the ending animation on the `cutscene` entity
 
