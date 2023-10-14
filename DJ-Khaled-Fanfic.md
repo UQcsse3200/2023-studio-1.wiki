@@ -58,7 +58,12 @@ At first we tried to make DJ Khaled a known thing within the game but plant team
 
 I thought it was a good pitch but I got ignored 😢; However the positive from this was the concept art for DJ Khaled was later used for the now current DJ Khaled art.  
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443)
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443) 
+
+#### Alternative Fireflies
+🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
+
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
 #### Golden Fish & Golden Statue
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
@@ -87,11 +92,6 @@ An overview of the Secret Khaled System™️ is shown in the UMLs below:
 **Sequence Diagram**
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/ddd76273-9c40-4555-b24f-a223162246f4)
-
-
-#### Alternative Fireflies
-🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
-![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
 #### Golden Fish & Golden Statue
 The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
