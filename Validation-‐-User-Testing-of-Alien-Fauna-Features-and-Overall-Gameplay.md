@@ -31,6 +31,24 @@ The results from the think-aloud are summarised below. Similar comments are grou
 ## SUS key results
 The averaged SUS results for each task are listed below.
 
+1. Find cow food and feed a cow 
+* It was easy to obtain cow food - Agree
+* It was difficult to feed a cow - Strongly disagree
+
+2. Tame a chicken 
+* The chickens are too fast to catch - Disagree
+* It was easy to identify when an animal was tamed - Strongly Agree
+* It was difficult to tame a chicken - Agree
+
+3. Kill one of each hostile 
+* It was difficult to differentiate hostiles from passive fauna - Neutral
+* The combat was dynamic and fun - Disagree
+* The game would benefit from higher hostile spawn rates - Agree
+
+4. Eat an animal
+* Obtaining food was intuitive - Agree
+* It was easy to find an animal that dropped food - Disagree
+* The food made sense relative to the hunger system - Strongly Agree
 
 # Discussion and Response
 
