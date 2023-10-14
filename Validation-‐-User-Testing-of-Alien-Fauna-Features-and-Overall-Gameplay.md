@@ -12,7 +12,7 @@ To test the alien fauna features, users were required to perform a list of in-ga
 The user testing was performed by four users who had no experience with the game and who were all within the age range of 20 to 22 years old. Two of the users were male and two were female. The users were all experienceed with technology and games. These users were chosen as to be as representative of the game's expected demograhpic as possible. As the game is still in very early development, the feedback of the expected demographic was prioritised as to ensure the game can at least appeal to its most likely customers. 
 
 ## Data collection methods
-The specific tasks that the users had to complete and the SUS template that they had to fill out afterward can be found [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Validation-%E2%80%90-User-Testing-Template-for-Think%E2%80%90Aloud-and-SUS#list-of-tasks-and-sus-statements). The template used to record the think-aloud can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#think-aloud-template).
+The specific tasks that the users had to complete and the SUS template that they had to fill out afterward can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#list-of-tasks-and-sus-statements). The template used to record the think-aloud can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#think-aloud-template).
 
 # Results
 ## Think-aloud key results
@@ -29,6 +29,7 @@ The results from the think-aloud are summarised below. Similar comments are grou
 | 7. Much of the animal drops do not have a purpose | Feeding drops and collecting  passive drops from animals | "How is drinking milk different to just eating beef" | More functionality needs to be added to the items to make them stand out and justify their presence in the game |
 
 ## SUS key results
+The averaged SUS results for each task are listed below.
 
 
 # Discussion and Response
