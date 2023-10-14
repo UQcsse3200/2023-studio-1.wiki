@@ -1,5 +1,3 @@
-# Invigilator instructions
-
 # Think-out-load template
 
 User's name:
@@ -11,7 +9,7 @@ User's name:
 |                  ~                 |                  ~                 |
 
 
-# List of tasks and questions
+# List of tasks and SUS template
 ### Feeding - Feed a cow
 
 ### Taming - Tame a chicken
