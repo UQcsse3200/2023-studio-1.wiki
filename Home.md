@@ -3,6 +3,8 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 **A recommended starting place is [Getting Started](Getting-Started).**
 
+**A complete walkthrough of the game is provided [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Walkthrough).**
+
 ## Game Feature Links:
 * [Cutscenes](https://github.com/UQcsse3200/2023-studio-1/wiki/Cutscene-Class)
 * [Tile System](https://github.com/UQcsse3200/2023-studio-1/wiki/Tile-System)
