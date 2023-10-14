@@ -25,38 +25,7 @@ The **loadTestTerrain** method was added to the `GameMap` class to facilitate JU
 * An example of how a GameMap test instance is created for JUnit tests where code is interacting with the map is in the _com/csse3200/game/components/player/PlayerMovementIntegrationTest.java_ class.
 * An example of how a GameMap test instance is created for JUnit tests where a mock GameMap instance is needed is in the _com/csse3200/game/components/player/InventoryHotkeyTest.java_ class.
 
-The **loadTestTerrain** method was added to the `GameMap` class to facilitate JUnit testing when the components necessary for TerrainComponent creation were not available. The method goes through the same processes as the **createTestTerrainComponent** method but does not create a TerrainComponent. An example of how a test `GameMap` instance is created and used can be found in the _test/com/csse3200/game/areas/terrain/GameMapTest.java_ file.
-
-When creating `GameMap` variables to be used in JUnit tests, they should be initialised as static final variables. This is so they can be modified in the static @BeforeAll JUnit method. Additionally, A `ResourceService` variable should be initialised as a static final variable to allow the loading of assets necessary to create the map (dimensions are needed from the assets).
-
-***
-private static final GameMap gameMap = new GameMap(new TerrainFactory(new CameraComponent()));
-
-private static final ResourceService resourceService = new ResourceService();
-***
-
-In the @BeforeAll JUnit method (the **config** method in the `GameMapTest` class), the `ResourceService` instance should be loaded with assets and the `GameMap` instance should be used to load a test map using the **loadTestTerrain** method. A mock `TerrainComponent` instance will need to be instantiated for the **loadTestTerrain** method. This will enable using the **getTile** and other methods provided by the `GameMap` class in your JUnit tests.
-
-***
-resourceService.loadTextures(TerrainFactory.mapTextures);
-
-resourceService.loadAll();
-
-ServiceLocator.registerResourceService(resourceService);
-***
-TerrainComponent terrainComponent = mock(TerrainComponent.class);
-
-doReturn(TerrainFactory.worldTileSize).when(terrainComponent).getTileSize();
-
-gameMap.setTerrainComponent(terrainComponent);
-***
-gameMap.loadTestTerrain("configs/TestMaps/gameMapTest_map.txt");
-***
-
-At the end of your JUnit tests, in a static @AfterAll method (the **cleanUp** method in the `GameMapTest` class), the resources loaded for the test have to be unloaded. This entails using the **unloadAssets** and **dispose** methods for the `ResourceService` instance.
-
-***
-resourceService.unloadAssets(TerrainFactory.mapTextures);
-
-resourceService.dispose();
-***
+Important parts to implement to include test GameMap instances in JUnit tests:
+* In the @BeforeAll method, you need to create the test GameMap instance. It can either be mocked like in the _InventoryHotkeyTest.java_ class or instantiated with TerrainTiles like in the _PlayerMovementIntegrationTest.java_ class. This GameMap test instance is assigned to the TestGameArea instance.
+* In the @BeforeEach method, you need to register the TestGameArea instance with the ServiceLocator.
+* In the @AfterEach method, you need to clear the ServiceLocator.
