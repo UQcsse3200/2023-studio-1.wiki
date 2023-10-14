@@ -72,6 +72,8 @@ These both took inspiration from Jackson's earlier DJ Khaled sprites and were im
 
 ![gf](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/e1fe2b96-78ca-4c8a-bb3d-2a6652d1b989)
 
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8ba9667f-6087-4a6a-9c6c-859539b4af89)
+
 #### Cutscene
 To Plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif)
