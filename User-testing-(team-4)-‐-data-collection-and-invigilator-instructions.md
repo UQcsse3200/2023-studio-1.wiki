@@ -1,7 +1,8 @@
 # Think-out-load template
 
-User's name:
 
+
+|User's name: |
 |                    Comment                    |            Context / Stage of Game            |
 | --------------------------------------------- | --------------------------------------------- |
 |                  ~                 |                  ~                 |
