@@ -5,7 +5,7 @@ A key aspect of the gameplay is the presence of hostile animals, which affect th
 An indicator will be shown on the edge of the screen to direct the player in the direction of the off-screen entity. This will alert the player of the entity and thus will allow them to take the necessary actions to stop the hostile entity.
 
 ### UI Asset
-![hostile_indicator](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/1da0894d-d21f-424c-a582-fab1fefe2b53)
+![hostile_indicator](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/7495c92f-2999-42d3-87c0-696a9ec02c7c)
 
 
 ### Implementation 
@@ -33,23 +33,36 @@ In the `EntityIndicator` class, the indicator will only be visible if `EntityOnS
 If the entity is not on the screen, then the indicator will need to be updated to point in the position of the entity.
 ```java
 public void updateIndicator() {
-        Vector2 entityPosition = entity.getCenterPosition();
+        float indicatorPosX;
+        float indicatorPosY;
+
+        // Get the latest entity position and transform it to a 3D vector in on-screen units based of the camera view
+        Vector2 entityPosition = entityToTractor.getCenterPosition();
         Vector3 entityPos = new Vector3(entityPosition.x, entityPosition.y, 0);
         cameraComponent.getCamera().project(entityPos);
 
-        indicatorPosX = MathUtils.clamp(entityPos.x - OFFSET, OFFSET, 
-                     Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET);
+        // Get the center of the screen and adjust the x and y coordinates to correctly position indicator
+        Vector3 centerPosition = new Vector3((Gdx.graphics.getWidth() / 2f) + 73, (Gdx.graphics.getHeight() / 2f) + 54, 0);
 
-        indicatorPosY = MathUtils.clamp(entityPos.y - OFFSET, OFFSET, 
-                     Gdx.graphics.getHeight() - indicator.getHeight() - OFFSET);
+        // Get the distance vector to the entity, and normalise it, and get the angle to the entity
+        Vector3 toEntity = entityPos.cpy().sub(centerPosition);
+        toEntity.nor();
+        float angle = MathUtils.atan2(toEntity.y, toEntity.x);
 
-        indicator.setPosition(indicatorPosX, indicatorPosY);
+        // Calculate the new position for the indicator
+        float indicatorX = centerPosition.x + INDICATOR_DISTANCE * toEntity.x;
+        float indicatorY = centerPosition.y + INDICATOR_DISTANCE * toEntity.y;
+
+        // Set the position of the indicator
+        indicator.setPosition(indicatorX - indicator.getWidth() / 2f, indicatorY - indicator.getHeight() / 2f);
+
+        // Rotate the indicator to point toward the entity
+        // -90 is to adjust for initial rotation
+        indicator.setRotation(angle * MathUtils.radiansToDegrees - 90);
     }
 ```
 
-It will convert the entities centre position to a 3D position and then project that on the camera component. This transforms the world coordinates of the entity into screen coordinates based on the cameras view. Next it will calculate the X and Y coordinates of the indicator by clamping the position to the screen. Note that `OFFSET` is the offset of the indicator from the edge of screen so it is not touching the very edge of the screen.
-
-This ensures that the position `entityPos.X - OFFSET` is within the specified range. If the position is less than `OFFSET` then it sets the indicator to `OFFSET`. If its greater than `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET` then it is set to `Gdx.graphics.getWidth() - indicator.getWidth() - OFFSET`. This makes sure that the indicator only moves along the edge of the screen,
+This will 
 
 ### UML Diagram
 ![UML](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/d823d77d-17ae-408b-a1f7-e45c7da1bfe1)
