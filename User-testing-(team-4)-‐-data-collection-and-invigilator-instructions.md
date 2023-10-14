@@ -1,5 +1,5 @@
 # Think-out-load template
-The invigilators were to complete this table during the think-aloud. Alternatively, the think-aloud could also be recorded and the recording could then be used to fill out this table afterward.
+The invigilators were to complete this table during the think-aloud. Alternatively, the think-aloud could be recorded and the recording could then be used to fill out this table afterward.
 
 
 User's name: 
