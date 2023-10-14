@@ -35,8 +35,10 @@ And besides who doesn't love DJ Khaled!
 <details>
 <summary>Awww cmon not even going to try?!?!</summary>
 <details>
-<summary>Fine if you are that desperate :(</summary>
+<summary>Fine if you are that desperate :(</summary> 
+
 [Not telling :p](https://github.com/UQcsse3200/2023-studio-1/wiki/Nice-try)
+
 </details>
 </details>
 </details>
