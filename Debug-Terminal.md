@@ -87,6 +87,8 @@ The current implementation of the `AddWeather` command only creates two weather 
 
 * `solarSurge` - Solar Surge
 * `acidShower` - Acid Shower
+* `rainStorm` - Rain Storm
+* `blizzard` - Blizzard
 
 For more information on the meaning of the arguments given in this command, see [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Weather-and-Climate-System).
 
