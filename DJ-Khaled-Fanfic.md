@@ -14,7 +14,7 @@ You were stranded on a new planet for days and days all alone... or were you? Yo
 
 > God did!
 
-He would shout as he rode around in the [tractor](https://github.com/UQcsse3200/2023-studio-1/wiki/Tractor) or repaired your [ship](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Ship), hoping one day you could hear him. But you never did. Until one day, you found that fish. That golden (https://github.com/UQcsse3200/2023-studio-1/wiki/Fish), just by pure luck (and of course some miracle power). DJ khaled was free, but only for a short time! He needed more power, more love. And that's where you came in. You saved him! By talking to a random (https://github.com/UQcsse3200/2023-studio-1/wiki/Fish), you saved the lord and savior DJ Khaled, and in turn he saved you on his magical jet-ski. God did indeed do.
+He would shout as he rode around in the [tractor](https://github.com/UQcsse3200/2023-studio-1/wiki/Tractor) or repaired your [ship](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Ship), hoping one day you could hear him. But you never did. Until one day, you found that fish. That golden [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish), just by pure luck (and of course some miracle power). DJ khaled was free, but only for a short time! He needed more power, more love. And that's where you came in. You saved him! By talking to a random (https://github.com/UQcsse3200/2023-studio-1/wiki/Fish), you saved the lord and savior DJ Khaled, and in turn he saved you on his magical jet-ski. God did indeed do.
 
 The end <3 (I love you DJ Khaled).
  
