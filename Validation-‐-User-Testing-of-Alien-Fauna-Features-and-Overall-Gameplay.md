@@ -15,18 +15,20 @@ The user testing was performed by four users who had no experience with the game
 The specific tasks that the users had to complete and the SUS template that they had to fill out afterward can be found [here](User-testing-(team-4)-‐-data-collection-and-invigilator-instructions#list-of-tasks). The template used to record the think-aloud can be found [here](User-testing-(team-4)-‐-data-collection-and-invigilator-instructions#think-out-load-template).
 
 # Results
-## Think-aloud
+## Think-aloud results
 The results from the think-aloud are summarised below. Similar comments are grouped together.
 
-|                    Feedback                    |            Context / Stage of Game            | Evidence |
-| ---------------------------------------------- | --------------------------------------------- | -------- |
-| Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"|
-|There is not much going on to keep players engaged| After completing first few quests but before the hostiles spawn|"This is just a bunch of fetch quests"|
-|Controls are intuitive to use|Players were comfortable walking, accessing the inventory, and using items|No comments on difficulty regarding controls|
-|The UI is overly cluttered|Throughout the game|"All the different bars are a bit much"|
-|The colour palette is too dark and may not be aethetically pleasing|Throughout the game|"Everything looks muddy", "The colours could match better"|
+|                    Feedback                    |            Context / Stage of Game            | Evidence | Insight |
+| ---------------------------------------------- | --------------------------------------------- | -------- | ------- |
+| 1. Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"| The player needs a faster way to move around the map |
+| 2. There is not much going on to keep players engaged| After completing first few quests |"This is just a bunch of fetch quests"| More activity to be added to the game to keep the player engaged. This should not just be fetch quests though |
+| 3. Controls are intuitive to use|Players were comfortable walking, accessing the inventory, and using items|No comments on difficulty regarding controls| The controls do not need to be changed. |
+| 4. The UI is overly cluttered|Throughout the game|"All the different bars are a bit much"| A minimalist redesign of the UI is necessary to make it more user-friendly |
+| 5. The colour palette is too dark and may not be aethetically pleasing|Throughout the game|"Everything looks muddy", "The colours could match better"| A visual redesign of the game may be necessary. A change of colour palette should be considered. |
+| 6. The bats (hostile mob) do too much damage | After hostiles start spawning | "The bats are way too strong" | Rebalance bat damage and consider rebalancing all hostile's stats |
+| 7. Much of the animal drops do not have a purpose | Feeding drops and collecting  passive drops from animals | "How is drinking milk different to just eating beef" | More functionality needs to be added to the items to make them stand out and justify their presence in the game |
 
-## List of tasks
+## SUS results
 
 # Discussion and Response
 
