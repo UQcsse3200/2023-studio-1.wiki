@@ -56,7 +56,9 @@ I thought it was a good pitch but I got ignored 😢; However the positive from 
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
 
 #### Cutscene
-DO WE WANNA SHOW PLANNING ? THE PROGRESS OF THE ANIMATIONS, i.e. the amazing stick figures or the very early plant dj khaled’s and fireflies (fireflies can be a link cause will have above)? Early plant dj would be good coz that’s where i took the face for the fish & statue. Add it to the start of Animation & Design
+To Plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif" width="100" />  
+
 DJ Khaled himself arose from the magical summons of Jackson (Team 1). His hugging powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
 
 ![float](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/05208107-bdf7-4fbd-b0b8-cec2620dd11b)
