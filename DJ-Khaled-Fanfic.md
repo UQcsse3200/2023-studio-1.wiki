@@ -25,7 +25,12 @@ To be blunt the game has no replay-ability, you do the same missions to reach th
   <details>
 	<summary>Click to see (would be more fun if you just found it)</summary>
 
-Not telling :p
+        <details>
+	  <summary>Do you really wanna cheat that bad?</summary>
+
+          Not telling :p
+ 
+        </details>
  
   </details>
 
