@@ -36,8 +36,8 @@ The averaged SUS results for each task are listed below.
 * It was difficult to feed a cow - Strongly disagree
 
 2. Tame a chicken 
-* The chickens are too fast to catch - Disagree
-* It was easy to identify when an animal was tamed - Strongly Agree
+* The chickens are too fast to catch - Neutral
+* It was easy to understand taming and identify when an animal was tamed - Strongly Agree
 * It was difficult to tame a chicken - Agree
 
 3. Kill one of each hostile 
@@ -51,6 +51,8 @@ The averaged SUS results for each task are listed below.
 * The food made sense relative to the hunger system - Strongly Agree
 
 # Discussion and Response
+
+
 
 # Recommendation for Future Testing
 
