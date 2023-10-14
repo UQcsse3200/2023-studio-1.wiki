@@ -51,12 +51,16 @@ The averaged SUS results for each task are listed below.
 * The food made sense relative to the hunger system - Strongly Agree
 
 # Discussion and Code Improvements
+
+The user testing revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme.  Another point of feedback was that there is not much to keep the player engaged per the feedback "you need more going on to keep us on our toes". This feedback
+
+
 ## Buff system
+In response to the feedback from both the think-aloud and the SUS, team 4 implemented a new feature in sprint 4, the buff system. The buff system involved creating certain items which when consumed, provided unique buffs for the player. This system was designed to address a multitude of issues highlighted in the user testing. More specifically, the think-aloud revealed that users felt that the map was too big or that the player needed a faster way to traverse the map. Concequently, a buff to increase player speed was devised as to prevent players from getting bored when travelling long distances. Additionally, the think-aloud also highlighted that much of the fauna drops did not have any unqiue behaviour. Hence, the buff system utilised the item drops from passive fauna once tamed - the items that previously had no use. Finally, the SUS indicated that users did not find combat to be dynamic or fun. From this, buffs related to comabat were designed. With this feedback, two buffs were added to existing items for the buff system. (Golden eggs) [] now increase the players speed - to decrease travel time and make fighting fast hostiles more fun, and drinking (milk) [] now adds a strength buff - to make combat more dyanmic.
 
 ## Spawning
 
 
-The think-aloud revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme. A common theme across user feedback was that the map was too big or that the player needed a faster way to traverse the map. In response to this, team 4 implemented a way to travel faster with (golden eggs) [here]. This was rolled out as part of a larger buff update for sprint 4 which will be discussed in more detail throughout this section. Another point of feedback was that there is not much to keep the player engaged per the feedback "you need more going on to keep us on our toes". This feedback
 
 
 # Recommendation for Future Testing
