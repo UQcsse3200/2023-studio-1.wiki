@@ -74,7 +74,7 @@ These both took inspiration from Jackson's earlier DJ Khaled sprites and were im
 
 #### Cutscene
 To Plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif" width="100" />  
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif)
 
 DJ Khaled himself arose from the magical summons of Jackson (Team 1). His hugging powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
 
