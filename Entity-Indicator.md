@@ -62,7 +62,7 @@ public void updateIndicator() {
     }
 ```
 
-This will 
+This indicator will rotate in a circle around the player, pointing in the direction of the hostile entity
 
 ### UML Diagram
 ![UML](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/d823d77d-17ae-408b-a1f7-e45c7da1bfe1)
