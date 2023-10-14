@@ -29,9 +29,9 @@ To be blunt the game has no replay-ability, you do the same missions to reach th
 <details>
 <summary>For real, trust me you might have fun if you just tried!</summary>
 <details>
-<summary>Awww cmon not even going to try</summary>
+<summary>Awww cmon not even going to try?!?!</summary>
 <details>
-<summary>Fine if you are that desperate</summary>
+<summary>Fine if you are that desperate :(</summary>
 Not telling :p
 </details>
 </details>
