@@ -1,5 +1,5 @@
 # Introduction
-User testing is an important validation activity in game development that can be used to inform design decisions and improve the overall quality of the game. This page documents the user testing conducted during Sprint 4 by team 4 to validate the "Gardener's of the Galaxy" game. The primary goal of the user testing was to leverage user feedback to identify the changes that need to be made regarding design, game mechanics and usability in order to make the game as fun as possible for player. The testing focused on the alien fauna features and the overall gameplay.
+User testing is an important validation activity in game development that can be used to inform design decisions and improve the overall quality of the game. This page documents the user testing conducted during Sprint 4 by team 4 to validate the "Gardener's of the Galaxy" game. The primary goal of the user testing was to leverage user feedback to identify the changes that need to be made regarding design, game mechanics and usability in order to make the game as fun as possible for players. The testing focused on the alien fauna features and the overall gameplay.
 
 # Methodology
 The testing consisted of two main activities that the users had to complete - a think-aloud activity and a System Usability Scale (SUS) style activity. The think-aloud was conducted to test the general gameplay, and the SUS was conducted to test the alien fauna features. This division of the tests was necessary as the game was too long for users to play through sequentially and still interact with all the alien fauna features. It should be noted that the SUS activity only adapted the format of SUS and did not use the standard SUS questions. This was done to make the users' responses more specific to the game, and therefore more useful for validation of the game. The think-aloud was performed before the SUS in order to preserve the user's first impressions for the think-aloud. This was done as a think-aloud is more effective at capturing first-impressions due to it being live and less restrictive than the SUS.
@@ -36,12 +36,12 @@ The averaged SUS results for each task are listed below.
 * It was difficult to feed a cow - Strongly disagree
 
 2. Tame a chicken 
-* The chickens are too fast to catch - Neutral
+* The chickens are too fast to catch - Disagree
 * It was easy to understand taming and identify when an animal was tamed - Strongly Agree
 * It was difficult to tame a chicken - Agree
 
 3. Kill one of each hostile 
-* It was difficult to differentiate hostiles from passive fauna - Neutral
+* It was difficult to differentiate hostiles from passive fauna - Agree
 * The combat was dynamic and fun - Disagree
 * The game would benefit from higher hostile spawn rates - Strongly Agree
 
@@ -51,9 +51,9 @@ The averaged SUS results for each task are listed below.
 * The food made sense relative to the hunger system - Strongly Agree
 
 # Discussion and Code Improvements
+The results from think-aloud and SUS validation activities revealed what users liked 
 
-The user testing revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme.  Another point of feedback was that there is not much to keep the player engaged per the feedback . This feedback
-
+Some problems could not direclty be addressed by team 4 as the necessary changes to address the problems would need the entire studio's cooperation and approval from the design commitee. These problems include users finding the user interface to be too cluttered and the colour palette of the game to be too dark and muddy. These issues are of critical importance as the visual design of the game is vital in attracting players and keeping their attention. Team 4 raised these issues with the studio but could not pursue further action independently.
 
 ## Buff system
 In response to the feedback from both the think-aloud and the SUS, team 4 implemented a new feature in sprint 4, the buff system. The buff system involved creating certain items which when consumed, provided unique buffs for the player. This system was designed to address a multitude of issues highlighted in the user testing. More specifically, the think-aloud revealed that users felt that the map was too big or that the player needed a faster way to traverse the map. Concequently, a buff to increase player speed was devised as to prevent players from getting bored when travelling long distances. Additionally, the think-aloud also highlighted that much of the fauna drops did not have any unqiue behaviour. Hence, the buff system utilised the item drops from passive fauna once tamed - the items that previously had no use. Finally, the SUS indicated that users did not find combat to be dynamic or fun. From this, buffs related to comabat were designed. With this feedback, two buffs were added to existing items for the buff system. Golden eggs link now increase the players speed - to decrease travel time and make fighting fast hostiles more fun, and drinking milk now adds a strength buff - to make combat more dyanmic.
