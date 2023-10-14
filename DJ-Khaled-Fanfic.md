@@ -46,8 +46,11 @@ Not telling :p
 ## Animation and Design:
 
 #### Early Designs / Convincing
+At first we tried to make DJ Khaled a known thing within the game but plant team did not like that :(  
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/082971a9-a545-4ad4-a3b1-135d86536329)
+I thought it was a good pitch but I got ignored :(; However the positive from this was the concept art for DJ Khaled was later used for the now current DJ Khaled art.  
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443)
 
-SCREENSHOT OF THE PLANT OF DJ KHALED SPEECH AND PLANT DJ KHALED.
 
 #### Golden Fish & Golden Statue
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
