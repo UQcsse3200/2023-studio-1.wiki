@@ -26,7 +26,7 @@ This task is to test whether the chicken's running speed is too quick for player
 
 SUS evaluation statements:
 * The chickens are too fast to catch.
-* It was easy to identify when an animal was tamed.
+* It was easy to understand taming and identify when an animal was tamed.
 * It was difficult to tame a chicken.
 
 ### 3. Kill one of each hostile 
