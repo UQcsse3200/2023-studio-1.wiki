@@ -7,9 +7,10 @@ I love him so much.
   
   <h1>Contribution to health of Game and Studio:</h1>
 
+  <h1>How to get</h1>
   <details>
-    <summary><h1>How to get</h1></summary>
-  
+    <summary>Click to see (would be more fun if you just found it)</summary>
+
     Not telling :p
   
   </details>
