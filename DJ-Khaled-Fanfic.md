@@ -110,7 +110,7 @@ The `DialogueComponent` handles the main functionality of the Golden Statue.This
 
 **Interaction** 
 
-The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [dialogue](./linktot3stuff) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
+The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [dialogue](./Cutscene-Class) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
 * Removes the player from the map
 * Sets the camera to track the `cutscene` entity
 * Turns off all UI elements
