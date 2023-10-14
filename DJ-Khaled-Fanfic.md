@@ -1,37 +1,70 @@
 ![Untitled](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/7dd3732b-252b-49af-a7f5-153530d476dc)  
-I love him so much. 
+I love him so much.
 
 <details>
-  <summary>Warning: The following contains key gameplay spoilers</summary> 
-  
+  <summary>Warning: The following contains key gameplay spoilers</summary>
+ 
 ## Storyline
 Basic plot:
 DJ Khaled is like a ghost - you can only see him when conditions are correct (& fireflies sometimes..). By interacting with the ✨golden fish statue✨, you unlocked some of his power. By doing it again, his powers were fully restored and he can finally fly free.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-You were stranded on a new planet for days and days all alone... or were you? Your guardian angel - pookie bear and pro golfer DJ Khaled - was always looking out for you, making sure you were safe at every moment. Whether he was staring at you from a distance in the dark whilst being illuminated by the fireflies, or riding his jet-ski around the island just out of sight for you to see, he was there, always there. 
+You were stranded on a new planet for days and days all alone... or were you? Your guardian angel - pookie bear and pro golfer DJ Khaled - was always looking out for you, making sure you were safe at every moment. Whether he was staring at you from a distance in the dark whilst being illuminated by the fireflies, or riding his jet-ski around the island just out of sight for you to see, he was there, always there.
 
 > God did!
 
-He would shout as he rode around in the tractor or repaired your ship, hoping one day you could hear him. But you never did. Until one day, you found that fish. That golden fish, just by pure luck (and of course some miracle power). DJ khaled was free, but only for a short time! He needed more power, more love. And that's where you came in. You saved him! By talking to a random fish, you saved the lord and savior DJ Khaled, and in turn he saved you on his magical jet-ski. God did indeed do. 
+He would shout as he rode around in the tractor or repaired your ship, hoping one day you could hear him. But you never did. Until one day, you found that fish. That golden fish, just by pure luck (and of course some miracle power). DJ khaled was free, but only for a short time! He needed more power, more love. And that's where you came in. You saved him! By talking to a random fish, you saved the lord and savior DJ Khaled, and in turn he saved you on his magical jet-ski. God did indeed do.
 
-The end <3 (I love you DJ Khaled). 
-  
+The end <3 (I love you DJ Khaled).
+ 
 ## Contribution to Health of Game and Studio:
 Self explanatory.
-The game has no replay-ability, you do the same missions to reach the same goal and that is it. But what if it wasn't like that. Secret endings have been around since 1980's first starting with TX-1, an arcade based racing game, and since then it has inspired many game developers to implement them and the player to find them. So what better way is there to continue the legacy of easter eggs and secret endings then to make our own. Not only did this postivity effect the playe rexperience by providing a different mystery
+To be blunt the game has no replay-ability, you do the same missions to reach the same goal and that is it. But what if it wasn't like that. Secret endings have been around since 1980's first starting with TX-1, an arcade based racing game, and since then it has inspired many game developers to implement them and the player to find them. So what better way is there to continue the legacy of easter eggs and secret endings then to make our own. Not only did this positivity effect the player experience by providing a different mystery to encover whilst playing the game it also contributed to the overall development process as almost 10 weeks of pure 100% serious work is boring and repetitive (there are only so many tractors and among us symbols that can be made), so as a our little side quest the DJ Khaled easter egg was produced. AND I QUOTE SHOW THE MSG TEHE hahaha brilliant idea
 
 ## How to get
   <details>
-    <summary>Click to see (would be more fun if you just found it)</summary> 
+	<summary>Click to see (would be more fun if you just found it)</summary>
 
 Not telling :p
-  
+ 
   </details>
 
 ## Animation and Design:
-DJ Khaled himself arose from the magical summons of Jackson (Team 1). His powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
+#### Golden Fish & Golden Statue
+These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
+
+#### Cutscene
+DO WE WANNA SHOW PLANNING ? THE PROGRESS OF THE ANIMATIONS, i.e. the amazing stick figures or the very early plant dj khaled’s and fireflies (fireflies can be a link cause will have above)?
+DJ Khaled himself arose from the magical summons of Jackson (Team 1). His hugging powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
+
+![float](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/05208107-bdf7-4fbd-b0b8-cec2620dd11b)
+
+![hug](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/9154549b-d2da-49ac-ac03-b720b00c76d2)
+
+![jetski](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/7c3ac30c-0741-462a-84d4-b0e3cbdad99f)
 
 ## Programming choices:
+#### UML
+An overview of the Secret Khaled System™️ is shown in the UML below:
+<uml when I get to it>
+
+#### Alternative Fireflies
+🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
+FIREFLY IMAGE ANIMATIONS
+
+#### Golden Fish & Golden Statue
+The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
+
+The Golden Statue uses the following components:
+`AnimationRenderComponent` to handle its [animation](./whateverthislinkis)
+`AuraLightComponent` to handle its magical glow
+[`DialogueComponent`](./diosfiosdfh) to handle triggering the ending cutscene and credits
+
+#### `DialogueComponent`
+The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black.
+
+**Interaction**
+The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [cutscene dialogue](./linktot3stuff) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
+
 </details>
