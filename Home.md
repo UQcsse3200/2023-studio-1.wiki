@@ -37,6 +37,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Integration of features](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-System-Testing-%E2%80%90-Entitiy-Drops%2C-Taming%2C-Combat%2C-Spawning/
 )
   * [Fireflies](Fireflies)
+  * [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
 * Plants
   * [Plant Component](Plant-Component)
   * [Plant Properties and Types](Plant-Properties-and-Types)
