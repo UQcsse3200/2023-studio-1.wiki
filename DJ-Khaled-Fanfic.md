@@ -1,6 +1,5 @@
+![Untitled](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/7dd3732b-252b-49af-a7f5-153530d476dc)  
 I love him so much. 
-![Untitled](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/7dd3732b-252b-49af-a7f5-153530d476dc)
-
 
 <details>
   <summary>Warning: The following contains key gameplay spoilers</summary> 
