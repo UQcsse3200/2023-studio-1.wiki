@@ -6,7 +6,7 @@ The testing consisted of two main activities that the users had to complete - a 
 
 The think-aloud activity involved users playing the game uninterrupted, from the beginning, and vocalising their thoughts to the testing invigilators. The invigilators noted down meaningful comments made by the users and the context in which said comments were made. Each think-aloud lasted for five minutes. A think-aloud was chosen as it provides direct access to the thought process of users, which is critical in designing intuitive gameplay. Moreover, as games are driven by emotion and fun, qualitative data about the user's thoughts is key for maximising user enjoyment. It was also noted that a more rigid testing method (e.g., a questionnaire) may restrict the quantity and kind of feedback that users can provide, which is undesirable for a first impression test.
 
-To test the alien fauna features, users were required to perform a list of in-game tasks including feeding, taming, and fighting hostiles. To be comprehensive, all key animal fauna interaction was covered in these tasks. After completing each task, users completed a SUS style response sheet. The statements constituting the SUS all related to the tasks the user just completed and were designed to gather insight into the tasks enjoyability, usability and cohesion with the game. The statements also focused on areas of the alien fauna features that team 4 considered players may be very sensitive to e.g., combat difficulty. This activity was designed to provide more targeted feedback than the think-aloud by directing players to the specific tasks alien fauna tasks and having them respond to statements about enjoyability, usability and design. A more specific test than the think-aloud was performed for the alien fauna features, as team 4 developed this code and could therefore make the technical improvements corresponding to the specific feedback. Additionally, as there were many tasks to complete, a SUS was the quickest way to get through them while still providing valuable insights.
+To test the alien fauna features, users were required to perform a list of in-game tasks including feeding, taming, and fighting hostiles. To be comprehensive, all key animal fauna interaction was covered in these tasks. After completing each task, users completed a SUS style response sheet. The statements constituting the SUS all related to the tasks the user just completed and were designed to gather insight into the tasks enjoyability, usability and intuitiveness. The statements also focused on areas of the alien fauna features that team 4 considered players may be very sensitive to e.g., combat difficulty. This activity was designed to provide more targeted feedback than the think-aloud by directing players to the specific tasks alien fauna tasks and having them respond to statements about enjoyability, usability and design. A more specific test than the think-aloud was performed for the alien fauna features, as team 4 developed this code and could therefore make the technical improvements corresponding to the specific feedback. Additionally, as there were many tasks to complete, a SUS was the quickest way to get through them while still providing valuable insights.
 
 ## User breakdown
 The user testing was performed by four users who had no experience with the game and who were all within the age range of 20 to 22 years old. Two of the users were male and two were female. The users were all experienceed with technology and games. These users were chosen as to be as representative of the game's expected demograhpic as possible. As the game is still in very early development, the feedback of the expected demographic was prioritised as to ensure the game can at least appeal to its most likely customers. 
@@ -14,13 +14,13 @@ The user testing was performed by four users who had no experience with the game
 ## Data collection methods
 The specific tasks that the users had to complete and the SUS template that they had to fill out afterward can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#list-of-tasks-and-sus-statements). The template used to record the think-aloud can be found [here](Validation-‐-User-Testing-Template-for-Think‐Aloud-and-SUS#think-aloud-template).
 
-# Results
+# Collated Results
 ## Think-aloud key results
 The results from the think-aloud are summarised below. Similar comments are grouped together.
 
 |                    Feedback                    |            Context / Stage of Game            | Evidence | Insight |
 | ---------------------------------------------- | --------------------------------------------- | -------- | ------- |
-| 1. Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"| The player needs a faster way to move around the map |
+| 1. Movement speed is too slow for map size | Very start of game when users are exploring the map |"Wish the sprint was faster", "Finding the animals takes ages"| The player needs a faster way to move around the map to prevent them losing interest travelling long distances |
 | 2. There is not much going on to keep players engaged| After completing first few quests |"This is just a bunch of fetch quests"| More activity to be added to the game to keep the player engaged. This should not just be fetch quests though |
 | 3. Controls are intuitive to use|Players were comfortable walking, accessing the inventory, and using items|No comments on difficulty regarding controls| The controls do not need to be changed and future controls should follow the current scheme |
 | 4. The UI is overly cluttered|Throughout the game|"All the different bars are a bit much"| A minimalist redesign of the UI is necessary to make it more user-friendly |
@@ -28,7 +28,7 @@ The results from the think-aloud are summarised below. Similar comments are grou
 | 6. The bats (hostile mob) do too much damage | After hostiles start spawning | "The bats are way too strong" | Rebalance bat damage and consider rebalancing all hostile's stats |
 | 7. Much of the animal drops do not have a purpose | Feeding drops and collecting  passive drops from animals | "How is drinking milk different to just eating beef" | More functionality needs to be added to the items to make them stand out and justify their presence in the game |
 
-## SUS key results
+## SUS collated results
 The averaged SUS results for each task are listed below.
 
 1. Find cow food and feed a cow 
@@ -50,8 +50,13 @@ The averaged SUS results for each task are listed below.
 * It was easy to find an animal that dropped food - Disagree
 * The food made sense relative to the hunger system - Strongly Agree
 
-# Discussion and Response
+# Discussion and Code Improvements
+## Buff system
 
+## Spawning
+
+
+The think-aloud revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme. A common theme across user feedback was that the map was too big or that the player needed a faster way to traverse the map. In response to this, team 4 implemented a way to travel faster with (golden eggs) [here]. This was rolled out as part of a larger buff update for sprint 4 which will be discussed in more detail throughout this section. Another point of feedback was that there is not much to keep the player engaged per the feedback "you need more going on to keep us on our toes". This feedback
 
 
 # Recommendation for Future Testing
