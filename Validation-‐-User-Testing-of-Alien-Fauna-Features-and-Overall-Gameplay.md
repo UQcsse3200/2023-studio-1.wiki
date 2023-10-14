@@ -43,7 +43,7 @@ The averaged SUS results for each task are listed below.
 3. Kill one of each hostile 
 * It was difficult to differentiate hostiles from passive fauna - Neutral
 * The combat was dynamic and fun - Disagree
-* The game would benefit from higher hostile spawn rates - Agree
+* The game would benefit from higher hostile spawn rates - Strongly Agree
 
 4. Eat an animal
 * Obtaining food was intuitive - Agree
@@ -52,15 +52,16 @@ The averaged SUS results for each task are listed below.
 
 # Discussion and Code Improvements
 
-The user testing revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme.  Another point of feedback was that there is not much to keep the player engaged per the feedback "you need more going on to keep us on our toes". This feedback
+The user testing revealed various insights as to what users thought the game did well and did poorly. Firstly, the users found the controls to be intuitive and easy to use "__i__ key for inventory makes sense". Therefore, future control mechanisms will follow the same scheme.  Another point of feedback was that there is not much to keep the player engaged per the feedback . This feedback
 
 
 ## Buff system
 In response to the feedback from both the think-aloud and the SUS, team 4 implemented a new feature in sprint 4, the buff system. The buff system involved creating certain items which when consumed, provided unique buffs for the player. This system was designed to address a multitude of issues highlighted in the user testing. More specifically, the think-aloud revealed that users felt that the map was too big or that the player needed a faster way to traverse the map. Concequently, a buff to increase player speed was devised as to prevent players from getting bored when travelling long distances. Additionally, the think-aloud also highlighted that much of the fauna drops did not have any unqiue behaviour. Hence, the buff system utilised the item drops from passive fauna once tamed - the items that previously had no use. Finally, the SUS indicated that users did not find combat to be dynamic or fun. From this, buffs related to comabat were designed. With this feedback, two buffs were added to existing items for the buff system. Golden eggs link now increase the players speed - to decrease travel time and make fighting fast hostiles more fun, and drinking milk now adds a strength buff - to make combat more dyanmic.
 
 ## Spawning
+The spawning behaviour of both passive and hostile alien fauna was changed as a result of the think-aloud and SUS activities. The think-aloud indicated that players needed more different, engaging activities to break up the quests gameplay per the feedback "you need more stuff going on to break up the back-to-back quests". Additionally, all users responded with a Strongly Agree to the statment "The game would benefit from higher hostile spawn rates". These two points of feedback indicated that the game would benefit from increasing the hostile spawn rates as to break up the quests and keep the player engaged. Hostiles would previously spawn in discrete bunches, with large gaps between when they would spawn. Additionally, the initial spawn count was small and the spawn growth rate was small, so it would take a long time for a large amount of hostiles to spawn. This was changed to have hostiles spawn more frequently but in smaller bunches as to not overwhelm the player and become annoying. Additionally, the growth rate was changed to be higher but the maximum spawn count was decreased.
 
-
+The passive alien fauna spawning behaviour was also updated. The SUS revelaed that players found it hard to find passive animals as the average response to "It was easy to find an animal that dropped food" was Disagree. The cows and chickens did not have a very high initial spawn count, and due to the size of the map, it was difficult for players to easily find them. It was assumed that the issue was compounded by the slow movement speed per the think-aloud. To address this, the initial spawn counts of the cows and chickens were increased. The spawn growth rates and max spawn counts were kept the same as to not flood the game with too much passive fauna.
 
 
 # Recommendation for Future Testing
