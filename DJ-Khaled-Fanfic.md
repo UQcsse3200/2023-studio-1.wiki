@@ -4,23 +4,33 @@ I love him so much.
 <details>
   <summary>Warning: The following contains key gameplay spoilers</summary> 
   
-  <h2> Storyline </h2>
+## Storyline
 Basic plot:
-dj khaled is like a ghost and you can only see him when conditions are correct / fireflies sometimes. By talking / touching the fish statue you unlocked some of his power and by doing it again, he was free.
+DJ Khaled is like a ghost - you can only see him when conditions are correct (& fireflies sometimes..). By interacting with the ✨golden fish statue✨, you unlocked some of his power. By doing it again, his powers were fully restored and he can finally fly free.
+
 ------------------------------------------------------------------------------------------------------------------------------------------
-You were stranded on a new plant for days and days all alone, but were you? Your guardian angel, pookie bear and pro golfer DJ khaled was always looking out for you making sure you were safe at every moment. Whether he was staring at you from a distance in the dark whilst being illuminated from the fireflies or riding his jet-ski around the island just out of sight for you to see, he was there, always there. God did he would shout as he you rode around in the tractor or repaired your ship, hoping one day you could hear him, but you never did. Until one day you found that fish. That golden fish just by pure luck (and of course some miracle power) and then DJ khaled was free, but only for a short time he needed more power; more love, and that is where you came in. You saved him! By talking to a random fish you saved the lord and savior DJ Khaled and in turn he saved you on his magical jet-ski. God did indeed do. The end <3 (I love you DJ Khaled). 
+
+You were stranded on a new planet for days and days all alone... or were you? Your guardian angel - pookie bear and pro golfer DJ Khaled - was always looking out for you, making sure you were safe at every moment. Whether he was staring at you from a distance in the dark whilst being illuminated by the fireflies, or riding his jet-ski around the island just out of sight for you to see, he was there, always there. 
+
+> God did!
+
+he would shout as he rode around in the tractor or repaired your ship, hoping one day you could hear him. But you never did. Until one day, you found that fish. That golden fish, just by pure luck (and of course some miracle power). DJ khaled was free, but only for a short time! He needed more power, more love. And that's where you came in. You saved him! By talking to a random fish, you saved the lord and savior DJ Khaled, and in turn he saved you on his magical jet-ski. God did indeed do. 
+
+The end <3 (I love you DJ Khaled). 
   
-  <h2>Contribution to Health of Game and Studio:</h2>
+## Contribution to Health of Game and Studio:
+Self explanatory.
 
-  <h2>How to get</h2>
+## How to get
   <details>
-    <summary>Click to see (would be more fun if you just found it)</summary>
+    <summary>Click to see (would be more fun if you just found it)</summary> 
 
-    Not telling :p
+Not telling :p
   
   </details>
 
-  <h2>Animation and Design:</h2>
+## Animation and Design:
+DJ Khaled himself arose from the magical summons of Jackson (Team 1). His powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
 
-  <h2>Programming choices:</h2>
+## Programming choices:
 </details>
