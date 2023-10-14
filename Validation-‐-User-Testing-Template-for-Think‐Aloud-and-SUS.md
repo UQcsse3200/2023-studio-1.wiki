@@ -12,7 +12,7 @@ User's name:
 
 
 # List of tasks and SUS statements
-After the completion of each task, users will respond to the task's SUS statement with one of the following options: Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree.
+After the completion of each task, users will respond to the task's SUS statement with one of the following options: Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree. Once again, this activity only adapts the SUS format and does not use the standard SUS questions.
 
 ### 1. Find cow food and feed a cow 
 This task tests how difficult it is to acquire food to tame animals and how difficult it is to understand how to feed them.
