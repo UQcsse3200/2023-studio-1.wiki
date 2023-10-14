@@ -104,7 +104,8 @@ Again, the `update` method checks for the final part of the animation to be fini
 
 
 ## Collaborations
-Although many teams did not know this feature existed, a lot of teams inadvertently helped create DJ Khaled and what he has become today, so thank you Studio 1 for nurturing and helping bring life to DJ Khaled GOD DID.
+Although many teams did not know this feature existed, a lot of teams inadvertently helped create DJ Khaled and what he has become today, so thank you Studio 1 for nurturing and helping bring life to DJ Khaled GOD DID. IMAGE HERE
+
 ![giphy](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/f33db3cb-5839-4eaf-8907-99883f56f053)
 
 </details>
