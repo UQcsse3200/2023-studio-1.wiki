@@ -59,8 +59,9 @@ DJ Khaled himself arose from the magical summons of Jackson (Team 1). His huggin
 
 ## Programming choices:
 #### UML
-An overview of the Secret Khaled System™️ is shown in the UML below:
-<uml when I get to it>
+An overview of the Secret Khaled System™️ is shown in the UMLs below:
+<class uml when I get to it>
+<sequence uml???? perhaps>
 
 #### Alternative Fireflies
 🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
@@ -75,9 +76,23 @@ The Golden Statue uses the following components:
 [`DialogueComponent`](./diosfiosdfh) to handle triggering the ending cutscene and credits
 
 #### `DialogueComponent`
-The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black.
+The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black. On creation, a `cutscene` entity is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.y is this so hard to explain in english, looks fine to be honest
 
 **Interaction**
-The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [cutscene dialogue](./linktot3stuff) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
+The component listens for the `”interact”` event on the Golden Statue entity. The first time a player interacts with the statue, a [dialogue](./linktot3stuff) will open and the component’s `talked` state gets updated to `true`. The next time the `”interact”` listener runs, the component 
+Removes the player from the map
+Sets the camera to track the `cutscene` entity
+Turns off all UI elements
+Update the component’s `waitingForCredits` state to `true`
+Starts playing the ending animation on the `cutscene` entity
+
+**Ending Animation & Credits**
+The component’s `update` method handles checking whether the first part of the cutscene animation has finished playing by checking `waitingForCredits && cutscene.getComponent(AnimationRenderComponent.class).isFinished()`. Once this is `true`, a life changing sound effect gets played, the component’s `waitingForGodDid` state is updated to `true`, and the final part of the animation is started on the `cutscene` entity. 
+
+Again, the `update` method checks for the final part of the animation to be finished. Once done, the screen is dimmed and the `”creditScreen`” event is triggered on the game’s `MissionManager` to switch the screen to the ending credits. For the dimming to be possible, the component had to extend the `UIComponent` class to get access to the rendering `stage` (credit to Team 3 for figuring this out for their dialogues).
+
+
+## Collaborations
+Although many teams did not know this feature existed, a lot of teams inadvertently helped create DJ Khaled and what he has become today, so thank you Studio 1 for nurturing and helping bring life to DJ Khaled GOD DID. IMAGE HERE
 
 </details>
