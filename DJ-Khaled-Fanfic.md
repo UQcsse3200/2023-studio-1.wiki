@@ -20,8 +20,12 @@ The end <3 (I love you DJ Khaled).
  
 ## Contribution to Health of Game and Studio:
 Self explanatory.
-To be blunt the game has no replay-ability, you do the same missions to reach the same goal and that is it. But what if it wasn't like that. Secret endings have been around since 1980's first starting with TX-1, an arcade based racing game, and since then it has inspired many game developers to implement them and the player to find them. So what better way is there to continue the legacy of easter eggs and secret endings then to make our own. Not only did this positivity effect the player experience by providing a different mystery to encover whilst playing the game it also contributed to the overall development process as almost 10 weeks of pure 100% serious work is boring and repetitive (there are only so many [tractors](https://github.com/UQcsse3200/2023-studio-1/wiki/Tractor) and among us symbols that can be made), so as a our little side quest the DJ Khaled easter egg was produced. AND I QUOTE ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/9069546f-871d-4b55-ba24-7b028f719851)  
+To be blunt the game has no replay-ability, you do the same missions to reach the same goal and that is it. But what if it wasn't like that. Secret endings have been around since 1980's first starting with TX-1, an arcade based racing game, and since then it has inspired many game developers to implement them and the player to find them. So what better way is there to continue the legacy of easter eggs and secret endings then to make our own. Not only did this positivity effect the player experience by providing a different mystery to encover whilst playing the game it also contributed to the overall development process as almost 10 weeks of pure 100% serious work is boring and repetitive (there are only so many [tractors](https://github.com/UQcsse3200/2023-studio-1/wiki/Tractor) and among us symbols that can be made), so as a our little side quest the DJ Khaled easter egg was produced. AND I QUOTE 
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/9069546f-871d-4b55-ba24-7b028f719851)  
+
 And besides who doesn't love DJ Khaled!  
+
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/bbc9003b-20c9-4929-83da-fd8463cee5ba)  
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/46b70684-117b-416d-8189-ad57e84c2a8c)  
 
@@ -49,10 +53,12 @@ And besides who doesn't love DJ Khaled!
 
 #### Early Designs / Convincing
 At first we tried to make DJ Khaled a known thing within the game but plant team did not like that :(  
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/082971a9-a545-4ad4-a3b1-135d86536329)
-I thought it was a good pitch but I got ignored 😢; However the positive from this was the concept art for DJ Khaled was later used for the now current DJ Khaled art.  
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443)
 
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/082971a9-a545-4ad4-a3b1-135d86536329)
+
+I thought it was a good pitch but I got ignored 😢; However the positive from this was the concept art for DJ Khaled was later used for the now current DJ Khaled art.  
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443)
 
 #### Golden Fish & Golden Statue
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
@@ -73,20 +79,27 @@ DJ Khaled himself arose from the magical summons of Jackson (Team 1). His huggin
 ## Programming choices:
 #### UML
 An overview of the Secret Khaled System™️ is shown in the UMLs below:
-<class uml when I get to it>
-<sequence uml???? perhaps>
+
+**Class Diagram**
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/d562d486-484f-4058-a9f6-4818611d9536)
+
+**Sequence Diagram**
+
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/ddd76273-9c40-4555-b24f-a223162246f4)
+
 
 #### Alternative Fireflies
 🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif" width="100" />  
+![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
 #### Golden Fish & Golden Statue
 The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
 
 The Golden Statue uses the following components:
-`AnimationRenderComponent` to handle its [animation](./whateverthislinkis)
-`AuraLightComponent` to handle its magical glow
-[`DialogueComponent`](./diosfiosdfh) to handle triggering the ending cutscene and credits
+* `AnimationRenderComponent` to handle its [animation](./whateverthislinkis)
+* `AuraLightComponent` to handle its magical glow
+* [`DialogueComponent`](./diosfiosdfh) to handle triggering the ending cutscene and credits
 
 #### `DialogueComponent`
 The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black. On creation, a `cutscene` entity is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.y is this so hard to explain in english, looks fine to be honest
