@@ -7,7 +7,6 @@ I love him so much.
 
 
   <details>
-
     <summary>How to get</summary> 
   
     Not telling :p
