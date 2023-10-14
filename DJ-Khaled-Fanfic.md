@@ -20,6 +20,7 @@ The end <3 (I love you DJ Khaled).
   
 ## Contribution to Health of Game and Studio:
 Self explanatory.
+The game has no replay-ability, you do the same missions to reach the same goal and that is it. But what if it wasn't like that. Secret endings have been around since 1980's first starting with TX-1, an arcade based racing game, and since then it has inspired many game developers to implement them and the player to find them. So what better way is there to continue the legacy of easter eggs and secret endings then to make our own. Not only did this postivity effect the playe rexperience by providing a different mystery
 
 ## How to get
   <details>
