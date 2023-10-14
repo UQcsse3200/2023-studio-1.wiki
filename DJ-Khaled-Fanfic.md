@@ -66,7 +66,7 @@ I thought it was a good pitch but I got ignored 😢; However the positive from 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
 #### Golden Fish & Golden Statue
-These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
+These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets (Dialogue statue sprite (last one) was done by Team 1).
 
 ![gfi](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/df0385ff-6bd4-4024-a760-47954dfe1db1)
 
