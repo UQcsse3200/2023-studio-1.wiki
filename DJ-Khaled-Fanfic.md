@@ -5,7 +5,7 @@ I love him so much.
   
   <h1> Storyline </h1>
   
-  <h1>Contribution to health of Game and Studio:</h1>
+  <h1>Contribution to Health of Game and Studio:</h1>
 
   <h1>How to get</h1>
   <details>
