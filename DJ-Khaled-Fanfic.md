@@ -7,8 +7,8 @@ I love him so much.
 
 
   <details>
-# How to get
-    <summary></summary> 
+
+    <summary>How to get</summary> 
   
     Not telling :p
   
