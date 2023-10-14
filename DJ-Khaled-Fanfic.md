@@ -76,7 +76,7 @@ An overview of the Secret Khaled System™️ is shown in the UMLs below:
 
 #### Alternative Fireflies
 🤓 According to the lore of DJ Khaled we watches you in the night by basking in the fireflies and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
-FIREFLY IMAGE ANIMATIONS
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif" width="100" />  
 
 #### Golden Fish & Golden Statue
 The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
