@@ -4,5 +4,13 @@ I love him so much.
   <summary>Warning: The following contains key gameplay spoilers</summary> 
   
   dj k ftw
+
+
+  <details>
+    <summary># How to get</summary> 
+  
+    Not telling :p
+  
+  </details>
   
 </details>
