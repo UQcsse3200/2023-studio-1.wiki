@@ -2,7 +2,7 @@
 I love him so much.
 
 <details>
-  <summary>Warning: The following contains key gameplay spoilers (tutos pls click to see content for marking 🙏)</summary>
+  <summary>Warning: The following contains key gameplay spoilers (tutors pls click to see content for marking 🙏)</summary>
  
 ## Storyline
 Basic plot:
