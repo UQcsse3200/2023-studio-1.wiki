@@ -101,9 +101,9 @@ An overview of the Secret Khaled System™️ is shown in the UMLs below:
 The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
 
 The Golden Statue uses the following components:
-* `AnimationRenderComponent` to handle its [animation](./golden-fish--golden-statue)
+* `AnimationRenderComponent` to handle its [animation](./DJ-Khaled-Fanfic#golden-fish--golden-statue)
 * `AuraLightComponent` to handle its magical glow
-* [`DialogueComponent`](./DialogueComponent) to handle triggering the ending cutscene and credits
+* [`DialogueComponent`](./DJ-Khaled-Fanfic#DialogueComponent) to handle triggering the ending cutscene and credits
 
 #### `DialogueComponent`
 The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black. On creation, a `cutscene` entity is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.
