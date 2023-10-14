@@ -42,8 +42,8 @@ Not telling :p
 </details>
 </details>
 </details>
-## Animation and Design:
-#### Early Designs / Convincing
+## Animation and Design:  
+#### Early Designs / Convincing  
 SCREENSHOT OF THE PLANT OF DJ KHALED SPEECH AND PLANT DJ KHALED.
 
 #### Golden Fish & Golden Statue
