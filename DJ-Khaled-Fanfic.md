@@ -13,4 +13,9 @@ I love him so much.
   
   </details>
   
+  Contribution to health of Game and Studio:
+
+  Animation and Design:
+
+  Programming choices:
 </details>
