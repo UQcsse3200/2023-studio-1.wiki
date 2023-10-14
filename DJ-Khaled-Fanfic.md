@@ -68,6 +68,10 @@ I thought it was a good pitch but I got ignored 😢; However the positive from 
 #### Golden Fish & Golden Statue
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
 
+![gfi](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/df0385ff-6bd4-4024-a760-47954dfe1db1)
+
+![gf](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/e1fe2b96-78ca-4c8a-bb3d-2a6652d1b989)
+
 #### Cutscene
 To Plan out the cutscene Team 1 did a rough draft which would be adapted by team 2 for obvious reasons (lack of artistic ability).  
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/Sprite-0001.gif" width="100" />  
@@ -97,9 +101,9 @@ An overview of the Secret Khaled System™️ is shown in the UMLs below:
 The Golden Fish item implements the placeable item framework to allow the fish to be placed on use and turn into the Golden Statue entity. 
 
 The Golden Statue uses the following components:
-* `AnimationRenderComponent` to handle its [animation](./whateverthislinkis)
+* `AnimationRenderComponent` to handle its [animation](./golden-fish--golden-statue)
 * `AuraLightComponent` to handle its magical glow
-* [`DialogueComponent`](./diosfiosdfh) to handle triggering the ending cutscene and credits
+* [`DialogueComponent`](./DialogueComponent) to handle triggering the ending cutscene and credits
 
 #### `DialogueComponent`
 The `DialogueComponent` handles the main functionality of the Golden Statue.This includes tracking the state of how many times the player has interacted with it, generating & displaying a dialogue, triggering the final animation, and finally triggering the credits screen after fading to black. On creation, a `cutscene` entity is added to the component to handle playing the ending animation as it is a larger size than the statue’s animations.
