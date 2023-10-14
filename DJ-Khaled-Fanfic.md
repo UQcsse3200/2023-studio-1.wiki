@@ -42,13 +42,15 @@ Not telling :p
 </details>
 </details>
 </details>
-
 ## Animation and Design:
+#### Early Designs / Convincing
+SCREENSHOT OF THE PLANT OF DJ KHALED SPEECH AND PLANT DJ KHALED.
+
 #### Golden Fish & Golden Statue
 These both took inspiration from Jackson's earlier DJ Khaled sprites and were implemented by Liv. Ali (Team 2) added some stylistic updates to match the rest of the game’s art assets.
 
 #### Cutscene
-DO WE WANNA SHOW PLANNING ? THE PROGRESS OF THE ANIMATIONS, i.e. the amazing stick figures or the very early plant dj khaled’s and fireflies (fireflies can be a link cause will have above)?
+DO WE WANNA SHOW PLANNING ? THE PROGRESS OF THE ANIMATIONS, i.e. the amazing stick figures or the very early plant dj khaled’s and fireflies (fireflies can be a link cause will have above)? Early plant dj would be good coz that’s where i took the face for the fish & statue. Add it to the start of Animation & Design
 DJ Khaled himself arose from the magical summons of Jackson (Team 1). His hugging powers manifested a magical jetski crafted by Liv (Team 2), who also helped guide the path for DJ K and the player to fly off into the sunset. 
 
 ![float](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/05208107-bdf7-4fbd-b0b8-cec2620dd11b)
@@ -56,6 +58,7 @@ DJ Khaled himself arose from the magical summons of Jackson (Team 1). His huggin
 ![hug](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/9154549b-d2da-49ac-ac03-b720b00c76d2)
 
 ![jetski](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/7c3ac30c-0741-462a-84d4-b0e3cbdad99f)
+
 
 ## Programming choices:
 #### UML
