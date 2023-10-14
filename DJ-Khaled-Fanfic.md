@@ -8,7 +8,7 @@ I love him so much.
   <h1>Contribution to health of Game and Studio:</h1>
 
   <details>
-    <h1><summary>How to get</summary></h1>
+    <summary><h1>How to get</h1></summary>
   
     Not telling :p
   
