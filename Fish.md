@@ -1,5 +1,5 @@
 # Fish
-![big_fish_grouped](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/c09f314d-c2a0-4d35-9cbb-eacd2ab26654)
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/fish_grouped-export.png" width="100" /> 
 
 All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell the team 1 fish (quality is worse :( ))
 ## Ocean fish
