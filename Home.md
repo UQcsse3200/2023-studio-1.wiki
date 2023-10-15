@@ -59,6 +59,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Lighting System](Lighting-System)
 * [Particle Effects](Particle-Effects)
 * [Save Load](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
+* [Discord Rich Presence](https://github.com/UQcsse3200/2023-studio-1/wiki/Discord-Rich-Presence)
 
 
 
