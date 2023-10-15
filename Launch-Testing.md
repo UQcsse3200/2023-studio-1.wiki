@@ -38,7 +38,9 @@ The test can be summarised as such:
 4. Move mouse to position (640, 417) and click for 'new game' 
 5. Wait 10 seconds to ensure the UI has updated to the intro animation
 6. Move mouse position to (640,790) and click for 'continue'
-7. Wait 35 seconds for world to load.
-8. Take a screenshot of the entire (virtual) screen.
-9. Kill gradle, the game, Xvfb and any other spawned processes.
-10. Check if the string 'Exception' has shown up in the game.log file - if it has, print out the last 30 lines exit with a non-zero exit code.
+7. Wait 12s for crash animation to play.
+8. Move mouse position to (640,512) and click for 'awaken'
+9. Wait 35 seconds for world to load.
+10. Take a screenshot of the entire (virtual) screen.
+11. Kill gradle, the game, Xvfb and any other spawned processes.
+12. Check if the string 'Exception' has shown up in the game.log file - if it has, print out the last 30 lines exit with a non-zero exit code.
