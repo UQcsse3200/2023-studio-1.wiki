@@ -12,6 +12,10 @@ Within the image below, an annotated description of each of the aspects of the r
 ![Discord Rich Presence and its roles](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/3b88db7c28cfbc37df94469a9c7acddca780224f/assets/wiki/Discord%20Activity%20Outlined.png)
 
 ### Current Implementation
+
+Currently, the implementation was chosen to be only use the necessary sections, specifically, it was chosen to show no detail or small image. This was because these were redundant, took up more space while not conveying any important information as well as extending the text beyond the new icon designed by Team 2. This can be easily changed by updating the `DiscordActivity` class.
+
+![Current Implentation of Discord Activity](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/fba671de66b6cd751f5164f93c1a0ebc8fec9bfb/assets/wiki/discord_activity/Discord%20Activity%20Main.png)
   
 ## UML Diagram
 ![Discord Activity UML Diagram](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/e595833bda661a6b98805aba694b0430a2b74b86/assets/wiki/Discord%20Activity%20UML.png)
