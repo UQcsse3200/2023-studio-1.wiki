@@ -8,8 +8,8 @@ All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell t
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/netty.png" width="100" />  
 
 Description : "A thicc fish!"  
-Food:  
-Health:   
+Food: +5 
+Health: ~0  
 
 
 ### Larry
@@ -17,8 +17,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/larry_the_lobster.png" width="100" />   
 
 Description : "LIGHTWEIGHT BABY!"  
-Food:  
-Health:   
+Food: +5 
+Health: ~0    
 
 
 ### Braydan
@@ -26,8 +26,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/braydan.png" width="100" />  
 
 Description : "A somewhat thicc fish that loves seaweed"  
-Food:  
-Health:  
+Food: +5 
+Health: ~0  
 
 
 ### Harry
@@ -35,8 +35,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/harry.png" width="100" />  
 
 Description : "HARRY!"  
-Food:  
-Health:   
+Food: +5 
+Health: ~0  
 
 
 ### Mr Krabs
@@ -44,8 +44,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/mr_krabs.png" width="100" />    
 
 Description : "A delicate krab that loves money"  
-Food:  
-Health: 
+Food: +5 
+Health: ~0  
 
 
 ### Bryton
@@ -53,8 +53,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/bryton.png" width="100" />  
 
 Description : "A easily distracted fish that sometimes struggles."  
-Food:  
-Health:   
+Food: +5 
+Health: ~0    
 
 
 ## Lava fish
@@ -63,8 +63,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/sanders.png" width="100" />   
 
 Description : "Tastes like chicken"  
-Food:  
-Health:   
+Food: +5 
+Health: ~0    
 
 
 ### Phar Lap
@@ -72,8 +72,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/phar_lap.png" width="100" />   
 
 Description : "Fast asf boi"   
-Food:  
-Health:  
+Food: +5 
+Health: ~0  
 
 
 ### Yak 3  
@@ -81,8 +81,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/yak3.png" width="100" />  
 
 Description : "BRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"  
-Food:  
-Health: 
+Food: +5 
+Health: ~0  
 
 
 ### Lola
@@ -90,8 +90,8 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/lola.png" width="100" />  
 
 Description : "smash"  
-Food:  
-Health:  
+Food: +5 
+Health: ~0  
 
 
 ### Churchill
@@ -99,5 +99,5 @@ Health:
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/churchill.png" width="100" />  
 
 Description : "The best argument against democracy is a five-minute conversation with the average voter."  
-Food:  
-Health:   
+Food: +5 
+Health: ~0  
