@@ -92,6 +92,7 @@
 </details>
 
 [Save and Load the game](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
+[Discord Rich Presence](https://github.com/UQcsse3200/2023-studio-1/wiki/Discord-Rich-Presence)
 
 ## Game Engine
 [Getting Started](Getting-Started)
