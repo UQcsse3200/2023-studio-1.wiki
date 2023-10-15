@@ -3,8 +3,8 @@ User testing can provide valuable insight into player experiences and game effec
 
 # Methodology
 ## Goals for Users
-The following goals were set for participants to cover a range of player interactions and determine a level of success.
-* Able to move using the WASD keys within 10 seconds of starting the game
+The following goals were set for participants to cover a range of player interactions and determine a level of success. Participants were not told they had to complete these goals, as it is important to test that the game communicates these aspects effectively to the user.
+* Able to move using the WASD keys within 30 seconds of starting the game
 * Attempt using SHIFT to sprint after walking for a while, and correctly understand that SHIFT makes the player faster
 * Conceptually understands that walking on different types of tiles has a different walkspeed (or block walking), and chooses paths accordingly
 These first three goals measure how well-integrated (e.g. with the tile system), effective and usable the player's movement actions are
@@ -15,31 +15,59 @@ This goal also measures player integration - this time with tools, inventory and
 * Conceptually understands completing, redeeming and receiving quests from the questgiver
 * After completing a quest and trying to redeem it, is able to redeem the quest within 1 minute
 * Is successful in starting the main gameplay loop of farming and completing quests without much confusion and no frustration
-This is another goal measuring how well the game's purpose and storyline is communicated to the player, and generally will reveal any flaws prior to starting Act II of the game (which introduces combat and will be untested here).
+This is another goal measuring how well the game's purpose and storyline is communicated to the player, and generally will reveal any flaws prior to starting Act II of the game (which will be untested here).
 
-As the player completes all of Act I to achieve the following, it is expected that several other insights into different features such as hostile creatures will be gained.
+As the player completes all of Act I to achieve the following, it is expected that several other insights into different features such as hostile creatures will also be gained.
 
 ## Think Aloud
 The user testing activity was think-aloud, which encourages participants to voice their thoughts when completing the test goals. This is especially useful in providing specific feedback about points in a game that a user experiences a lot of confusion or frustration, as well as identifying common thought patterns and approaches when presented with a task.
 In this test, the participants were asked to complete Act I of the game (informed when they achieve this goal) from game launch, and vocalise their approaches, thoughts and feelings while doing so. Otherwise, very little instruction was provided to the participants, and help was only given if absolutely required to progress the test and was asked for. Participants' feedback and their context was noted down for later analysis.
 
 ## Participant Demographics
-User testing was performed by two users,  both aged 17. Participant 1 had a decent level of video game proficiency and experience, and Participant 2 was very experienced. Their age of 17 fits neatly within the teenager and young adult demographics that are likely to be part of the main target audience for the game, as well as all participants having video game experience. This ensures that the feedback gained will be useful in improving the game for its target audience, rather than an audience who would otherwise not play the game and may have very different needs and wants.
+User testing was performed by two users, both aged 17. Participant 1 had a decent level of video game proficiency and experience, and Participant 2 was very experienced. Their age of 17 fits neatly within the teenager and young adult demographics that are likely to be part of the main target audience for the game, as well as all participants having video game experience. This ensures that the feedback gained will be useful in improving the game for its target audience, rather than an audience who would otherwise not play the game and may have very different needs and wants.
 
-# Results
+# Results Analysis
+Analysis of the test results show some strengths in the game as players were able to achieve goals effectively with little to no confusion. Some of these strong points include identifying and using items, including when they are picked up; identify and interact with the inventory, such as rearranging items in the toolbar; taming animals; fertilising soil; understanding walkspeed and tile type effects on player movement; quickly picking up the main gameplay loop; and understanding the plant tips (albeit with purposeful disregard for overwatering).
 
+The two participants experienced some common barriers including struggling to redeem quests; struggling to kill hostiles before dying (not realising they were under attack as they were still on the quest screen); not understanding the oxygen and health bars purpose (assuming they were dead); fishing; being restless while waiting for corn to grow for the first time; being frustrated at the light level at night; and not understanding how to regenerate health.
+
+Additionally, Participant 1 experienced extra barriers: not knowing appropriate keybinds for actions, struggling to read due to font size, having some confusion with quest goals and story beats as they did not enjoy reading the dialogue, needing more time to understand tamed animal indicators (the green ring), not realising that the ship can be interacted with, and not understanding the progress bar.
 
 ## Summary of Goal Results
+Important context is that Participant 2 had more video game experience than Participant 1, although both are proficient in video games.
 * Able to move using the WASD keys within 10 seconds of starting the game
+Both participants achieved this successfully.
 * Attempt using SHIFT to sprint after walking for a while, and correctly understand that SHIFT makes the player faster
+Only participant 2 achieved this successfully. Participant 1 achieved this with minor prompting ("Have you tried sprinting?")
 * Conceptually understands that walking on different types of tiles has a different walkspeed (or block walking), and chooses paths accordingly
+Both participants understood this concept thoroughly, utilising different tile types to move faster and avoiding slow tile types. Participant 2 went above and beyond to explore new tile types around the map.
 * Quickly understands their first goals in-game, to talk to the questgiver and shovel ship debris
+Both participants immediately cleared the debris and found the questgiver after. Participant 1 had some struggle finding the interact key E, but Participant 2 had no trouble.
 * Once trying to shovel debris, is able to identify how to shovel within 30 seconds (select item in inventory, click on debris)
+Both participants achieved this with no hesitation.
 * Conceptually understands completing, redeeming and receiving quests from the questgiver
+Both participants understood this concept, but after having trouble redeeming quests they could not understand why they didn't get a new quest.
 * After completing a quest and trying to redeem it, is able to redeem the quest within 1 minute
+Participant 1 required some prompting to redeem a quest, Participant 2 did not require prompting. Both participants spent a while wandering around the map and tending to their farm while they were confused about what to do next.
 * Is successful in starting the main gameplay loop of farming and completing quests without much confusion and no frustration
+Both participants got the hang of the main gameplay loop after the hurdle of redeeming quests. They understood the main goals of the game to be: build the farm as much as possible, complete the quests from the alien.
 
 # Future Suggestions
+To address the barriers the participants faced, the following improvements are suggested, as well as further testing to confirm these results as well as ensure any future changes do not cause new problems.
+* Adding tooltip popups that can be toggled on and off for new players, such as showing 'E' when in range of the questgiver or ship
+* Upon starting a new game, show basic movement control WASD and SHIFT keys, as well as how to select an item
+* Either auto-redeeming completed quests, or making the completed quests tab more visible when the player has to redeem a quest (e.g. highlighted and flashing when an unredeemed quest is there)
+* Telling the player appropriate fishing locations in the fishing rod description and/or in quest information  - or creating a fishing tutorial quest
+* Only spawning dragonfly enemies after the player has obtained the gun item
+* Making the light level brighter at night time - still dark so it is clear that time has passed, but still navigable
+* Making the font size larger, or having accessibility options to change the font size
+* Fixing the health bar implementation so the players dies when it reaches 0
+* Being more clear on how to redeem health, e.g. on hovering over the health bar, provide instructions
+* Being more clear on what the oxygen bar is (similar to health bar suggestion), provide a description and how to increase oxygen on hovering
+* Make corn grow at a faster speed while the player is completing their first corn-growing quest to reduce restlessness
+
+The implementation of these suggestions should reduce the difficulties experienced by participants during testing, and aid players in understanding how to interact with the game using the player.
+
 
 # Full Think Aloud Transcript
 Participant 1:
@@ -50,7 +78,7 @@ Navigates using buttons very efficiently
 Can walk around instantly
 Can select tool and use it to dig debris instantly
 “I’m making it look pretty”
-“I’m gonna die i’ve got no oxygen”
+“I’m gonna die I’ve got no oxygen”
 Keeps trying to click on the NPC
 “What do I do?”
 “I can’t talk to her!”
@@ -73,7 +101,7 @@ Gets restless while waiting for the corn to grow
 Is able to get the hang of the main gameplay loop very quickly
 “Oh yeah!!! I can pet the cow” after getting the animal taming quest
 “How do I tame it?”
-“OH I collected its poop”
+“OH I collected its [REDACTED]” - in regards to collecting fertiliser
 Took a minute, but able to figure out how to tame a cow
 “And I got green moo juice”
 “Why does it have a ring around it?”
@@ -83,19 +111,20 @@ Successfully tames a cow and collects milk with very little struggle
 “Are you supposed to just stop at night? You literally can’t see anything”
 Can identify different tile types even in pitch black, “I think it’s like soul sand”
 “It’s like what I do in stardew valley” “it’s like a tycoon - more is better” - in regards to making the farm bigger
-“I have more seeds so that means I need ore dirt”
+“I have more seeds so that means I need more dirt”
 Upon unlocking the hostile quest,
 “I don’t wanna kill them!” But is immediately and very proficient at killing them
 For the dragonflies, got stuck at top of map
 “I can’t kill it”
+Had to redeem quest to get the gun item in order to kill dragonfly, help was given at this stage as it was an unexpected bug that dragonflies couldn't be killed with swords when out of reach over the ocean
 Did not recognise that the player could sprint, was given prompt “Did you try sprinting?” and immediately pressed shift to sprint
 Was very stuck on killing the dragonflies until prompted to complete the current active quest
 Was able to see full inventory by pressing I with no problems
 With prompting, recognised they had a gun (would have avoided prompting but their crops would have been all gone otherwise)
 Was able to use gun very quickly
 Did not recognise that “Over Watered” in the plant info was a bad thing
-“Did I kill it? They can survive”
-Read “Make a connection with the NPC” and tried to give him milk (presumably Stardew Valley knowledge)
+“Did I kill it [the plant]?... They can survive” - in regards to over watering
+Read “Make a connection ... with the NPC” and tried to give him milk (presumably applying Stardew Valley knowledge)
 After getting the gun, kills a cow accidentally
 “Oh no did I kill it? I’m so sad”
 “Oh yeah, beef. I feel so bad”
@@ -106,23 +135,23 @@ Participant 2:
 “Went to press escape because I thought it’d be a keybind but you have to click Exit”
 Started game
 Was able to very quickly identify tooltips to select shovel, and start clearing debris
-“I like that it highlights your range”
+“I like that it highlights your range” - referring to the selected tile highlight
 “We’ve got different animations that are based on the direction the tile is away from the player, that’s pretty good”
-“Shift to sprint, E to interact…” Was very quick at identifying different keybinds
+“Shift to sprint, E to interact…” Was very quick at identifying different keybinds and remembering them
 Was proficient at navigating the quest menu, except for redeeming a completed quest
-“Oh i can swim! And this is…. Sand..”
+“Oh I can swim! And this is…. Sand..” very quick to identify the effects on walkspeed of different tile types and remembering them, avoiding slow tiles
 “Oh we’re at 10% oxygen that’s not good”
-“What do I do with the bird? I’m guessing I come back because I don’t have a thing”
-“I can swim up the waterfall ok”
-After wandering for a bit, was able to redeem a quest
+“What do I do with the bird? I’m guessing I come back because I don’t have an item [for the chicken]”
+“I can swim up the waterfall ok” wanted to explore different tile types
+After wandering for a bit, was able to redeem a quest after revisiting the questgiver
 “Ah you have to collect the reward first”
 “I feel like here’s a good area for a plantation.. It’s some some beach some sand, it’s got an amongus guy in view”
 Was able to till tiles and plant seeds, as well as redeem the quest very quickly
 “I like Jaleel”
-“Oh I can water them, they need water”
+“Oh I can water them [the plants], they need water”
 “I assume the scythe is for collecting”
-“Oh it tells me the growth level, that’s cool”
-“It’s nice to have a progress bar”
+“Oh it tells me the growth level, that’s cool” understands the plant tip UI and its purpose
+“It’s nice to have a progress bar” understands the concept of quests being part of a main storyline that can be completed
 Finds the fast ice, makes proficient use of different tile speeds
 “My crops are coming along nicely.. The cosmic cobs.. Also got some random growing speeds, that’s cool”
 Gets restless while waiting for the corn to grow
