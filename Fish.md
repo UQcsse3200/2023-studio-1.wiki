@@ -3,6 +3,12 @@
 
 All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell the team 1 fish (quality is worse :( ))
 ## Ocean fish
+### Salmon
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/salmon.png" width="100" />  
+Description : "A common fish that lives near the shorelines" 
+Food: +5  
+Health: ~0 
+
 ### Netty
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/netty.png" width="100" />  
@@ -101,3 +107,9 @@ Health: ~0
 Description : "The best argument against democracy is a five-minute conversation with the average voter."  
 Food: +5  
 Health: ~0  
+
+### Lava eel
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/lava_eel-export.png" width="100" />  
+Description : "Huge eel that dwells in the bottoms of volcano's"  
+Food: +5  
+Health: ~0 
