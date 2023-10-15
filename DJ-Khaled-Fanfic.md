@@ -61,7 +61,7 @@ I thought it was a good pitch but I got ignored 😢; However the positive from 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/8e756f56-784b-4419-9121-b34dd1a28443) 
 
 #### Alternative Fireflies
-🤓 According to the lore of DJ Khaled we watches you in the night by basking in the [fireflies](https://github.com/UQcsse3200/2023-studio-1/wiki/Fireflies) and if the moon is just right you can see him. So to further connect this within the game and make the story of DJ Khaled become more alive and to give hints about the story within the game itself.
+🤓 According to the lore of DJ Khaled we watches you in the night by basking in the [fireflies](https://github.com/UQcsse3200/2023-studio-1/wiki/Fireflies) and if the moon is just right you can see him. Thus the fireflies were implemented in game to further nurture and provide reasoning for DJ Khaled and a more in-depth connection between the story we intend to show and they story that is visible in game.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/tractor/fireflies-export.gif)
 
