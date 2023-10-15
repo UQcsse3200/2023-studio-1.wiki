@@ -186,71 +186,137 @@ After getting the gun, kills a cow accidentally
 
 Participant 2:
 “I’m clicking settings because I usually do that to optimise the game for machine. Yeah that looks pretty good actually. Apply”
+
 “Went to press escape because I thought it’d be a keybind but you have to click Exit”
+
 Started game
+
 Was able to very quickly identify tooltips to select shovel, and start clearing debris
+
 “I like that it highlights your range” - referring to the selected tile highlight
+
 “We’ve got different animations that are based on the direction the tile is away from the player, that’s pretty good”
+
 “Shift to sprint, E to interact…” Was very quick at identifying different keybinds and remembering them
+
 Was proficient at navigating the quest menu, except for redeeming a completed quest
+
 “Oh I can swim! And this is…. Sand..” very quick to identify the effects on walkspeed of different tile types and remembering them, avoiding slow tiles
 “Oh we’re at 10% oxygen that’s not good”
+
 “What do I do with the bird? I’m guessing I come back because I don’t have an item [for the chicken]”
+
 “I can swim up the waterfall ok” wanted to explore different tile types
+
 After wandering for a bit, was able to redeem a quest after revisiting the questgiver
+
 “Ah you have to collect the reward first”
+
 “I feel like here’s a good area for a plantation.. It’s some some beach some sand, it’s got an amongus guy in view”
+
 Was able to till tiles and plant seeds, as well as redeem the quest very quickly
+
 “I like Jaleel”
+
 “Oh I can water them [the plants], they need water”
+
 “I assume the scythe is for collecting”
+
 “Oh it tells me the growth level, that’s cool” understands the plant tip UI and its purpose
+
 “It’s nice to have a progress bar” understands the concept of quests being part of a main storyline that can be completed
+
 Finds the fast ice, makes proficient use of different tile speeds
+
 “My crops are coming along nicely.. The cosmic cobs.. Also got some random growing speeds, that’s cool”
+
 Gets restless while waiting for the corn to grow
+
 Waters the plants again while knowing they are overwatered
+
 “It’s good for them.. They need to be hydrated”
+
 “Adult that means I can kill it and get seeds and a cosmic cob”
+
 “I have 4 cosmic cobs, it’s beautiful”
+
 Able to recognise the number of items in inventory
+
 “It’s at the ideal water level” continues to make use of plant tips
+
 “Let me guess, it [the shovel] does undo it [tilling the ground]” explores how tools interact with different tiles
+
 “It’s getting night.. There are fireflies” Proficient understanding of the time of day
+
 “Oh it’s very dark. It’s very dark”
+
 “I need light!!”
+
 “Oh you feed the cows the cosmic cobs!!!” “Where are the cows? I can’t see any”
+
 After finding a cow. “Oh he likes it. He gave me poop, oh I mean fertiliser. Cool. Give me more of that please.”
+
 “I got a love heart and there’s a circle around him, that must mean he’s mine”
+
 Very fast at picking up the main gameplay loop, completing quests
+
 “Let’s replant some of this to get the best out of the fertiliser” very proficient understanding of gameplay mechanics and that fertiliser may be a temporary effect without being explained
+
 “I can’t fish yet” Was attempting to fish in the shallow water, assumed it just wasn’t an unlocked skill
+
 After redeeming the hostile quest
+
 “I get a weapon!!! Oh i see the hostile creatures, they’re killing me already”
+
 “Oh I’m at 14% health, I’m at 0% health, this is bad”
+
 Was able to hit dragonfly with sword
+
 “They’re not dying!!! Oh ok yeah they do die, it just takes a while. The mozzies are significantly more tanky than the slime”
+
 “That one’s running away where I can’t get it. I’ll have to bait it, abuse the AI”
+
 “What’s my ship doing? Oh that’s where i get the light” Was able to find and use the Ship AI with no direction
+
 “What button is for inventory? I!”
+
 “Why didn’t you tell me I had the gun?” Unclear when items are added to inventory if not visible on toolbar
+
 “I can’t remember what hammerplant does but I know aloe heals you”
+
 “I’m a master at cosmic cobs, I have 78 seeds, how am I gonna use these all?”
+
 Rearranged inventory to place weapons first, farming equipment second, and seeds last
+
 After forgetting what hammerplant does, pays much more attention to what Jaleel says from then on
+
 Was informed that they completed Act I, wanted to keep playing
+
 “Oh they have different water levels required for different plants, that’s cool”
+
 Proceeds to feed all their cosmic cob to their tamed cow
+
 Seeks out untamed cows to kill “oh I got meat!!”
+
 “How do i use the aloe? Do I put it on me? I don’t know how to use the aloe vera”
+
 “A box? Oh that’s for all my seeds?” Is able to quickly identify and place a chest for extra inventory
+
 “That’s good it moves the UI around”
+
 Is proficient in moving inventory items between chest and player inventory quickly
+
 “I don’t know how to use the milk. I’m guessing that’s for something else, perhaps the space axolotls”
+
 “Oh I have 21% health? When did I get that? Maybe it’s an auto regeneration for each day, since I noticed the night cycle started”
+
 Sees the tractor quest and is very exited
+
 Explores the quests available for Act II
+
 “I forget what I’m doing… Active quests”
+
 “The night darkness is aggressive”
-“I can hear things growing but I can’t see them”
+
+“I can hear things growing but I can’t see them” picked up on sound effects to signify events
 
