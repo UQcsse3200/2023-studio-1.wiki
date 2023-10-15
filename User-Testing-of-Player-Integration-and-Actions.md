@@ -53,7 +53,7 @@ Participant 1 required some prompting to redeem a quest, Participant 2 did not r
 Both participants got the hang of the main gameplay loop after the hurdle of redeeming quests. They understood the main goals of the game to be: build the farm as much as possible, complete the quests from the alien.
 
 # Future Suggestions
-To address the barriers the participants faced, the following improvements are suggested, as well as further testing to confirm these results as well as ensure any future changes do not cause new problems.
+To address the barriers the participants faced, the following improvements are suggested. The implementation of these suggestions should reduce the difficulties experienced by participants during testing, and aid players in understanding how to interact with the game using the player.
 * Adding tooltip popups that can be toggled on and off for new players, such as showing 'E' when in range of the questgiver or ship
 * Upon starting a new game, show basic movement control WASD and SHIFT keys, as well as how to select an item
 * Either auto-redeeming completed quests, or making the completed quests tab more visible when the player has to redeem a quest (e.g. highlighted and flashing when an unredeemed quest is there)
@@ -66,8 +66,7 @@ To address the barriers the participants faced, the following improvements are s
 * Being more clear on what the oxygen bar is (similar to health bar suggestion), provide a description and how to increase oxygen on hovering
 * Make corn grow at a faster speed while the player is completing their first corn-growing quest to reduce restlessness
 
-The implementation of these suggestions should reduce the difficulties experienced by participants during testing, and aid players in understanding how to interact with the game using the player.
-
+However, due to the limitations of these two user tests, further testing is highly encouraged to ensure validity. Think-aloud user tests should be completed by a wider range and larger number of participants, as well as tests where they complete the full game. After the implementation of suggested improvements, further testing should be done to confirm if the improvements were effective in reducing players' difficulty in understanding how to play the game and reduce their frustration. Further testing after making changed would also reveal any new difficulties that may emerge.
 
 # Full Think Aloud Transcript
 Participant 1:
