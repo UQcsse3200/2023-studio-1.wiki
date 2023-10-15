@@ -3,6 +3,8 @@ There are currently two places you can fish within Gardeners of the Galxaxy, the
 
 ## How to fish
 To fish you first need to obtain a [fishing rod](https://github.com/UQcsse3200/2023-studio-1/wiki/Tool-Types#fishing-rod), this is done by completing the ENTER QUEST NAME HERE. From there head to any beach of lava pool and left click to cast your rod, from there you don't need to input further unless you want to stop fishing (left click again).
+![ZP5F2y8m3CNl_HJ1anu6diKDot2wsq0zIrbZdNGTDAdWjzTHGPr_y9GG7k_taYo8bUVGMg5gxZnKLbtGWw9x9s99CYWPMrbpqpcQ0Vl66FG4eq0u0ZoZO_6a6EeF3Ht7asV5F7aHD8TeadV1CQGfJ5_jlj1xtrm5S-G_GXXagK-167NLKH4ZnVq6QHw0ejoizxdShTRRZuGXe7XRDCaY](https://github.com/UQcsse3200/2023-studio-1/assets/105094182/eb2c7d48-73e0-430f-9664-2dda8d38b2ec)
+
 
 ## Fishing quests
 There area various fishing quests to catch [fishes](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) in certain places or just in general, this will be unlocked throughout the game and give various rewards to the player.
