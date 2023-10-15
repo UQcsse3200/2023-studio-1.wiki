@@ -72,62 +72,117 @@ However, due to the limitations of these two user tests, further testing is high
 Participant 1:
 
 “The title screen is ugly”
+
 “The font is too small”
+
 Navigates using buttons very efficiently
+
 Can walk around instantly
+
 Can select tool and use it to dig debris instantly
+
 “I’m making it look pretty”
+
 “I’m gonna die I’ve got no oxygen”
+
 Keeps trying to click on the NPC
+
 “What do I do?”
+
 “I can’t talk to her!”
+
 Has to be prompted to use E to interact button
+
 Navigation through quest UI is shaky
+
 Can see active quests easily
+
 Gets lost trying to redeem a quest
+
 Understands the concept of tiles having different walkspeeds, chooses to walk on paths
-Runs around after being confused on redeeming a completed quest, gets distracted by a cow to pet it
+
+Runs around after being confused on redeeming a completed quest, gets distracted by a cow to 'pet' it using E
+
 After prompting that their task is to redeem a completed quest, is able to successfully navigate and redeem the quest
+
 Is able to till ground immediately
+
 “I like the square because unlike in Animal Crossing you actually know the square you’re digging up”
+
 Continues to struggle to read the text
-“Why is he helping me?”
+
+“Why is he [questgiver] helping me?”
 (upon asking if they read the intro text, said no)
+
 “How do I know if they’re ready for harvesting?”
+
 Remembers the Q button that they pressed accidentally earlier
+
 “They should have a key guide”
+
 Gets restless while waiting for the corn to grow
+
 Is able to get the hang of the main gameplay loop very quickly
+
 “Oh yeah!!! I can pet the cow” after getting the animal taming quest
+
 “How do I tame it?”
-“OH I collected its [REDACTED]” - in regards to collecting fertiliser
+
+“OH I collected its *REDACTED*” - in regards to collecting fertiliser
+
 Took a minute, but able to figure out how to tame a cow
+
 “And I got green moo juice”
+
 “Why does it have a ring around it?”
+
 “It’s too dark”
+
 Successfully tames a cow and collects milk with very little struggle
+
 “I can’t see anything”
+
 “Are you supposed to just stop at night? You literally can’t see anything”
+
 Can identify different tile types even in pitch black, “I think it’s like soul sand”
+
 “It’s like what I do in stardew valley” “it’s like a tycoon - more is better” - in regards to making the farm bigger
+
 “I have more seeds so that means I need more dirt”
+
 Upon unlocking the hostile quest,
 “I don’t wanna kill them!” But is immediately and very proficient at killing them
+
 For the dragonflies, got stuck at top of map
+
 “I can’t kill it”
+
 Had to redeem quest to get the gun item in order to kill dragonfly, help was given at this stage as it was an unexpected bug that dragonflies couldn't be killed with swords when out of reach over the ocean
+
 Did not recognise that the player could sprint, was given prompt “Did you try sprinting?” and immediately pressed shift to sprint
+
 Was very stuck on killing the dragonflies until prompted to complete the current active quest
+
 Was able to see full inventory by pressing I with no problems
+
 With prompting, recognised they had a gun (would have avoided prompting but their crops would have been all gone otherwise)
+
 Was able to use gun very quickly
+
 Did not recognise that “Over Watered” in the plant info was a bad thing
+
 “Did I kill it [the plant]?... They can survive” - in regards to over watering
+
 Read “Make a connection ... with the NPC” and tried to give him milk (presumably applying Stardew Valley knowledge)
+
 After getting the gun, kills a cow accidentally
+
 “Oh no did I kill it? I’m so sad”
+
 “Oh yeah, beef. I feel so bad”
+
 “I didn’t think cows could be killed”
+
 
 Participant 2:
 “I’m clicking settings because I usually do that to optimise the game for machine. Yeah that looks pretty good actually. Apply”
