@@ -1,6 +1,6 @@
 ## Introduction
 
-[**********************insert game name here**********************] will be a relaxed farming sim style game with an upbeat and fun feeling. Players will be in charge of growing and caring for various plants. They will be given smaller tasks or quests to complete with the overall goal of terraforming a new planet for them and their new alien friends. 
+Gardens of the Galaxy will be a relaxed farming sim style game with an upbeat and fun feeling. Players will be in charge of growing and caring for various plants. They will be given smaller tasks or quests to complete with the overall goal of terraforming a new planet for them and their new alien friends. 
 
 ## Storyline
 
