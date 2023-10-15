@@ -9,7 +9,7 @@ All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell t
 
 Description : "A thicc fish!"  
 Food: +5  
-Health: ~0  
+Health: ~0 
 
 
 ### Larry
@@ -17,7 +17,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/larry_the_lobster.png" width="100" />   
 
 Description : "LIGHTWEIGHT BABY!"  
-Food: +5 
+Food: +5  
 Health: ~0    
 
 
@@ -26,7 +26,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/braydan.png" width="100" />  
 
 Description : "A somewhat thicc fish that loves seaweed"  
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -35,7 +35,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/harry.png" width="100" />  
 
 Description : "HARRY!"  
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -44,7 +44,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/mr_krabs.png" width="100" />    
 
 Description : "A delicate krab that loves money"  
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -53,7 +53,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/bryton.png" width="100" />  
 
 Description : "A easily distracted fish that sometimes struggles."  
-Food: +5 
+Food: +5  
 Health: ~0    
 
 
@@ -63,7 +63,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/sanders.png" width="100" />   
 
 Description : "Tastes like chicken"  
-Food: +5 
+Food: +5  
 Health: ~0    
 
 
@@ -72,7 +72,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/phar_lap.png" width="100" />   
 
 Description : "Fast asf boi"   
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -81,7 +81,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/yak3.png" width="100" />  
 
 Description : "BRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"  
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -90,7 +90,7 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/lola.png" width="100" />  
 
 Description : "smash"  
-Food: +5 
+Food: +5  
 Health: ~0  
 
 
@@ -99,5 +99,5 @@ Health: ~0
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/churchill.png" width="100" />  
 
 Description : "The best argument against democracy is a five-minute conversation with the average voter."  
-Food: +5 
+Food: +5  
 Health: ~0  
