@@ -11,5 +11,10 @@ As the Player repairs their ship, new features are progressively unlocked. There
 
 The lights will cause the area surrounding the ship to be lit up, especially useful during dark nights. The bed allows the Player to sleep, effectively skipping time. Teleport will grant the player an item that can be used to teleport back to the ship from any location on the map, offering a more convenient traversal option. 
 
-### Usage of Lights and Bed
-The Ship has an integrated UI that shows the user the available ship features and allows the toggle the light or use the bed if ship progression is sufficient for the respective component. 
+### Ship UI - Lights and Bed
+The Ship has an integrated UI that shows the user the available ship features and allows the toggle the light or use the bed if ship progression is sufficient for the respective component.
+
+### Teleport
+Once the player reaches the required repair level, teleporting is unlocked and the Telporter item is granted. The Teleporter allows the player to teleport back to the ship from any location on the in game map by simply interacting with the item in hand.
+
+![teleporter](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1ffbafc3-daa9-40da-ab4e-1e9bd507e875)
