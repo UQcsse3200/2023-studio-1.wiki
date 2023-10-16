@@ -9,10 +9,10 @@ The `ClimateController` keeps track of a `List` of `WeatherEvent`s, representing
 Of the `WeatherEvent`s that are active at any given moment, only one will occur at a given time (this `WeatherEvent` is referenced by the private member variable `currentWeatherEvent`). The `currentWeatherEvent` will modify the game environment in some way, as determined by the type and severity of the event (see section on the `WeatherEvent` class below).
 
 ### Random Weather Events
-Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the `addDailyEvent()` method is called, determining whether or not an event should be added. The stats and the type of the event are also randomly generated. There is a **93%** chance every in-game day that an event will be created. Given that an event is generated, it has a **40%** chance of being a `RainStormEvent`, a **30%** chance of being a `BlizzardEvent`, a **20%** chance of being a `SolarSurgeEvent`, and a **10%** chance of being a `AcidShowerEvent`. The stats of the event will also be randomly generated, as detailed below:
+Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the `addDailyEvent()` method is called, determining whether or not an event should be added. The stats and the type of the event are also randomly generated. There is a **93%** chance every in-game day that an event will be created. Given that an event is generated, it has a **40%** chance of being a `RainStormEvent`, a **30%** chance of being a `BlizzardEvent`, a **20%** chance of being a `SolarSurgeEvent`, and a **10%** chance of being an `AcidShowerEvent`. The stats of the event will also be randomly generated, as detailed below:
 
-- `numHoursUntil` will be a random integer in the range `[1, 23]`
-- `duration` will be a random integer in the range `[1, 8]`
+- `numHoursUntil` will be a random integer in the range `[1, 20]`
+- `duration` will be a random integer in the range `[1, 4]`
 - `priority` will be a random integer in the range `[0, 3]`
 - `severity` will be a random float in the range `[0.0f, 1.2f)`
 
