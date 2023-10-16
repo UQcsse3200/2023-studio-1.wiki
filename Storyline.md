@@ -248,7 +248,7 @@ This is a `MainQuest` which is accepted upon collecting the reward from `First C
 ### Details
 Type: `MainQuest`
 
-Duration: 5 Days
+Duration: 3 Days
 
 Task: Complete and collect the rewards for `Clearing Your Mess`, `Sowing Your First Seeds`, `Reaping Your Rewards`, `Making Friends`, `Fertilising Fiesta` and `Aliens Attack`
 
@@ -276,7 +276,7 @@ Type: `AutoQuest`
 Rewards: Dialogue Screen, `Deadly Nightshade Seed` Item (x3), `Making Contact` and `Home Sick` Quests Accepted
 
 #### Dialogue
-> As you finish explaining your crash landing, you warn Jarrael that if you aren't able to make contact with your people within 5 DAYS, they will leave this planet's orbit, making reaching them again nearly impossible. "Hmm... This is indeed a grave issue. I will need some time to think of a possible solution. {WAIT}In the mean time, I have a favour to ask. The NIGHTSHADE produces BERRIES which are damaging to fleshy creatures such as you, but they are a delicacy to our people, and those ASTROLOTLS floating around the place. Here are some SEEDS. Come back to me when you have harvested them, and I should have thought of a solution by then."
+> As you finish explaining your crash landing, you warn Jarrael that if you aren't able to make contact with your people within 6 DAYS, they will leave this planet's orbit, making reaching them again nearly impossible. "Hmm... This is indeed a grave issue. I will need some time to think of a possible solution. {WAIT}In the mean time, I have a favour to ask. The NIGHTSHADE produces BERRIES which are damaging to fleshy creatures such as you, but they are a delicacy to our people, and those ASTROLOTLS floating around the place. Here are some SEEDS. Come back to me when you have harvested them, and I should have thought of a solution by then."
 
 `As you finish explaining your crash landing, you warn Jarrael that if you aren't able to make contact with your people within {COLOR=#3ABE88}6 DAYS{COLOR=BLACK}, they will leave this planet's orbit, making reaching them again nearly impossible. {WAIT}"Hmm... {WAIT}This is indeed a grave issue. {WAIT}I will need some time to think of a possible solution. {WAIT}In the mean time, I have a favour to ask. {WAIT}The {COLOR=#76428A}NIGHTSHADE{COLOR=BLACK} produces {COLOR=#76428A}BERRIES{COLOR=BLACK} which are damaging to fleshy creatures such as you, but they are a delicacy to our people, and those {COLOR=#76428A}ASTROLOTLS{COLOR=BLACK} floating around the place. {WAIT}Here are some {COLOR=#76428A}SEEDS{COLOR=BLACK}. {WAIT}Come back to me when you have harvested them, and I should have thought of a solution by then."`
 
@@ -296,19 +296,65 @@ Rewards: Dialogue Screen, `Ship Part` Item (x3), `Ship Repairs` Quest Accepted
 `Jarrael takes the {COLOR=#76428A}BERRIES{COLOR=WHITE} you harvested, and consumes them. {WAIT}"Ah... It reminds me of our life here before {COLOR=RED}The Night of the Black Sun{COLOR=WHITE}". {WAIT}Jarrael's eyes seem to trail off for a moment, before focussing again. {WAIT}"I've thought of a solution to your issue. {WAIT}Your {COLOR=#76428A}SHIP{COLOR=WHITE} is in need of repair, that much is clear. {WAIT}I don't think we will be able to get it space-worthy in time, but maybe I could work on repairing your {COLOR=#76428A}SHIP{COLOR=WHITE}'s radio communications device. {WAIT}Take a few {COLOR=#76428A}SHIP PARTS{COLOR=WHITE} that you cleaned up when we first met, and see if you can make a start."`
 
 ## Ship Repairs
-This is a `ShipRepairQuest` which is accepted upon collecting the reward from `Home Sick`. The player needs to use the 3 ship parts given in `Home Sick` to repair the ship, and talk to the Alien NPC to get the next quest (`Bringing It All Together`).
+This is a `ShipRepairQuest` which is accepted upon collecting the reward from `Home Sick`. The player needs to use the 3 ship parts given in `Home Sick` to repair the ship, and talk to the Alien NPC to get the next quests (`Bringing It All Together` and `Part Finder I`).
 
 ### Details
 Type: `ShipRepairQuest`
 
 Task: Repair the `Ship` using the 3 `Ship Parts` given in `Home Sick`
 
-Rewards: Dialogue Screen, `Ship Part` Item, `Bringing It All Together` Quest Accepted
+Rewards: Dialogue Screen, `Clue` Item, `Bringing It All Together` and `Part Finder I` Quest Accepted
 
 #### Dialogue
-> “Well done. Now I can get started on repairing your radio. Keep repairing the SHIP, and come to me when you have added enough SHIP PARTS.”
+> “Well done. Now I can get started on repairing your radio. Keep repairing the SHIP, and come to me when you have added enough SHIP PARTS. By the way, I've found some more stray pieces of debris.” Jarrael takes out a piece of paper with a rough sketch of the nearby area. "I've marked out the general area, go there and clean up anything you find. You might find more spare parts to repair your ship."
 	
-`"Well done. {WAIT}Now I can get started on repairing your radio. {WAIT}Keep repairing the {COLOR=#76428A}SHIP{COLOR=WHITE}, and come to me when you have added enough {COLOR=#76428A}SHIP PARTS{COLOR=WHITE}."`
+`"Well done. {WAIT}Now I can get started on repairing your radio. {WAIT}Keep repairing the {COLOR=#76428A}SHIP{COLOR=BLACK}, and come to me when you have added enough {COLOR=#76428A}SHIP PARTS{COLOR=BLACK}. {WAIT}By the way, I've found some more stray pieces of debris." Jarrael takes out a piece of paper with a rough sketch of the nearby area. {WAIT}"I've marked out the general area, go there and clean up anything you find. You might find more spare parts to repair your ship."`
+
+## Part Finder I
+This is a `ShipRepairQuest` which is accepted upon collecting the reward from `Ship Repairs`. The player needs to find the spot indicated in the `Clue` Item given in `Ship Repairs`, dig up a `Ship Part` and then use it to repair the `Ship`. Then talk to the Alien NPC to get the next quest (`Space Debris`).
+
+### Details
+Type: `ShipRepairQuest`
+
+Task: Follow the directions from the `Clue` Item and dig up a `Ship Part` and use it to repair the `Ship`. 
+
+Rewards: Dialogue Screen, `Ship Part` Item, `Space Debris` Quest Accepted
+
+#### Dialogue
+> As you return to Jarrael, a bright flash in the sky catches your attention. "Well, it seems like some stray space debris has just broken through the atmosphere..." Both of you watch as the burning trail of debris slowly descends to the planet's surface in the south. "What a perfect opportunity! You should go over and check it out. Bring me back whatever wreckage you can find and I'll try my best to make them usable for repairs."
+
+`As you return to Jarrael, a bright flash in the sky catches your attention. {WAIT}"Well, it seems like some stray space debris has just broken through the atmosphere..." {WAIT}Both of you watch as the burning trail of debris slowly descends to the planet's surface in the south. {WAIT}"What a perfect opportunity! You should go over and check it out. Bring me back whatever wreckage you can find and I'll try my best to make them usable for repairs."`
+
+## Space Debris
+[Placeholder]
+
+### Details
+Type: 
+
+Task: Clear the `Ship Debris` at the wreckage site.
+
+Rewards: Dialogue Screen, `Ship Part` Item (x)
+
+### Dialogue
+> "Lucky for you there's quite a few salvageable pieces from this wreckage. Here, I've cleaned them up for you. This should help with repairs." The alien hands you a hefty number of ship parts before continuing. "You might have also noticed some strange creatures appearing from the wreckage. They are SHIP EATERS. They'll start eating away at your ship if you let them get too close. If they eat too much of your ship, just bring me some HAMMER FLOWERS and I can get you more SHIP PARTS."
+
+`"Lucky for you there's quite a few salvageable pieces from this wreckage. Here, I've cleaned them up for you. This should help with repairs."{WAIT}The alien hands you a hefty number of ship parts before continuing. {WAIT}"You might have also noticed some strange creatures appearing from the wreckage. They are SHIP EATERS. They'll start eating away at your ship if you let them get too close. {WAIT}If they eat too much of your ship, just bring me some HAMMER FLOWERS and I can get you more SHIP PARTS."`
+
+## No Parts?
+This is a recursive `InventoryStateQuest` that allows the player to trade in 3 `Hammer Flower` Items for a `Ship Part` Item in case the player needs more parts to fully repair the ship.
+
+### Details:
+Type: `InventoryStateQuest`
+
+Task: Trade 3 `Hammer Flower`s for 1 `Ship Part`
+
+Rewards: Dialogue Screen, a `Ship Part` Item, `No Parts?` Quest Accepted
+
+### Dialogue
+> No parts? :(
+
+`No parts? :(`
+
 
 ## Bringing It All Together
 This is a `ShipRepairQuest` which is accepted upon collecting the reward from `Ship Repairs`. The player needs to use ship parts found by digging up special tiles in-game to repair the ship, and talk to the Alien NPC.
@@ -316,7 +362,7 @@ This is a `ShipRepairQuest` which is accepted upon collecting the reward from `S
 ### Details:
 Type: `ShipRepairQuest`
 
-Task: Add 17 `Ship Part`s to the `Ship`
+Task: Add 7 `Ship Part`s to the `Ship`
 
 Rewards: Dialogue Screen
 
@@ -331,9 +377,9 @@ This is a `MainQuest` which is accepted upon collecting the reward from `Connect
 ### Details:
 Type: `MainQuest`
 
-Duration: 10 Days
+Duration: 6 Days
 
-Task: Complete and collect the rewards for `Home Sick`, `Ship Repairs` and `Bringing It All Together`
+Task: Complete and collect the rewards for `Home Sick`, `Ship Repairs`, `Part Finder I`, `Space Debris` and `Bringing It All Together`
 
 Rewards: Dialogue Screen, `An Imminent Threat` Quest Accepted
 
