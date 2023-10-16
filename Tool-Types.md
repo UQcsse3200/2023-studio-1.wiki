@@ -102,22 +102,16 @@ Usage:
 - Press the action key with the mouse aiming towards the NPC and the NPC will lose health
 
 ## Gun
-Gun Sprite and Animations to be added next sprint
-![gun_up](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1d7f05b7-3843-4117-95e3-8c6d1a5cd2c1)
-![gun_down](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/cec59360-efe6-4593-afd9-06c89b281e85)
-![gun_left](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/b2a9175d-192e-43ed-b54e-3ca179e39a60)
-![gun_right](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/65ed8f1d-214b-47c7-9d02-ae3a73941ea3)
-![tool_gun](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/867bd0b2-95b0-402a-a23f-e27d456adebf)
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/867bd0b2-95b0-402a-a23f-e27d456adebf" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/cec59360-efe6-4593-afd9-06c89b281e85" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/1d7f05b7-3843-4117-95e3-8c6d1a5cd2c1" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/65ed8f1d-214b-47c7-9d02-ae3a73941ea3" width="100" />
 
-<img src="" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/b2a9175d-192e-43ed-b54e-3ca179e39a60" width="100" />
 
 Purpose:
 - Used by the player to attack NPC Entities from a distance
