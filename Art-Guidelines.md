@@ -15,28 +15,44 @@ The ground will be primarily orange. Plants will be in a wide variety of colours
 # Sprint 4 Art Overhaul
 During Sprint 4, every pixel art asset for the game was reviewed, with the vast majority being updated to align with these art guidelines. As above, having cohesive art direction and design is incredibly important for a video game. Cohesive design reduces player confusion as it creates a baseline for what certain objects look like, allowing players to easily remember how to interact with them and predict interaction patterns for new objects. Cohesive design can also lend itself to effective storytelling, as how a world looks greatly affects how it is perceived and moved through by the player.
 Some examples of before and after pixel art is shown below.
+
 Before:
+
 ![dragonfly](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/2648f442-f5ba-45df-b351-29f6382687b7)
+
 ![acid-rain](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/7784f5f9-fbf1-44ce-94ed-67383a5e5098)
+
 ![beach_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/9dea8a16-996d-4ba2-b6a7-4dc7c72d6b4c)
+
 ![deepWater_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/2843b820-383f-4e82-9aa6-7557a69b4ea7)
+
 ![ice_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3712e734-6f19-4567-99ac-763138880f30)
+
 ![snow_3](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/36b2ac5b-755b-41c3-814c-1cb48f3e1134)
+
 ![stone_1](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/b9a1e047-54ac-459c-be84-40abd40cc3cb)
+
 ![tool_watering_can](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/89f827e8-fbec-4aa1-866b-22f7f8c3a14c)
 
 ![watered_cropTile_fertilised](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/769bedcb-def4-4e41-a5f0-b3843aa544e8)
 
+
 After:
-![dragonfly](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/047bf3bf-ceae-4c3c-95a2-0910244a90c3)\
+
+![dragonfly](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/047bf3bf-ceae-4c3c-95a2-0910244a90c3)
 
 ![acid-rain](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/06d0e944-7df6-4a75-b3d2-c23517f39fea)
+
 ![beach_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/7d634fe7-e635-4ac8-b487-d93e34d6eb31)
+
 ![deepWater_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/18031a8b-00d2-4a0c-b764-6ddfca455440)
+
 ![ice_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/6bc5b71d-745b-448f-b6ab-6d8ead70b9a9)
+
 ![snow_3](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/42d31984-6400-41ff-b1c0-df8272d8a0a8)
 
 ![stone_1](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/c746988c-c179-475e-8d24-36c840f20323)
+
 ![tool_watering_can](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/47aa60a0-02c1-4716-92db-cd8159c4a349)
 
 ![watered_cropTile_fertilised](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/605dd0f1-ce1a-4a97-ab11-a00bec194e1b)
