@@ -7,7 +7,7 @@ The story is split into 3 acts:
 - Act II (Max 6 Days) - The player is attempting to make contact with the rest of humanity after gaining Jarrael’s trust
 - Act III (8 to 9 Days) - The player is attempting to increase the oxygen content of the atmosphere enough to allow humanity to live on the planet
 
-Note the duration of each act *might* be revised by Sprint 4, since the current game’s duration is probably too long for what content is currently in the game (for a lower bound estimate, assume 2 in-game days for Act I, 2 in-game days for Act II, and 14 in-game days for Act III, then we have ~3.2 hours of playtime, which is probably a lot longer than what is fun).
+Note the duration of each act was revised between Sprint 3 and Sprint 4. Originally, Act I was 5 days, Act II was 10 days, Act III was 15 days. The studio agreed this was too long, given the content that the game had to offer, and so these acts were shortened for sprint 4.
 
 ## Alien NPC (called Jarrael until further discussions with Studio)
 The Alien NPC (a.k.a., Jarrael), was an engineer of the Karreshiq people, who was send to the site where the player crash landed to cultivate crops and repair the atmosphere of the planet.
