@@ -71,7 +71,7 @@ Additionally, every 2 to 4 seconds (2 seconds for the most severe `AcidShowerEve
 A global lighting multiplier is applied, with a value in the range `[0.75f, 0.95f]` (higher severity `AcidShowerEvent`s result in a lower multiplier), which darkens the screen.
 
 ### Particle Effects
-Using the [particle system](../Particle-Effects), a rain effect is added to the screen.
+Using the [particle system](./Particle-Effects#Acid-Rain), a rain effect is added to the screen.
 
 ### Sound Effects
 A rolling storm sound effect is started, which loops for the duration of the `AcidShowerEvent`. Additionally, each time the `"acidBurn"` is triggered, a hissing sound effect plays to signify an acid burn.
@@ -92,7 +92,7 @@ The following in-game effects occur when a `BlizzardEvent` occurs:
 A global lighting multiplier is applied, with a value in the range `[0.5f, 0.7f]` (higher severity `BlizzardEvent`s result in a lower multiplier), which darkens the screen.
 
 ### Particle Effects
-Using the [particle system](../Particle-Effects), a snow effect is added to the screen.
+Using the [particle system](./Particle-Effects#Blizzard), a snow effect is added to the screen.
 
 ### Sound Effects
 A gentle rumble with occasional whistles of wind sound effect is started, which loops for the duration of the `BlizzardEvent`.
@@ -117,7 +117,7 @@ When a `"lightningStrike"` occurs, animals panic.
 A global lighting multiplier is applied, with a value in the range `[0.6f, 0.9f]` (higher severity `RainStormEvent`s result in a lower multiplier), which darkens the screen.
 
 ### Particle Effects
-Using the [particle system](../Particle-Effects), a rain effect is added to the screen. Additionally, each time the `"lightningStrike"` is triggered, a global colour offset is added to brighten the screen briefly (simulating a lightning strike). The duration for which the screen is brightened is a random number, with a range determined by the `severity` of the event. The upper and lower bounds for this random duration are (higher severities are on the upper ends of these bounds):
+Using the [particle system](./Particle-Effects#Acid-Rain), a rain effect is added to the screen. Additionally, each time the `"lightningStrike"` is triggered, a global colour offset is added to brighten the screen briefly (simulating a lightning strike). The duration for which the screen is brightened is a random number, with a range determined by the `severity` of the event. The upper and lower bounds for this random duration are (higher severities are on the upper ends of these bounds):
 
 - Lower bound: `[0.2f, 0.4f]`
 - Upper bound: `[0.8f, 1.2f]`
