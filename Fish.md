@@ -2,6 +2,7 @@
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fish_wiki/fish_grouped-export.png" width="800" /> 
 
 All art was done by Team 2 and Team 1 (majority team 2 but pretty easy to tell the team 1 fish (quality is worse :( )) and can be caught by [fishing](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing)!
+
 Note: the salmon and lava eel assets were updated from the images here as part of the art assets overhaul documented in [Art Guidelines](https://github.com/UQcsse3200/2023-studio-1/wiki/Art-Guidelines)
 The new salmon and lava eel:
 ![salmon](https://github.com/UQc
