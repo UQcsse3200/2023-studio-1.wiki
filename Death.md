@@ -3,4 +3,4 @@ When your health reaches zero your character will die and you will have to begin
 
 # Why should you die?
 You shouldn't, but it does let you check out the death animation made by team 1.
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/images/player_death.gif" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/assets/wiki/player_death.gif" width="100" />
