@@ -69,6 +69,7 @@ The purple sprite variant was chosen as to match the player character and make i
 * Wanders
 * Follows the player
 * Is tameable
+* Feeding the Astrolotl will cause it to release oxygen into the atmosphere
 
 **Favourite Food**:
 [Nightshade Berry](Plant-Properties-and-Types#deadlynightshade)
