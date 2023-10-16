@@ -10,7 +10,8 @@ All art below was made by Team 1 (excluding weapons (sword & gun)). They all fit
 
 <img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_right.gif" width="100" />
 
-<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_back.gif" width="100" />
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_back.gif" width="100" />  
+
 [Purpose:](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing) 
 - To catch [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) in the lava and oceans parts of the map
 
