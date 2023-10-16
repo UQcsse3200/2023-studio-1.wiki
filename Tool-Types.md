@@ -2,7 +2,15 @@
 All art below was made by Team 1 (excluding weapons (sword & gun)). They all fit size constraints set by the design committee, as well as complying with the colour palette set. 
 
 ## Fishing Rod
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/source/core/assets/fishing_rod.png" width="100" />
 
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_front.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_left.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_right.gif" width="100" />
+
+<img src="https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/fishing_back.gif" width="100" />
 [Purpose:](https://github.com/UQcsse3200/2023-studio-1/wiki/Fishing) 
 - To catch [fish](https://github.com/UQcsse3200/2023-studio-1/wiki/Fish) in the lava and oceans parts of the map
 
