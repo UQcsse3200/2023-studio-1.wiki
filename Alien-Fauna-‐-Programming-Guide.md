@@ -19,9 +19,6 @@ Animal animations are implemented using the [AnimationRenderComponent](https://g
 ## Attack Patterns
 Hostile combat (including melee attacks and projectiles) are implemented using AttackPatternComponent. [Attack Patterns](https://github.com/UQcsse3200/2023-studio-1/wiki/Attack-Patterns)
 
-## Player Combat
-Player combat is implemented using [Player Combat](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Combat).
-
 ## Projectiles
 Hostile animal projectiles are implemented using [Projectiles](https://github.com/UQcsse3200/2023-studio-1/wiki/Projectiles).
 
