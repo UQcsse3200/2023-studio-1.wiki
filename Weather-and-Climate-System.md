@@ -45,40 +45,105 @@ A `WeatherEvent` is an abstract class representing any form of weather event. Im
 
 - `numHoursUntil` - The number of hours until the `WeatherEvent` becomes active
 - `duration` - The duration of the `WeatherEvent` once it becomes active. Note that a `WeatherEvent`’s duration will decrease while it is active, even if it is not occurring
+- `priority` - An integer representing the importance of the `WeatherEvent`. For instance, if there are 3 active `WeatherEvent`s, the `WeatherEvent` with the highest `priority` integer value will occur. In the instance where at least 2 `WeatherEvent`s are active simultaneously, the `WeatherEvent` added to the `ClimateController` first will occur
+- `severity` - A float representing how 'severe' the `WeatherEvent` is (this will be used in the specific implementations for a variety of in-game effects). This float should be in the range `[0.0f, 1.5f]`.
 
-
-
-
-
-- `priority` - An integer representing the importance of the `WeatherEvent`. For instance, if there are 3 active `WeatherEvent`s, the `WeatherEvent` with the highest `priority` will occur. In the instance where at least 2 `WeatherEvent`s are active simultaneously, the `WeatherEvent` added to the `ClimateController` first will occur
-- `severity` - A float representing how ‘severe’ the `WeatherEvent` is. That is, how extreme their temperature and humidity modifiers will be. For instance, if a rain event can have a temperature modifier between -4 and -10, and a humidity modifier between 0.05 and 0.2, a severity of 1 will result in -10 and 0.2, while a severity of 0 will result in -4 and 0.05
-
-`WeatherEvent`s also have the following publicly accessible methods which can be invoked by the `ClimateController`:
+`WeatherEvent`s also have the following publicly accessible methods which can be invoked by the `ClimateController` (not counting getters for each of the above properties):
 
 - `updateTime()` - Will decrement the `numHoursUntil` property if the `WeatherEvent` is inactive, or decrement the `duration` property
-- `isActive()` - Returns a boolean value representing whether the `WeatherEvent` is active (that is, if `numHoursUntil` is 0, but `duration` is not)
-- `getTemperatureModifier()` - Returns a temperature to be added on top of the `ClimateController`’s temperature
-- `getHumidityModifier()` - Returns a humidity amount to be added on top of the `ClimateController`’s humidity
+- `isActive()` - Returns a boolean value representing whether the `WeatherEvent` is active (i.e., `numHoursUntil` is 0, but `duration` is greater than 0)
+- `isExpired()` - Returns a boolean value representing whether the `WeatherEvent` has expired (i.e., `numHoursUntil` **and** `duration` are less than or equal to 0)
+- `startEffect()` (abstract) - This starts a `WeatherEvent`'s in-game effects, and should include triggering sound effects, lighting changes, and game mechanic effects
+- `stopEffect()` (abstract) - This stops a `WeatherEvent`'s in-game effects, and should include stopping sound effects, reverting lighting changes, and stopping game mechanic effects
 
-There are also a number of getter methods to access the priority, the temperature and humidity modifiers, and the severity.
+## Acid Shower Events
+An `AcidShowerEvent` is a `WeatherEvent` that periodically causes an acid burn, which damages plants and causes animals to panic
 
-## Visuals
+### Game Mechanic Effects
+The following in-game effects occur when an `AcidShowerEvent` occurs:
 
-### Acid Shower
+- All open flames (from placeable lights) are doused
+- The rate at which crop tiles dry decreases. The least severe `AcidShowerEvent`s have no effect on the dry rate, while the most severe `AcidShowerEvent`s result in crop tiles being watered at a rate equal to their typical dry rate
 
-Using the [particle system](../Particle-Effects), a rain effect is added to the screen. 
+Additionally, every 2 to 4 seconds (2 seconds for the most severe `AcidShowerEvent`s, 4 seconds for the least severe), an `"acidBurn"` will trigger. When an `"acidBurn"` triggers, all plants take 1 point of damage, and animals panic (by starting the `PanicTask`).
 
-### Solar Surge
+### Lighting Effects
+A global lighting multiplier is applied, with a value in the range `[0.75f, 0.95f]` (higher severity `AcidShowerEvent`s result in a lower multiplier), which darkens the screen.
 
-TODO
+### Particle Effects
+Using the [particle system](../Particle-Effects), a rain effect is added to the screen.
 
-Effects
-- UI renderer will listen to `weatherUpdate` event, then when they get the effect from the `ClimateController` then pass to renderer. 
+### Sound Effects
+A rolling storm sound effect is started, which loops for the duration of the `AcidShowerEvent`. Additionally, each time the `"acidBurn"` is triggered, a hissing sound effect plays to signify an acid burn.
 
-## Implementations
-- Solar flare - will increase the temperature of the world drastically
-- Raining - humidity increase - rain can also have a severity which will determine the relative humidity increase.
+## Blizzard Events
+An `AcidShowerEvent` is a `WeatherEvent` that slows the player and decreases the effectiveness of plant AOE effects.
 
+### Game Mechanic Effects
+The following in-game effects occur when a `BlizzardEvent` occurs:
+
+- All placed lights are ignited, even if it is daytime
+- A round of fireflies spawn if it is not currently nighttime. These fireflies will remain until the blizzard event stops (unless the blizzard ends while it is still nighttime)
+- The rate at which crop tiles dry increases. The least severe `BlizzardEvent`s have no effect on the dry rate, while the most severe `BlizzardEvent`s double the rate at which crop tiles dry
+- The Aoe effects of plants decrease in effectiveness by 1 point for `BlizzardEvent`s of severity less than or equal to `0.75f`, or by 2 points for more severe events. That is, the healing aura of `Hammer Plant`s heal 1 or 2 fewer points each time its effect is triggered, the poison aura of `Deadly Nightshade`s deal 1 or 2 points less damage each time its effect is triggered, and the damage caused by plant decay is 1 or 2 points greater each time the effect is triggered
+- The player movement speed is reduced to between `0.45f` and `0.95f` (the most severe `BlizzardEvent`s reduce the player's speed the most)
+
+### Lighting Effects
+A global lighting multiplier is applied, with a value in the range `[0.5f, 0.7f]` (higher severity `BlizzardEvent`s result in a lower multiplier), which darkens the screen.
+
+### Particle Effects
+Using the [particle system](../Particle-Effects), a snow effect is added to the screen.
+
+### Sound Effects
+A gentle rumble with occasional whistles of wind sound effect is started, which loops for the duration of the `BlizzardEvent`.
+
+## Rain Storm Events
+A `RainStormEvent` is a `WeatherEvent` that waters plants, and periodically triggers a lighning strike.
+
+### Game Mechanic Effects
+The following in-game effects occur when a `RainStormEvent` occurs:
+
+- All open flames (from placeable lights) are doused
+- Crop tiles will be watered. The least severe `RainStormEvent`s result in crop tiles not drying at all, while the most severe `RainStormEvent`s result in crop tiles being watered at a rate equal to 4x their typical dry rate
+
+Additionally, a `"lightningStrike"` will trigger in random intervals. The bounds of these intervals are determined by the `severity` of the event. The bounds are (higher severities are on the lower ends of these bounds):
+
+- Lower bound: `[2.0f, 5.0f]`
+- Upper bound: `[6.0f, 14.0f]`
+
+When a `"lightningStrike"` occurs, animals panic.
+
+### Lighting Effects
+A global lighting multiplier is applied, with a value in the range `[0.6f, 0.9f]` (higher severity `RainStormEvent`s result in a lower multiplier), which darkens the screen.
+
+### Particle Effects
+Using the [particle system](../Particle-Effects), a rain effect is added to the screen. Additionally, each time the `"lightningStrike"` is triggered, a global colour offset is added to brighten the screen briefly (simulating a lightning strike). The duration for which the screen is brightened is a random number, with a range determined by the `severity` of the event. The upper and lower bounds for this random duration are (higher severities are on the upper ends of these bounds):
+
+- Lower bound: `[0.2f, 0.4f]`
+- Upper bound: `[0.8f, 1.2f]`
+
+### Sound Effects
+A rolling storm sound effect is started, which loops for the duration of the `RainStormEvent`. Additionally, each time the `"lightningStrike"` is triggered, a rumbling thunder sound effect plays.
+
+## Solar Surge Events
+A `SolarSurgeEvent` is a `WeatherEvent` that dries out plants, and periodically damages them (if the severity is high enough).
+
+### Game Mechanic Effects
+The following in-game effects occur when a `SolarSurgeEvent` occurs:
+
+- The rate at which crop tiles dry increases. The least severe `SolarSurgeEvent`s double the drying rate, while the most severe `SolarSurgeEvent`s result in crop tiles being dried at 20x their regular rate
+- The Aoe effects of plants increase in effectiveness by 1 point for `SolarSurgeEvent`s of severity less than or equal to `0.75f`, or by 2 points for more severe events. That is, the healing aura of `Hammer Plant`s heal 1 or 2 more points each time its effect is triggered, the poison aura of `Deadly Nightshade`s deal 1 or 2 points more damage each time its effect is triggered, and the damage caused by plant decay is 1 or 2 points greater each time the effect is triggered
+
+Additionally, every 2 to 4 seconds (2 seconds for the most severe `AcidShowerEvent`s, 4 seconds for the least severe), a `"surge"` will trigger. When an `"surge"` triggers, if the event has a severity greater than 1.2f, all plants take 1 point of damage, and animals panic.
+
+### Lighting Effects
+A global lighting multiplier of 0 is applied, and a lighting effect is triggered. This lighting effect alters the red, green and blue channels of the global colour offset in a sinusoidal pattern (each channel is randomly offset, and changes at different rates).
+
+### Particle Effects
+`SolarSurgeEvent`s do not spawn associated particle effects.
+
+### Sound Effects
+A rolling static and phaser sound effect is started, which loops for the duration of the `SolarSurgeEvent`. Additionally, each time a `"surge"` is triggered, a phaser sound effect plays to indicate to the player that a surge is occurring.
 
 # UML Diagram
 Below is a UML overview of the core classes in the system (ignoring specific implementations).
