@@ -23,6 +23,10 @@ The display is done in a similar manner to the `GameTimeDisplay`, which creates 
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/140556705/319ed9fb-224b-4aa3-b16e-a0c3f8db1f06)
 
+### OxygenDisplay (Revamped)
+Minimalistic design to prevent the UI from being cluttered, while also staying consistent with the style of the other UI elements
+
+![oxg](https://github.com/UQcsse3200/2023-studio-1/assets/125954702/b0d2ad22-3a75-4ff7-8051-4737998b8623)
 
 
 ## UML Diagram
