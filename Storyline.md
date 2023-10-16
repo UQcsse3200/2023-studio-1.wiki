@@ -267,7 +267,6 @@ Here is a diagram giving an overview of the `Quest` progression for this act:
 
 ![Act II Quest Progression](https://github.com/UQcsse3200/2023-studio-1/assets/74129467/91d5bfd8-8045-4c02-8ff0-fe3199deb347)
 
-The original quest plan for Team 2's Act II quest additions can be found at the bottom of the page.
 
 ## Connection
 This is an `AutoQuest` which is accepted upon collecting the reward from `An Agreement`.
@@ -453,36 +452,3 @@ Duration: 15 Days
 Task: Complete and collect the rewards for `Air and Algae` and `Stratospheric Sentinel`
 
 Rewards: Win Screen is Triggered (Game Over)
-
-# Team 2's Act II Quests Original Plan
-
-SHIP QUESTS (Starting Part II):
-
-Stage 0 - 0 parts
-Home Sick: reward 3 ship parts
-
-Stage 1 - 2 parts added total | UNLOCK LIGHT
-Ship Repairs: reward 1 ship part clue
-
-Stage 2 - 4 parts added total 
-ADD QUEST:
-Quest for players to use ship clues and dig them up
-Add event that ship clue has been dug up for this
-Reward is plant/sprinkler/whatever AND 1 ship part + 1 ship part clue
-
-Stage 3 - 6 parts added total | UNLOCK BED
-
-ADD QUEST (Potentially multiple similar ones):
-Space debris quest
-Keep in mind ship eater - the player NEEDS to have gun by this point
-After cleaning the ship debris, reward 4 ship parts (if the ship was damaged, the player has to do repeatable quest)
-
-[UNLOCK REPEATABLE HAMMER REPAIR QUEST - TRADE 3 HAMMER PLANT FOR 1 SHIP PART]
-
-Stage 4 - 8 parts added total
-
-Stage 5 - 10 parts added total [MAX] | UNLOCK TELEPORT
-
-Bringing It All Together completed
-
-
