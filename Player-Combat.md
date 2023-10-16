@@ -14,7 +14,7 @@ The gun is a range type weapon that allows the player to attack NPC entities fro
 ### Combat UML
 Below shows a UML diagram of how the gun combat works in association with the game area and player entity.
 
-<img width="914" alt="Screenshot 2023-10-16 at 1 15 44 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/915427e9-c35b-4139-b8b3-4553b18855be">
+<img width="947" alt="Screenshot 2023-10-16 at 2 54 50 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/53855225-f872-44ba-bd8a-0adb961fba48">
 
 
 
