@@ -28,4 +28,4 @@ When animals are tamed, a tamed face appears.
 When animals are interested in food, a question mark appears.
 <img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d99518d6-8b03-4387-90d8-9ad008427001" width="22" height="26"/>
 
-System Overview
+# System Overview
