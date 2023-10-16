@@ -28,9 +28,9 @@ Before:
 ![watered_cropTile_fertilised](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/769bedcb-def4-4e41-a5f0-b3843aa544e8)
 
 After:
-![dragonfly](
+![dragonfly](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/047bf3bf-ceae-4c3c-95a2-0910244a90c3)\
+
 ![acid-rain](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/06d0e944-7df6-4a75-b3d2-c23517f39fea)
-https://github.com/UQcsse3200/2023-studio-1/assets/127298669/047bf3bf-ceae-4c3c-95a2-0910244a90c3)
 ![beach_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/7d634fe7-e635-4ac8-b487-d93e34d6eb31)
 ![deepWater_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/18031a8b-00d2-4a0c-b764-6ddfca455440)
 ![ice_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/6bc5b71d-745b-448f-b6ab-6d8ead70b9a9)
