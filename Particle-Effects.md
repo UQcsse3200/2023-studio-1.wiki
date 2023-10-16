@@ -15,3 +15,30 @@ Using the `ParticleEffectType` enum, the Particle system is able to create new e
 
 ## Particle Examples
 
+### Acid Rain
+
+![acidRain](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/acidShower.gif)
+
+### Blizzard
+
+![blizzard](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/blizzard.gif)
+
+### Success Effect
+
+![addShipPart](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/addShipPart.gif)
+
+![fishing](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/fishing.gif)
+
+### Attack Effect
+
+![attackEffect](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/attack.gif)
+
+### Feed Effect
+
+![feedEffect](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/feed.gif)
+
+### Dirt Effect
+
+![dirtEffect](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/particles_wiki/dirt.gif)
+
+
