@@ -1,5 +1,3 @@
-Improving your wiki page is essential for providing clear and comprehensive documentation for your feature. Let's work on enhancing the content, clarity, and organization of your documentation to make it more informative and easy to understand:
-
 ## Visual Effects for Animal Interactions
 
 ### Overview
@@ -18,31 +16,31 @@ When entities sustain damage, they exhibit a visual effect where they phase in a
 
 When chasing chickens or interacting with friendly animals, an exclamation mark appears above the animal. This indicator helps players identify interactions with these animals.
 
-![Exclamation Indicator](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/60aac46f-e7a6-4025-a491-6032cae3d9ad)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/60aac46f-e7a6-4025-a491-6032cae3d9ad" width="22" height="26"/>
 
 #### Red Exclamation
 
 To distinguish between friendly and hostile animals, a red exclamation mark appears when enemy animals attack or behave aggressively.
 
-![Red Exclamation Indicator](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/f47d97fc-5b6a-498d-8a98-ea1f4bc9cf7e)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/f47d97fc-5b6a-498d-8a98-ea1f4bc9cf7e" width="22" height="26"/>
 
 #### Fed
 
 When players feed animals, a "fed" indicator, typically a happy face, appears above the animal, indicating that it has been fed.
 
-![Fed Indicator](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/44de676c-d8c9-4799-bd8e-bab4237017de)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/44de676c-d8c9-4799-bd8e-bab4237017de" width="22" height="26"/>
 
 #### Heart
 
 Tamed animals exhibit a "heart" indicator, showing that they have been successfully tamed and are friendly.
 
-![Heart Indicator](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d5b6d9ee-fe89-496e-a91b-6f650e95404c)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d5b6d9ee-fe89-496e-a91b-6f650e95404c" width="22" height="26"/>
 
 #### Question
 
 When animals are interested in food, a "question mark" appears above them, indicating their curiosity or hunger.
 
-![Question Mark Indicator](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d99518d6-8b03-4387-90d8-9ad008427001)
+<img src="https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d99518d6-8b03-4387-90d8-9ad008427001" width="22" height="26"/>
 
 ### System Overview
 
@@ -61,5 +59,3 @@ The visual effects for animal interactions are implemented through a series of c
 - **AnimalEffectsController**: This controller is responsible for initiating and managing animation effects for the animal entity.
 
 - **BlinkComponent**: The `BlinkComponent` is in charge of changing and monitoring the color (alpha value) of the sprite, resulting in the blinking effect.
-
-This documentation should provide a comprehensive understanding of the visual effects implemented for animal interactions in your game, making it easier for developers to integrate or extend these features into the game's codebase.
