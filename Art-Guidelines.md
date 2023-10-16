@@ -57,3 +57,14 @@ After:
 
 ![watered_cropTile_fertilised](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/605dd0f1-ce1a-4a97-ab11-a00bec194e1b)
 
+More examples of updated assets:
+
+![gravel_1](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/8877ccc3-5864-4a17-9b65-394d646a257e)
+![lavaGround_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/45b55281-f2b4-4cf1-9357-05a68ad066de)
+![salmon](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/f566aaf3-043a-484e-8ddb-832221917f36)
+![lava_eel](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/ac36b9d3-3fcb-4124-8df3-4d829f34bde8)
+![water_2](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/8d67886d-eea6-47ba-9ab3-e2f953a145b8)
+![tool_sword](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/0f5aa24f-67d2-45f2-9033-4f23c7c6e1e3)
+![Temp-Chest](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/85ec43f4-feef-4fe1-9cad-f5346f111fb3)
+![oxygen_eater_projectile](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/2be1a81f-dc27-43db-854a-fc6e242eb7b5)
+![pump](https://github.com/UQcsse3200/2023-studio-1/assets/127298669/3769aa49-034c-4e7e-bf2e-8b562ae68eb0)
