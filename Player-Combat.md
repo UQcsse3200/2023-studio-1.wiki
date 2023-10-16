@@ -7,12 +7,14 @@ The sword is a melee type weapon that allows the player to attack NPC entities w
 ![sword_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/3fca6b6a-6aa9-4e7a-a9d9-629e21dfd5ef)
 
 ### Gun
-The gun is a range type weapon that allows the player to attack NPC entities from a distance. To 
+The gun is a range type weapon that allows the player to attack NPC entities from a distance. To successfully attack an NPC, the player must press the use key while having the mouse aim toward the NPC. A projectile will then spawn and move in the direction of the mouse. If an NPC makes contact with the projectile, they will successfully be hit and lose health. The NPC will also experience some knock back from the bullet in the event that they do not die. 
 
-<img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
+![gun_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/afdba995-51e1-45b1-886c-9c2a80965d51)
 
-Sourced from: https://elthen.itch.io/2d-pixel-art-dragonfly-sprites
+### Combat UML
+Below shows a UML diagram of how the gun combat works in association with the game area and player entity.
 
-**Characteristics**
-* Attack plants
-* Will attack the player with projectiles if it gets too close
+<img width="914" alt="Screenshot 2023-10-16 at 1 15 44 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/915427e9-c35b-4139-b8b3-4553b18855be">
+
+
+
