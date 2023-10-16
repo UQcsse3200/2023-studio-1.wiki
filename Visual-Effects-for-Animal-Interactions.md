@@ -10,6 +10,8 @@ A status indicator appears when interacting with animals.
 
 ## Exclamation
 When chickens are chased or friendly animals are hit, an exclamation indicator appears.
+![exclamation](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/60aac46f-e7a6-4025-a491-6032cae3d9ad)
+
 
 ## Red Exclamation
 When enemy animals attack, a red exclamation appears. This helps the player distinguish from friendly and hostile animals.
