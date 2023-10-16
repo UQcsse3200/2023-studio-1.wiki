@@ -284,11 +284,11 @@ Rewards: Dialogue Screen, `Deadly Nightshade Seed` Item (x3), `Making Contact` a
 This is a `PlantInteractionQuest` (with interaction type `HARVEST_CROP`) which is accepted upon collecting the reward from `Connection`. The player needs to tend to and eventually harvest the 3 deadly nightshade given to the player in `Connection`, and talk to the Alien NPC to get the next quest (`Ship Repairs`).
 
 ### Details
-Type: `PlantInteractionQuest` (using interaction type `HARVEST_CROP`)
+Type: `InventoryStateQuest`
 
-Task: Tend to and harvest 3 `Deadly Nightshade` plants
+Task: Collect 9x `Deadly Nightshade Berries` by harvesting the 3x `Deadly Nightshade` plants, and have them in your inventory
 
-Rewards: Dialogue Screen, `Ship Part` Item (x3), `Ship Repairs` Quest Accepted
+Rewards: Dialogue Screen, `Ship Part` Item (x3), `Ship Repairs` Quest Accepted, the 9x `Deadly Nightshade Berries` are removed from the inventory
 
 #### Dialogue
 > Jarrael takes the BERRIES you harvested, and consumes them. “Ah… It reminds me of our life here before The Night of the Black Sun”. Jarrael’s eyes seem to trail off for a moment, before focussing again. “I’ve thought of a solution to your issue. Your SHIP is in need of repair, that much is clear. I don’t think we will be able to get it space-worthy in time, but maybe I could work on repairing your SHIP’s radio communications device. Take a few SHIP PARTS that you cleaned up when we first met, and see if you can make a start.”
