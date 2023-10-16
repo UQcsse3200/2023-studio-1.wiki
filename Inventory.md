@@ -98,7 +98,7 @@ When multiple inventory are displayed, it will display the inventory opened firs
 # UML Diagram
 This diagram outlines all of the major relationship between the objects that make up the inventory system as a whole, showing how they interact and extend each other. It covers the following classes: `InventoryComponent`, `Entity`, `KeyboardPlayerInputComponent`, `TouchPlayerInputComponent`, `Player`, `PlayerActions`, `ItemSlot`,  `InventoryDisplay`, `InventoryDisplayManager`, `InstantTooltipManager`, `ItemPickupComponent`, `ToolbarDisplay`, `PlayerFactory`, `ItemPickupComponent`, `PlayerActions`.  
 
-![View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/c4c2a4bfb18bd6bf031882367f4110b89f85fb1c/assets/wiki/uml%20diagram%20for%20inventory%20team%20(3).png)
+![View the UML Diagram here](https://github.com/UQcsse3200/2023-studio-1/blob/c4c2a4bfb18bd6bf031882367f4110b89f85fb1c/assets/wiki/uml%20diagram%20for%20inventory%20team%20(5).png)
 
 
 # Inventory System Testing Plan
