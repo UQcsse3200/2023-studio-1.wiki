@@ -32,17 +32,24 @@ The `ClimateController` has an `EventHandler`, which can be accessed through the
 For instance, `AcidShowerEvent`s will periodically damage plants in the world. This is achieved by having `PlantComponent` add a listener to the `"damagePlants"` event on the `ClimateController`’s `EventHandler`, which will be cause damage to itself.
 
 ### Lighting Effects
-In addition to affecting the game mechanics, certain `WeatherEvent`s may trigger changes in global lighting.
+In addition to affecting the game mechanics, certain `WeatherEvent`s may trigger changes in global lighting. A global brightness multiplier can be set from each event's respective `startEffect()` and `stopEffect()` methods, but the `ClimateController` also provides a way for `WeatherEvent`s to add periodic dynamic lighting changes (e.g., to simulate lightning strikes or to simulate an aurora during a solar surge). 
 
-TODO WHEN TOM STROOPER RETURNS
+This is achieved via triggering an event added to the `ClimateController`'s `EventHandler` by default, called `"lightingEffect"`. The event listener for this event is the method `setLightingEffect()`, which takes in a `float duration` and a `Function<Float, Color> colourGradient`. The `duration` represents the duration of the lighting effect in seconds. The `colourGradient` is a function that accepts a `float` in the range `[0.0f, 1.0f]`, and returns a `Color` representing the colour offset at that time.
+
+While a lighting effect is active (i.e., the time elapsed since `setLightingEffect()` was called is less than `duration` seconds), the `ClimateController` will update the global ambient lighting by the specified `colourGradient`. The lighting effect is updated every frame the game is not paused, along with the `ClimateController`'s `EventHandler` (using the `EventHandler`'s `update()` method) in the `updateClimate()` method.
 
 # WeatherEvent
-A `WeatherEvent` is an abstract class representing any form of weather event beyond the typical daily temperature and humidity changes. These could include storms, geological activity, or off-world events such as solar flares or meteor showers.
+A `WeatherEvent` is an abstract class representing any form of weather event. Implementations of this class include `AcidShowerEvent`, `BlizzardEvent`, `RainStormEvent`, and `SolarSurgeEvent`.
 
 `WeatherEvent`s have the following properties, which are initialised when a `WeatherEvent` is created:
 
 - `numHoursUntil` - The number of hours until the `WeatherEvent` becomes active
-- `duration` - The duration of the `WeatherEvent` once it becomes active. Note that a `WeatherEvent`’s duration will decrement while it is active, even if it is not occurring
+- `duration` - The duration of the `WeatherEvent` once it becomes active. Note that a `WeatherEvent`’s duration will decrease while it is active, even if it is not occurring
+
+
+
+
+
 - `priority` - An integer representing the importance of the `WeatherEvent`. For instance, if there are 3 active `WeatherEvent`s, the `WeatherEvent` with the highest `priority` will occur. In the instance where at least 2 `WeatherEvent`s are active simultaneously, the `WeatherEvent` added to the `ClimateController` first will occur
 - `severity` - A float representing how ‘severe’ the `WeatherEvent` is. That is, how extreme their temperature and humidity modifiers will be. For instance, if a rain event can have a temperature modifier between -4 and -10, and a humidity modifier between 0.05 and 0.2, a severity of 1 will result in -10 and 0.2, while a severity of 0 will result in -4 and 0.05
 
