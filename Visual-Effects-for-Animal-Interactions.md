@@ -16,11 +16,14 @@ When chickens are chased or friendly animals are hit, an exclamation indicator a
 ## Red Exclamation
 When enemy animals attack, a red exclamation appears. This helps the player distinguish from friendly and hostile animals.
 
+
 ## Fed
-When animals are fed, a fed face appears. <img src="https://cdn.discordapp.com/attachments/1138665473467232436/1163472084157071411/fed.gif?ex=653fb2d1&is=652d3dd1&hm=1cd0a50f49e704201abf8336826f7c239538aa9f0cef05ec4113784b3317e7e7&" width="50" height="50">
+When animals are fed, a fed face appears.
+![fed](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/44de676c-d8c9-4799-bd8e-bab4237017de)
 
 ## Heart
 When animals are tamed, a tamed face appears.
+![heart](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/d5b6d9ee-fe89-496e-a91b-6f650e95404c)
 
 ## Question
 When animals are interested in food, a question mark appears.
