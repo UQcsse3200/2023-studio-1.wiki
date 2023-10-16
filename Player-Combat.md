@@ -2,18 +2,12 @@ Combat was added make the game more enjoyable, allow the player to collect food 
 
 ## Weapon Types
 ### Sword
-The Oxygen Eater lives up to its name, making it critical to kill as soon as possible.
+The sword is a melee type weapon that allows the player to attack NPC entities within its range. This includes passive and hostile animals. To successfully attack an NPC, the player must press the use key while having the mouse aiming toward the NPC. If the NPC is within a 45 degree arc of the mouse position and within a 3 block range, the NPC will successfully be hit and the NPC will lose health.
 
-<img width="153" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/84a34327-2f80-4cb3-967f-b5a86cbaaf05">
-
-Sourced from: https://brewpanda.itch.io/flying-slime
-
-**Characteristics**
-* Consumes oxygen
-* Shoots projectiles at player if player gets too close
+![sword_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/3fca6b6a-6aa9-4e7a-a9d9-629e21dfd5ef)
 
 ### Gun
-Attacking both the player and their plants, the dragonfly can be a pesky opponent.
+The gun is a range type weapon that allows the player to attack NPC entities from a distance. To 
 
 <img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
 
