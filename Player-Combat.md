@@ -1,52 +1,36 @@
-To make combat in the game more interesting, projectiles were added, in which hostiles can shoot at the player, and the player can shoot at hostiles.
+# Hostile Fauna
 
-Projectiles main functionality is provided in `ProjectileComponent`. This component handles disposing projectile after x seconds, settting speed of projectile, moving projectile in target direction, and impact behaviour.
+Hostiles were added to make the game more dynamic, increase player engagement and develop more character in the game's storyline. They provide a layer of complexity to the gameplay by actively working against the player's goals. The introduction of hostiles also justifies the inclusion of weapons which adds an additional level of progression for the player. It was decided that the hostiles would all have a cute design as to preserve the warm, relaxed mood of the game. All hostile spawning begins after the hostile quest is compelete and is semi-random.
 
-# Functionality
-- Set time (seconds) until projectile expired in constructor 
-- `setTargetDirection` start projectile movement towards given target
-- `setConstantVelocity` set if projectile has constant velocity-
-- `setSpeed` set speed of projectile
-- `destroyProjectile` handle disposing of projectile entity
-- `impact` handle impact event, stops projectile movement.
+## Hostile Species
+### Oxygen Eater
+The Oxygen Eater lives up to its name, making it critical to kill as soon as possible.
 
-# Usage
-To code below outlines how to add an oxygen eater projectile.
+<img width="153" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/84a34327-2f80-4cb3-967f-b5a86cbaaf05">
 
-Add projectile in ProjectileFactory with necessary components and setters. This projectile will have a speed of 4, is destroyed on impact, and has a constant velocity.
+Sourced from: https://brewpanda.itch.io/flying-slime
 
-```
-    public static Entity createOxygenEaterProjectile() {
-        Entity projectile = createBaseProjectile();
-        ...
+**Characteristics**
+* Consumes oxygen
+* Shoots projectiles at player if player gets too close
 
-        projectile
-                .addComponent(new ProjectileComponent(2f))
-                .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER, 10f))
-                .addComponent(animator);
+### Dragonfly
+Attacking both the player and their plants, the dragonfly can be a pesky opponent.
 
-        projectile.getComponent(ProjectileComponent.class).setSpeed(new Vector2(4f, 4f));
-        projectile.getComponent(ProjectileComponent.class).setDestroyOnImpact(true);
-        projectile.getComponent(ProjectileComponent.class).setConstantVelocity(true);
+<img width="171" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/8acb25fc-c97d-4097-ab75-5d4260ab0990">
 
-        ...
-        return projectile
-```
-The projectile is spawned in the oxygen eater's `shoot()` function towards a target position
-```
-    private void shoot(Vector2 position) {
-        Entity projectile = projectileSupplier.get(); // this is ProjectileFactory::createOxygenEaterProjectile
+Sourced from: https://elthen.itch.io/2d-pixel-art-dragonfly-sprites
 
-        projectile.setCenterPosition(entity.getCenterPosition());
-        ServiceLocator.getGameArea().spawnEntity(projectile);
+**Characteristics**
+* Attack plants
+* Will attack the player with projectiles if it gets too close
 
-        ProjectileComponent projectileComponent = projectile.getComponent(ProjectileComponent.class);
-        projectileComponent.setTargetDirection(position);
-    }
-```
-# System Overview
-Projectiles are created using the `ProjectileFactory`. A standard projectile should have the following components.
+### Bat
+The bat is a hostile with one purpose - attack you. Make sure to keep a weapon close.
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/7401d399-5fde-43bb-bbfe-49336da95726)
+<img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/7dca4c63-edf2-4408-964a-00a1f9798a83">
 
-When a projectile is directed, it can be sent towards position using `setTargetDirection`. Once it has collided with a target entity of the set `PhysicsLayer`, the `TouchAttackComponent` will damage `CombatStatsComponent` and apply knockback to its `PhysicsComponent`. It will also start an impact event. This event will start the impact animation in `ProjectileAnimationController`. It will also cause `ProjectileComponent` to stop movement, and if set as true, start checking to destroy the ProjectileEntity. Once the impact animation has finished in `AnimationRenderComponent`, the `ProjectileComponent` will handle disposing of the entity. 
+Sourced from: https://im-dagon.itch.io/bat-animations-pixel-art-2d-free 
+
+**Characteristics**
+* Attacks the player with a melee attack
