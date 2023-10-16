@@ -7,10 +7,9 @@ This section contains a step-by-step guide to complete the game's storyline.
 ## Act I
 Complete all of the following steps within 3 in-game days (this is indicated via a progress bar in the top left corner of the screen).
 
-1. When you start a new game, you will be presented with an intro screen. When you have read enough, click `Continue`, and you will be spawned in game.
-2. A cutscene should appear, with an alien sprite on the left of the screen, and text which displays in front of you. When you have read the cutscene, click `Continue` to begin Act I.
-3. You have a shovel in your inventory. Press `1` to select the shovel, and walk around with `wasd`.
-4. Walk over to ship debris, which are scattered around the starting area. Hover your mouse over the ship debris, and left click (or press the spacebar) to clear a piece of debris
+1. When you start a new game, you will be presented with some cutscenes, read through them and continue until you are spawned in the game world.
+3. You have a shovel in your inventory. Press `1` to select the shovel.
+4. Walk over to ship debris, which are scattered around the starting area. Hover your mouse over the ship debris, and left click (or press the spacebar) to clear a piece of debris.
 5. Clear all debris pieces in the starting area (there should be 15)
 6. Walk to the right, you should eventually see an alien with an exclamation mark over their head (if you do not see the exclamation mark, you have not cleared all the debris yet, make sure all of the debris is cleared)
 7. Walk up to the alien, and collect the reward for your first quest
