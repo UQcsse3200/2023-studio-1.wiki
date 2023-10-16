@@ -14,7 +14,10 @@ The lights will cause the area surrounding the ship to be lit up, especially use
 ### Ship UI - Lights and Bed
 The Ship has an integrated UI that shows the user the available ship features and allows the toggle the light or use the bed if ship progression is sufficient for the respective component.
 
-![UI](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/88748860-dcb1-46d7-aef3-6f58c8fcc232)
+![ui](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/88748860-dcb1-46d7-aef3-6f58c8fcc232)
+![ui2](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/fff5b6c0-4893-437b-a82d-37f3ccd1ea3e)
+![ui3](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/66c1ab61-f49e-4a53-952b-32f2256122c2)
+
 
 ### Teleport
 Once the player reaches the required repair level, teleporting is unlocked and the Telporter item is granted. The Teleporter allows the player to teleport back to the ship from any location on the in game map by simply interacting with the item in hand.
