@@ -11,7 +11,17 @@ The gun is a range type weapon that allows the player to attack NPC entities fro
 
 ![gun_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/afdba995-51e1-45b1-886c-9c2a80965d51)
 
-### Combat UML
+## Buff system
+To diversity combat, a 
+
+### Golden Egg
+Imbued with the speed of the AstroCluck, 
+
+### Milk
+
+
+
+## Combat UML
 Below shows a UML diagram of how the gun combat works in association with the game area and player entity.
 
 <img width="947" alt="Screenshot 2023-10-16 at 2 54 50 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/53855225-f872-44ba-bd8a-0adb961fba48">
