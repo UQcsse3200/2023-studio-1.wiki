@@ -41,6 +41,11 @@ The `ShipEater` is an entity that has a chance of spawning when a player destroy
 
 Note: any existing unlocks on the ship (e.g. time skip or light) will _not_ be removed as the repair state decreases, but further progress will be hindered. 
 
+# Ship Quests
+The main focus of Act II relies on repairing the ship. As such, draft plans were made to help set out and plan the required quest progression of ship parts. 
+![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/b058591a-0834-4f7e-8c01-3bc9e4dd125c)
+
+
 # Ship Design
 The most important considerations when designing the ship were to make it clear the connection with both the player and Earth. As such, the ship is the same colour and has the same symbol as the player's helmet. Purple accent colours were also used to make a connection with the player. The colours yellow, blue and green (as well as symbols of the sun, rain and grass) were used to imply the ship is from Earth.
 
