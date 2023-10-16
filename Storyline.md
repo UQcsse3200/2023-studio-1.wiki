@@ -318,7 +318,7 @@ Type: `ShipRepairQuest`
 
 Task: Follow the directions from the `Clue` Item and dig up a `Ship Part` and use it to repair the `Ship`. 
 
-Rewards: Dialogue Screen, `Ship Part` Item, `Space Debris` Quest Accepted
+Rewards: Dialogue Screen, `Clue` Item, `Space Debris` Quest Accepted
 
 #### Dialogue
 > As you return to Jarrael, a bright flash in the sky catches your attention. "Well, it seems like some stray space debris has just broken through the atmosphere..." Both of you watch as the burning trail of debris slowly descends to the planet's surface in the south. "What a perfect opportunity! You should go over and check it out. Bring me back whatever wreckage you can find and I'll try my best to make them usable for repairs."
@@ -326,14 +326,14 @@ Rewards: Dialogue Screen, `Ship Part` Item, `Space Debris` Quest Accepted
 `As you return to Jarrael, a bright flash in the sky catches your attention. {WAIT}"Well, it seems like some stray space debris has just broken through the atmosphere..." {WAIT}Both of you watch as the burning trail of debris slowly descends to the planet's surface in the south. {WAIT}"What a perfect opportunity! You should go over and check it out. Bring me back whatever wreckage you can find and I'll try my best to make them usable for repairs."`
 
 ## Space Debris
-[Placeholder]
+This is a `SpaceDebrisQuest`, where the player has to search for the wreckage site in the south. Once the site is found, a certain amount of debris must be cleared before returning to Jarrael and completing the quest. 
 
 ### Details
-Type: 
+Type: `SpaceDebrisQuest`
 
 Task: Clear the `Ship Debris` at the wreckage site.
 
-Rewards: Dialogue Screen, `Ship Part` Item (x)
+Rewards: Dialogue Screen, `Ship Part` Item (5x)
 
 ### Dialogue
 > "Lucky for you there's quite a few salvageable pieces from this wreckage. Here, I've cleaned them up for you. This should help with repairs." The alien hands you a hefty number of ship parts before continuing. "You might have also noticed some strange creatures appearing from the wreckage. They are SHIP EATERS. They'll start eating away at your ship if you let them get too close. If they eat too much of your ship, just bring me some HAMMER FLOWERS and I can get you more SHIP PARTS."
