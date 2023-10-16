@@ -1,39 +1,40 @@
 # ClimateController
-The `ClimateController` is a class that contains all of the climate information for the `GameArea`. It manages so called `WeatherEvent`s, which occur periodically on top of the standard daily weather cycle. There are two main stats that the `ClimateController` tracks and modifies:
-
-- Temperature - The temperature of the `GameArea`’s environment.
-- Humidity - The relative humidity of the `GameArea`’s environment. Humidity ranges between 0 and 1 inclusive
-
-Both temperature and humidity will change throughout the course of an in-game day sinusoidally, with a minimum temperature being reached just before sunrise, and a maximum being reached in the mid to late afternoon. The presence of `WeatherEvent`s will add additional temperature and humidity modifiers on top of the base temperature and humidity stats.
+The `ClimateController` is a class that contains all of the climate information for the `GameArea`. It manages so called `WeatherEvent`s, which occur periodically, or as a result of completing certain in-game quests.
 
 `ClimateController` instances will be properties of `GameArea`s rather than the `ServiceLocator`, as the climate should only affect entities of the given `GameArea`.
 
 ## Handling WeatherEvents
 The `ClimateController` keeps track of a `List` of `WeatherEvent`s, representing `WeatherEvent`s that are either currently happening, or scheduled to happen within a finite amount of time.
 
-Of the `WeatherEvent`s that are active at any given moment, only one will occur at a given time (this `WeatherEvent` is referenced by the private member variable `currentWeatherEvent`). The `currentWeatherEvent` will apply a humidity and temperature modifier to the current temperature and humidity.
+Of the `WeatherEvent`s that are active at any given moment, only one will occur at a given time (this `WeatherEvent` is referenced by the private member variable `currentWeatherEvent`). The `currentWeatherEvent` will modify the game environment in some way, as determined by the type and severity of the event (see section on the `WeatherEvent` class below).
 
 ### Random Weather Events
-Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the `addDailyEvent()` method is called, determining whether or not an event should be added, its stats and the type of event to be added. There is a **75%** chance every in-game day that an event will be created. For the creation of events, it is equally likely that this event will be a `AcidShowerEvent` or a `SolarSurgeEvent`. These events will have the following random stats:
+Random `WeatherEvent`s by default have a chance to occur once every in-game day. Every in-game day the `addDailyEvent()` method is called, determining whether or not an event should be added. The stats and the type of the event are also randomly generated. There is a **93%** chance every in-game day that an event will be created. Given that an event is generated, it has a **40%** chance of being a `RainStormEvent`, a **30%** chance of being a `BlizzardEvent`, a **20%** chance of being a `SolarSurgeEvent`, and a **10%** chance of being a `AcidShowerEvent`. The stats of the event will also be randomly generated, as detailed below:
 
-- `numHoursUntil` 1 -> 6 (integer)
-- `duration` 2 -> 5 (integer)
-- `priority` 0 -> 3 (integer)
-- `severity` 0 -> 1 (float)
+- `numHoursUntil` will be a random integer in the range `[1, 23]`
+- `duration` will be a random integer in the range `[1, 8]`
+- `priority` will be a random integer in the range `[0, 3]`
+- `severity` will be a random float in the range `[0.0f, 1.2f)`
 
 ### Adding Weather Events
 A `WeatherEvent` can be added by calling the `ClimateController`’s `addWeatherEvent()` method passing in an instance of `WeatherEvent`.
 
-### Updated Weather Events
+### Updating Weather Events
 
-All tracked `WeatherEvents` will be updated every hour using their `updateTime()` method. Then, for each active `WeatherEvent`s, the `ClimateController` will determine which has the highest priority, and assign this `WeatherEvent` to be the `currentWeatherEvent` (which in turn will affect the temperature and humidity). Note that all tracked `WeatherEvent`s will be updated every hour, regardless of which `WeatherEvent`s are active or occurring.
+All tracked `WeatherEvents` will be updated every hour using their `updateTime()` method. Then, for each active `WeatherEvent`s, the `ClimateController` will determine which has the highest priority, and assign this `WeatherEvent` to be the `currentWeatherEvent` (in the case where 2 events have the same priority, the event added to the `ClimateController` first will be made the `currentWeatherEvent`). Note that all tracked `WeatherEvent`s will be updated every hour, regardless of which `WeatherEvent`s are active or occurring.
 
 ## Climate’s Effects
-The current temperature and humidity of the entire climate can be accessed through the public methods `getTemperature()` and `getHumidity()`, by any `Entity` or `Component` with access to the `ClimateController` (which can be accessed through the `GameArea`).
+When a `WeatherEvent` is the `currentWeatherEvent`, its `startEffect()` method will be triggered. At the end of the hour (i.e., when `updateWeatherEvent()` is called again), its `stopEffect()` method will be triggered (if the `currentWeatherEvent` has not yet expired, and remains the `currentWeatherEvent` after all `WeatherEvent`s are updated, then `startEffect()` will be triggered **again**).
 
-The `ClimateController` also has an `EventHandler`, which can be accessed through the `getEvents()` method. This `EventHandler` will be used by certain `WeatherEvent`s to trigger additional miscellaneous in-game effects (see the section on `WeatherEvent`s for more information). Hence, other components and entities may provide event listeners to this `EventHandler` in order to trigger miscellaneous changes to their state based on certain `WeatherEvent`s.
+### Game Mechanic Effects
+The `ClimateController` has an `EventHandler`, which can be accessed through the `getEvents()` method. This `EventHandler` will be used by certain `WeatherEvent`s to trigger miscellaneous in-game effects (see the section on `WeatherEvent`s for more information). Hence, other components and entities may provide event listeners to this `EventHandler` in order to trigger miscellaneous changes to their state based on certain `WeatherEvent`s.
 
-For instance, a Solar Flare may cause certain types of plants to singe or be destroyed. To accommodate this behaviour, plant components could add an event listener to the `ClimateController`’s `EventHandler` when created, which will be triggered by a Solar Flare when it becomes active.
+For instance, `AcidShowerEvent`s will periodically damage plants in the world. This is achieved by having `PlantComponent` add a listener to the `"damagePlants"` event on the `ClimateController`’s `EventHandler`, which will be cause damage to itself.
+
+### Lighting Effects
+In addition to affecting the game mechanics, certain `WeatherEvent`s may trigger changes in global lighting.
+
+TODO WHEN TOM STROOPER RETURNS
 
 # WeatherEvent
 A `WeatherEvent` is an abstract class representing any form of weather event beyond the typical daily temperature and humidity changes. These could include storms, geological activity, or off-world events such as solar flares or meteor showers.
