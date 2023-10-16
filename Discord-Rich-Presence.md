@@ -19,5 +19,9 @@ Currently, the implementation was chosen to be only use the necessary sections, 
   
 ## UML Diagram
 ![Discord Activity UML Diagram](https://raw.githubusercontent.com/UQcsse3200/2023-studio-1/e595833bda661a6b98805aba694b0430a2b74b86/assets/wiki/Discord%20Activity%20UML.png)
+
+## Testing
+Testing of this feature was not possible as it as it would require the ability to determine a users discord activity (which is not possible) or testing the library itself (which is not feasible or within the scope of this issue).
+
 ## Issues with Implementation
 One issue that was not directly apparent from the offset was that discord-rpc does not support ARM based processors such as M1, or M2. Hence, when members of the studio attempted to build the project they ran into issue. Through the assistance of Team 1, a solution was implement that just simply does not run this functionality when a user is on MacOS. Whilst this may not be the most effective solution (as the user misses out on functionality), it was the only feasible solution to complete within the timeline of the sprint as otherwise it would have been necessary to re implement the feature in another manner.
