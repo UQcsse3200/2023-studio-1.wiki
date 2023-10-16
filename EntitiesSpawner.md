@@ -25,3 +25,6 @@ This example code takes place in `create()` of `SpaceGameArea`. This configurati
     passiveSpawner.spawnNow();
     passiveSpawner.startPeriodicSpawning();
 ```
+
+## UML
+<img width="967" alt="Screenshot 2023-10-16 at 1 14 38 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/140485817/b6a189a1-884d-4243-aaaf-2ca24396bbf7">
