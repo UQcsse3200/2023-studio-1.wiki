@@ -36,7 +36,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Combat](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Combat)
   * [Programming Guide](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Programming-Guide)
   * [Integration of features](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-System-Testing-%E2%80%90-Entitiy-Drops%2C-Taming%2C-Combat%2C-Spawning/)
-  * [Sound Effects](https://github.com/UQcsse3200/2023-studio-1/wiki/Animal,-Hostiles,-Player-Related-Sounds)
+  * [Sound Effects](https://github.com/UQcsse3200/2023-studio-1/wiki/Animal,-Hostiles,-Player-Related-Sounds-with-Combat)
   * [Validation - User Testing](https://github.com/UQcsse3200/2023-studio-1/wiki/Validation-%E2%80%90-User-Testing-of-Alien-Fauna-Features-and-Overall-Gameplay)
   * [Fireflies](Fireflies)
   * [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
