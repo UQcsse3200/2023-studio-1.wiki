@@ -2,12 +2,12 @@ Combat was added make the game more enjoyable, allow the player to collect food 
 
 ## Weapon Types
 ### Sword
-The sword is a melee type weapon that allows the player to attack NPC entities within its range. This includes passive and hostile animals. To successfully attack an NPC, the player must press the use key while having the mouse aiming toward the NPC. If the NPC is within a 45 degree arc of the mouse position and within a 3 block range, the NPC will successfully be hit and the NPC will lose health.
+The sword is a melee type weapon that allows the player to attack NPC entities within its range. This includes passive and hostile animals. To successfully attack an NPC, the player must press the use key while having the mouse aiming toward the NPC. If the NPC is within a 45 degree arc of the mouse position and within a 3 block range, the NPC will successfully be hit and the NPC will lose health. The player may use the sword as much as they like with no draw backs.
 
 ![sword_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/3fca6b6a-6aa9-4e7a-a9d9-629e21dfd5ef)
 
 ### Gun
-The gun is a range type weapon that allows the player to attack NPC entities from a distance. To successfully attack an NPC, the player must press the use key while having the mouse aim toward the NPC. A projectile will then spawn and move in the direction of the mouse. If an NPC makes contact with the projectile, they will successfully be hit and lose health. The NPC will also experience some knock back from the bullet in the event that they do not die. 
+The gun is a range type weapon that allows the player to attack NPC entities from a distance. To successfully attack an NPC, the player must press the use key while having the mouse aim toward the NPC. A projectile will then spawn and move in the direction of the mouse. If an NPC makes contact with the projectile, they will successfully be hit and lose health. The NPC will also experience some knock back from the bullet in the event that they do not die. Due to the gun having ranged attacks, it has a cool down period for shooting so that the player cannot spam projectiles. Players will be able to shoot at most 6 projectiles, before having to wait at least 2 seconds before shooting again. This was done to balance out the gun weapon.
 
 ![gun_gif](https://github.com/UQcsse3200/2023-studio-1/assets/140485817/afdba995-51e1-45b1-886c-9c2a80965d51)
 
