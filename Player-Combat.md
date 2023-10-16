@@ -16,11 +16,13 @@ The gun is a range type weapon that allows the player to attack NPC entities fro
 
 ### Golden Egg
 Imbued with the speed of the AstroCluck, eating a golden egg increases the player's speed. To obtain a golden egg, you need to tame and feed an AstroCluck.
+
 <img width="183" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/6a7e6e8b-1d12-45a5-9b17-99d5adc0f156">
 
 
 ### Milk
 Drinking the milk of the GalaticGrazer will strengthen the player and allow them to do more damage. To obtain milk, tame and feed a GalacticGrazer.
+
 <img width="148" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/26835220-c058-49c5-8a6a-198228a0c1ae">
 
 
