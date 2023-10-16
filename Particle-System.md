@@ -1,4 +1,4 @@
-# Particle Effects
+# Particle System
 
 To enhance the gameplay of the game and to add “Juice” to it, a system that renders particle effects has been added. This system uses the particle effects system provided in the LibGdx framework (see [here](https://libgdx.com/wiki/graphics/2d/2d-particleeffects)); however, various components have wrapper and extended this functionality allowing to be implemented in our game. The addition of these effects alleviates the need for several ui components as game state information can be conveyed via visual effects instead.
 
