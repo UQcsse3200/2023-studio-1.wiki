@@ -40,7 +40,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Validation - User Testing](https://github.com/UQcsse3200/2023-studio-1/wiki/Validation-%E2%80%90-User-Testing-of-Alien-Fauna-Features-and-Overall-Gameplay)
   * [Fireflies](Fireflies)
   * [Entity Indicator](https://github.com/UQcsse3200/2023-studio-1/wiki/Entity-Indicator)
-  * [Visual Effects for Animal Interactions] (https://github.com/UQcsse3200/2023-studio-1/wiki/Visual-Effects-for-Animal-Interactions)
+  * [Visual Effects for Animal Interactions](https://github.com/UQcsse3200/2023-studio-1/wiki/Visual-Effects-for-Animal-Interactions)
 
 * Plants
   * [Plant Component](Plant-Component)
