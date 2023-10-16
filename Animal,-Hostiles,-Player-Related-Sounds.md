@@ -1,1 +1,2 @@
 # Introduction
+This page is used to give information on where all the sounds have been sourced. Sounds were implemented for animals, hostiles and certain player actions to increase the juice of the game. 
