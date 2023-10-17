@@ -37,3 +37,10 @@ import com.csse3200.game.components.plants.PlantMouseHoverComponent;
 ``` Java
 plant.addComponent(new PlantMouseHoverComponent());
 ```
+
+# Test Plan
+- create the setUp method to be run before each test
+- initialize the `PlantInfoDisplayComponent` object 
+- mock the necessary dependencies 
+- create tests for the setter and getter methods
+- create tests for all other methods
