@@ -2,7 +2,7 @@
 Two test the cutscene system, both the Cutscene class and the CutsceneDisplay component need to be tested to ensure full coverage.
 
 ## Cutscene Class
-Since there is no branching within the the Cutscene class, only one path needs to be tested. This path involves the instantiation of the Cutscene object, the calling of the spawnCutscene method and then the calling of the endCutscene method at a later when the continue button is pressed in the Cutscene display. The `spawnCutscene` and `endCutscene` methods can be tested by observation since they mostly deal with UI component CutsceneDisplay. However, Junit tests can be implemented to test to see if the `pauseGame` and `unPauseGame` correctly modify the game state as well as using observation. The test plan for each individual method is shown below.
+Since there is no significant branching within the the Cutscene class, only one path needs to be tested. This path involves the instantiation of the Cutscene object, the calling of the spawnCutscene method and then the calling of the endCutscene method at a later when the continue button is pressed in the Cutscene display. The `spawnCutscene` and `endCutscene` methods can be tested by observation since they mostly deal with UI component CutsceneDisplay. However, Junit tests can be implemented to test to see if the `pauseGame` and `unPauseGame` correctly modify the game state as well as using observation. The test plan for each individual method is shown below.
 ### `spawnCutscene`
 Used logging in each of the methods called to determine if the correct methods were called. Also used the terminal command dialogueScreen to observe that the `spawnCutscene` method works as intended with the game being paused and the cutscene display being spawned.
 ### `pauseGame`
@@ -21,7 +21,7 @@ Observed that this method correctly dims the screen.
 ### `placeSprite`
 Observed that this method correctly places the sprite in the top left cell of the table. Used the table debug mode to double check this.
 ### `spawnSprite`
-Used logging in each of the methods called inside this method to ensure that the correct methods are called. Observed that this method correctly calls the `placeSprite` method.
+Used logging in each of the methods called inside this method to ensure that the correct methods are called. Observed that this method correctly calls the `placeSprite` method. Also saw that this method correctly handles the `RADIO` and `ALIEN` cutscene types by observing that the correct images were displayed in the cutscene.
 ### `spawnDialogueBox`
 Observed that this method correctly displays the dialogue text within the Typing Label. Also observed that it also correctly sizes the typing label widget and places it in the top right cell of the table widget. Used the table debug mode to double check this.
 ### `spawnContinueButton`
