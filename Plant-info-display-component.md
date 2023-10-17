@@ -17,6 +17,21 @@ This condensed table provides a more detailed breakdown of the `PlantInfoDisplay
 | Initialization | The component initializes during the game's startup, setting up event listeners for specific in-game events. | Startup | `create` |
 | Window Management | The component creates and manages a display window for information, making it visible or hidden as needed. | Dynamic | `createWindow`, `toggleOpen` |
 
+# Plant Info Breakdown
+This is an example of what the Plant Info Display looks like when the player is hovering their mouse over a plant.
+![plantInfoDisplayExample](https://github.com/UQcsse3200/2023-studio-1/assets/135190075/5920dc55-7401-4ac3-9ca4-d1b6f28a4080)
+
+Description of what each of the items in the plant info display means:
+| Item in UI | Description |
+|------------|-------------|
+| Growth Stage: `CURRENT GROWTH STAGE`| This indicates the current growth stage of the plant where `CURRENT GROWTH STAGE` can be, `SEEDLING`, `SPROUT`, `JUVENILE`, `ADULT`, `DECAYING`, `DEAD`|
+| Water Level: `CURRENT WATER LEVEL`/`IDEAL WATER LEVEL` | Indicating the current water level of the crop tile compared to the ideal water level of the plant. The goal is to balance the water level in the tile to be as close to the ideal water level as possible to grow the plant faster. |
+| Water Status: `STATUS` | String representation for the water level in the tile, this is a bit easier to understand that the water level outlines above. There are three strings representing the current water status. `Under watered`, `Over watered`, and `Ideal water level`. |
+| Health: `CURRENT HEALTH`/`CURRENT MAX HEALTH` | Shows the current health of the plant as well as the maximum health this plant can achieve at the current growth stage. |
+| Growth Level: `CURRENT GROWTH LEVEL`/`GROWTH THRESHOLD` | Shows the player how far away from achieving the next growth level a plant is. The `GROWTH THRESHOLD` is the level the `CURRENT GROWTH LEVEL` must reach before the plant advances to the next growth stage. |
+
+
+
 
 # Variables
 - `private Window window`: window used to display the information.
