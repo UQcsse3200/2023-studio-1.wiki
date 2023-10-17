@@ -8,6 +8,16 @@ The PlantInfoDisplayComponent is an extension of the UIComponent. Its primary re
 - _**Plant Information Display:**_ When players hover their mouse over a plant, this component showcases pertinent details about the plant's current state. It enriches the player experience by providing plant-related context.
 - _**Active Mission Display:**_ In moments when players are not interacting with a plant, the `PlantInfoDisplayComponent` transitions seamlessly to displaying active mission information. This feature ensures that players are always aware of their ongoing quests, promoting engagement with the game's objectives.
 
+# Functionality Breakdown
+This condensed table provides a more detailed breakdown of the `PlantInfoDisplayComponent` functionality, including its usage, methods, and interactions with the game world. This table offers a comprehensive overview of the component's capabilities.
+
+| Functionality | Description | Usage | Methods |
+|---------------|-------------|-------|---------|
+| Display Information | Displays plant information when the player hovers over a plant, and active missions when not interacting with plants. | Dynamic | `showPlantInfo`, `clearInfo` |
+| Initialization | The component initializes during the game's startup, setting up event listeners for specific in-game events. | Startup | `create` |
+| Window Management | The component creates and manages a display window for information, making it visible or hidden as needed. | Dynamic | `createWindow`, `toggleOpen` |
+
+
 # Variables
 - `private Window window`: window used to display the information.
 - `private Label label`: the label for the plant information.
