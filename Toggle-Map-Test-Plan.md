@@ -1,0 +1,1 @@
+As the toggleable map class only spawns and removes UI elements and does not change the state of the game, visual confirmation was used for testing. This was done by pressing the ‘M’ key to spawn/despawn the map and confirm functionality. Logging is also used to log certain events concerning the Toggleable Map.
