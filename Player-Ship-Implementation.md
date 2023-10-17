@@ -39,6 +39,8 @@ Currently the player will be able to find this location by seeing the [`ShipDebr
 # `ShipEater` Entity [sprint 3 bonus]
 The `ShipEater` is an entity that has a chance of spawning when a player destroys a [`ShipDebris` Entity](./Player-Ship#shipdebris-entity). Upon spawning, they move towards the  [`Ship` Entity](./Player-Ship#ship-entity). Once close enough, they will periodically _decrease_ the repair state of the ship. `ShipEater` Entities will only have a chance to spawn once the player unlocks weapons (part of the [Home Sick Quest](../Storyline#quest-home-sick)) so that they can have a chance to defeat them.
 
+Full Ship Eater documentation can be found [here](./Ship-Eater).
+
 Note: any existing unlocks on the ship (e.g. time skip or light) will _not_ be removed as the repair state decreases, but further progress will be hindered. 
 
 # Ship Quests
