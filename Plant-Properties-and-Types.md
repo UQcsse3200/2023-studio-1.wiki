@@ -2,51 +2,45 @@ There will be many types of plants in the game which can be harvested. Once harv
 
 # Plant Properties
 
-Plants will have each of the following properties:
-##  Current Health
-Represented as an integer. If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. Each plant type is assigned a maximum health.
+## Numerical Properties
 
-## Maximum Health
-An integer representing the maximum health that a plant has at each stage of growth. 
+| Effect | Type | Description | 
+| --- | --- | --- |
+| Current Health | Integer | If a plant's health reaches 0 it dies. Health can decrease due to receiving damage from other entities in the game. Health increases on plant growth, or can be increased if the player uses growth-purpose consumables on the plant. |
+| Maximum Health | Integer | Represents the maximum health that a plant has at each stage of growth. |
+| Ideal Water Level | Float between 0 and 2 | The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on. |
+| Current Age | Float | Starts at 0 when a seedling is first planted onto a tile on the map. Every 6 minutes (half day) the age is incremented by 0.5. The age will be used to keep track of how many in game days the plant has been alive. |
+| Adult Lifespan | Integer | The number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**. |
 
-##  Ideal Water Level
-Represented as a float between 0 and 2. The ideal water level will determine the growth rate of the plant, depending on the water level of the tile the plant is placed on.
 
-##  Current Age
-Represented as a float. Starts at 0 when a seedling is first planted onto a tile on the map. Every 6 minutes (half day) the age is incremented by 0.5. The age will be used to keep track of how many in game days the plant has been alive.
+## Area of Effect
+Plants may hold the following properties depending on their type, which cast an effect on objects within their radius.
+
+| Effect | Description |
+| --- | --- |
+| Decay/Dead | Triggered when a plant is decaying or dead. This effect decreases the health of all plants near the decaying or dead plant. This encourages the player to remove dead and decaying plants. |
+| Health | Triggered by adult **REPAIR** type plants. This effect increases the health of plants, animals, and the player when they are near the REPAIR plant. |
+| Eat | Triggered by adult **DEFENCE** type plants. This effect allows the **DEFENCE** plant to eat any animals that are near it. There is a cool down period after eating an animal. |
+| Poison | Triggered by adult **DEADLY** type plants. This effect damages the health of the player or animals when they come near it. |
+
 
 ## Growth Stage
 A plant has 6 stages of growth each represented by an integer. At each stage the plant has a percentage of the maximum health of the fully grown plant.
 
-**1 Seedling**: initial stage of a plant. Can be planted on the tile. 5% maximum health.
-
-**2 Sprout**: a plant in the first stages of growth. Not harvestable. 10% maximum health.
-
-**3 Juvenile**: the plant is showing signs of growth. Has 30% maximum health.
-
-**4 Adult**: the plant is fully grown and is harvestable. The plant will no longer grow at this stage. When harvested the plant will drop its items. Plants can stay at this stage depending on their  _adult lifespan_. 100% maximum health.
-
-**5 Decaying**: after the plant has exhausted their _adult lifespan_ the plant's health is reduced by 10% every 3 minutes.
-
-**6 Dead**: the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile or will disappear.
+| Stage | Description | Maximum Health |
+| --- | --- | --- |
+| Seedling | Initial stage of a plant. Can be planted on the tile. | 5% |
+| Sprout | A plant in the first stages of growth. Not harvestable. | 10% |
+| Juvenile | The plant is showing signs of growth. | 30% |
+| Adult | The plant is fully grown and is harvestable. The plant will no longer grow at this stage. When harvested the plant will drop its items. Plants can stay at this stage depending on their adult lifespan. | 30% |
+| Decaying | Reached after the plant has exhausted their adult lifespan |  Health is reduced by 10% every 3 minutes |
+| Dead | the plant's health reaches 0 after decay. The plant is no longer harvestable and can only be removed from the tile or will disappear. | 0 |
 
 Growth will be determined by the type of plant and the state of the tile at which it is placed. When a plant meets the requirements to grow, a method is called to increase the growth stage to the subsequent growth level. The maximum health and plant texture will also be updated according to the new level.  The method is called once every one in-game day.
 
+
 ## Harvest Drops
 Once reaching the adult growth stage, plants will have the ability to drop items that will benefit the player. The mechanism for items being dropped will vary based on the type of plant. **FOOD**, **HEALTH**, and **DEADLY** plant types will drop items on harvest. **REPAIR** and **PRODUCTION** plant types will drop items at regular time intervals. 
-
-## Adult Lifespan
-An integer representing the number of cycles a plant can exist at the Adult Growth Stage before its Growth Stage is changed to **6 Decaying**.
-
-## Area of Effect
-
-**Decay / Dead**: Triggered when a plant is decaying or dead. This effect decreases the health of all plants near the decaying or dead plant. This encourages the player to remove dead and decaying plants.
-
-**Health**: Triggered by adult REPAIR type plants. This effect increases the health of plants, animals, and the player when they are near the REPAIR plant.
-
-**Eat**: Triggered by adult DEFENCE type plants. This effect allows the DEFENCE plant to eat any animals that are near it. There is a cool down period after eating an animal.
-
-**Poison**: Triggered by adult DEADLY type plants. This effect damages the health of the player or animals when they come near it.
 
 
 # Plant Types
