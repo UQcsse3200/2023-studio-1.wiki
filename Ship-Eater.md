@@ -15,6 +15,7 @@ The sprite was an original design by Team 2, brought to life late at night with 
 The ship eater ended up requiring many different components to make its logic work. An overview is in the UML diagram below.
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/82008326/aef788b2-de71-4407-a6f5-d6cce6d887d2)
 
-The ship eaters logic priorities were hiding > eating > digging > moving. This cause many problems in the initial implementation, where the components inherited from base classes such as `AttackPatternComponent` or `AnimalAnimationController`. Thus, the design was changed to make new classes with no inheritance to accomodate the proper event firing functionality.
+The ship eaters logic priorities were hiding > eating > digging > moving. This caused many problems in the initial implementation, where the components inherited from base classes such as `AttackPatternComponent` or `AnimalAnimationController`. There were simply too many race conditions, which either caused the completely wrong behaviour to occur, or the ship eater entity would start glitching between multiple behaviours. Thus, the design was changed to make new classes with no inheritance to accomodate the proper event firing functionality. This was specifically achieved by passing variables into the events to signify state.
 
+# Testing
 Not only was this tested extensively in game by spawning ship eater in various locations (near player, on top of obstacles, etc.), but a full coverage test suite was also written. This included checking the ship eaters only spawn when the player has completed the desired quest.
