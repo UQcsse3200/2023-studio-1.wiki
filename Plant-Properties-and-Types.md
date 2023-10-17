@@ -46,21 +46,20 @@ Once reaching the adult growth stage, plants will have the ability to drop items
 # Plant Types
 There are a total of 6 different plants. 
 
+
 ## cosmicCob
 A special variety of corn with purple leaves and fantastic multicoloured cobs. The fruit from this plant is essential for sustaining human life
 on this harsh planet.
 
-Name: Cosmic Cob
 
-Type: FOOD
-
-Description: Nutritious space corn!
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 400
+| Property | Value |
+| --- | --- |
+| Name | cosmicCob |
+| Type | FOOD |
+| Description | A nutritious snack with everything a human needs to survive, the local fauna won’t touch it though. Suspiciously high in protein and fat… |
+| Ideal Water Level | 1 |
+| Adult Lifespan | 3 |
+| Maximum Health | 200 |
 
 ![corn_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1db88c4b-ab32-4cda-9436-87eb2331e7db)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/2b7169ad-a0b2-4aac-9d64-a42fbceffb55)
@@ -70,17 +69,14 @@ Maximum health: 400
 Aloe Vera produces a healing gel that serves as a remedy for various health issues. The healing gel can be applied to humans and plants to restore
 lost health.
 
-Name: Aloe Vera
-
-Type: HEALTH
-
-Description: Produces gel that can be used for healing.
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 300:
+| Property | Value |
+| --- | --- |
+| Name | aloeVera |
+| Type | HEALTH |
+| Description | A unique plant that once ground down to a chunky red paste can be used to heal significant wounds, it’s a miracle! |
+| Ideal Water Level | 1.2 |
+| Adult Lifespan | 5 |
+| Maximum Health | 150 |
 
 ![aloevera_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7e4ad71a-0757-4ad7-851c-b0689adfcdd8)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/f69620b7-3711-409f-97f0-305f87131506)
@@ -88,17 +84,15 @@ Maximum health: 300:
 
 ## hammerPlant
 
-Name: Hammer Plant
 
-Type: REPAIR 
-
-Description: Repairs plants within its healing radius.
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 200:
+| Property | Value |
+| --- | --- |
+| Name | hammerPlant |
+| Type | REPAIR |
+| Description | A useful plant resembling a hand holding a hammer that repairs the other nearby plants, maybe they were friends! |
+| Ideal Water Level | 0.7 |
+| Adult Lifespan | 7 |
+| Maximum Health | 250 |
 
 ![hammer_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/a643cf4e-d98d-4ad7-9d7f-ab5b4e09f5a5)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/0dea7e89-5153-496a-9f73-55e6d2feca75)
@@ -107,17 +101,15 @@ Maximum health: 200:
 ## spaceSnapper
 Once this plant reaches maturity it will try to eat any animal that comes in its path. Luckily is hates the taste of humans. 
 
-Name: Space Snapper
 
-Type: DEFENCE
-
-Description: I eat the fauna!
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 400:
+| Property | Value |
+| --- | --- |
+| Name | spaceSnapper |
+| Type | DEFENCE |
+| Description | A hangry plant that will gobble any nasty pests nearby. Keep small pets and children out of snapping distance! |
+| Ideal Water Level | 0.5 |
+| Adult Lifespan | 15 |
+| Maximum Health | 300 |
 
 ![venus_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/7c4cd490-91ed-45f0-b439-6ccc4f60e05e)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/e8537eeb-6442-459f-9e04-67073927d846)
@@ -127,15 +119,15 @@ Maximum health: 400:
 
 Name: Atmoic Algae
 
-Type: PRODUCTION
 
-Description: A highly efficient oxygen-producing plant.
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 100:
+| Property | Value |
+| --- | --- |
+| Name | atomicAlgae |
+| Type | PRODUCTION |
+| Description | A highly efficient oxygen-producing plant. |
+| Ideal Water Level | 1.5 |
+| Adult Lifespan | 4 |
+| Maximum Health | 100 |
 
 ![waterweed_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/fd4f2666-8696-4a1d-8cbc-3f5298452cce)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/d0394727-7b8f-4752-ad58-f60a616cadab)
@@ -145,17 +137,15 @@ Maximum health: 100:
 Once this plant reaches maturity it will poison any animal that comes too close. The berries it produces are highly poisonous to humans but not the
 aliens native to the planet. Be sure to have some Aloe Vera gel handy if you plan on collecting some berries!
 
-Name: Deadly Nightshade
 
-Type: DEADLY
-
-Description: grows deadly poisonous berries.
-
-Ideal water level: 0.7
-
-Adult lifespan: 5
-
-Maximum health: 200
+| Property | Value |
+| --- | --- |
+| Name | deadlyNightShade |
+| Type | DEADLY |
+| Description | Grows deadly poisonous berries. |
+| Ideal Water Level | 1 |
+| Adult Lifespan | 2 |
+| Maximum Health | 130 |
 
 ![belladona_set](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/db53b3e7-d309-4e30-a591-69f6e472cc94)
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/2087a70b-f471-4372-b289-9f126e0e1140)
