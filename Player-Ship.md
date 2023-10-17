@@ -23,3 +23,11 @@ The Ship has an integrated UI that shows the user the available ship features an
 Once the player reaches the required repair level, teleporting is unlocked and the Telporter item is granted. The Teleporter allows the player to teleport back to the ship from any location on the in game map by simply interacting with the item in hand.
 
 ![teleporter](https://github.com/UQcsse3200/2023-studio-1/assets/110513715/1ffbafc3-daa9-40da-ab4e-1e9bd507e875)
+
+# External Assets
+The following audio clips have been used in this section, some with modifications:
+- install_ship_part.wav: https://freesound.org/people/LuannWepener/sounds/326102/
+- ship_feature_unlocked.wav: https://freesound.org/people/FoolBoyMedia/sounds/352667/
+- ship_teleport.wav https://freesound.org/people/jack_urbanski/sounds/495674/
+- ship_eater_attack.wav: https://freesound.org/people/Department64/sounds/547281/
+- ship_clue_solved.wav (unsure): https://freesound.org/people/FoolBoyMedia/sounds/256089/
