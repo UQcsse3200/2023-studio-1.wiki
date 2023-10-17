@@ -62,6 +62,9 @@ This screen introduces the game, and has an image of the planet coming into fram
 
 {WAIT=1}You plummet onto the planet’s surface…
 ```
+
+Resources used for this animation
+* [Kenney Planets](https://kenney.nl/assets/planets) was used to make the planet image 
 #### Crash Animation
 A POV animation of the player crashing down to the planet in their ship.
 
