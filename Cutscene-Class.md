@@ -20,5 +20,24 @@ Doing so will generate a cutscene like the below.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Cutscene%20Alien%20Example.PNG)
 
+## Adding a new Cutscene Type
+To add a new type of cutscene (this will only change the Picture and window text), you first have to add a new value to the `CutsceneType` enum in the Cutscene class. Then you will have to create an image to be used in the CutsceneDisplay (The image cannot be too wide, try to give it a ratio of width:height of 1:2 at a minimum) and an atlas file for it too. Then in the `spawnSprite` method in the CutsceneDisplay class you will have to add an additional else if statement inside of the main if statement (feel free to convert to a switch statement if more cutscene types are added). Then add the following code to the bottom of the if statement modifying it to include your new cutscene type enum and atlas file.
+
+`} else if (this.cutsceneType == Cutscene.CutsceneType.[YOUR CUTSCENE ENUM GOES HERE]) {`
+
+            npcAtlas = ServiceLocator.getResourceService().getAsset("images/[YOUR ATLAS FILE GOES HERE]", TextureAtlas.class);
+
+            region = npcAtlas.findRegion(DEFAULT);
+
+`}`
+
+Additionally, to change the name that is displayed at the top of the dialogue window, you will have to modify the `spawnCutsceneDisplay` method by adding an additional else if statement in the main if statement using the below code modifying it to include the values you want.
+
+`else if (this.cutsceneType == Cutscene.CutsceneType.[YOUR CUTSCENE ENUM GOES HERE]) {`
+
+            dialogueWindow = new Window("[THE BNAME YOU WANT TO BE DISPLAYED GOES HERE]", skin);
+
+`}`
+
 ## Cutscene UML Diagram
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/main/assets/wiki/Cutscene%20UML%20Diagram.drawio.png)
