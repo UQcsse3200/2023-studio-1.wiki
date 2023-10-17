@@ -53,3 +53,8 @@ Description of what each of the items in the plant info display means:
 The PlantInfoDisplayComponent is dependent on the PlantMouseHoverComponent and the PlantInfoService to determine what information to display, and when to display it.
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/blob/3fa68928973e9eca6991772ecb8bf5bfa6131ea6/assets/wiki/plants_uml/PlantInfoDisplay_UML.png)
+
+# Test Plan
+- create the setUp method to be run before each test
+- initialize the `PlantInfoDisplayComponent` object 
+- create tests for the setter and getter methods
