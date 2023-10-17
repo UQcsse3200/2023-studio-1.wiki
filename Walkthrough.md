@@ -61,8 +61,8 @@ You should also note that this act introduces non-mandatory quests, which can be
 4. You will have received the next story quest, `Ship Repairs`, along with 3x `ship part`s in your inventory
 5. Equip the `ship part`s, walk over to the ship (near where you spawned) and use the ship parts on the ship. After using all 3, you should notice the ship change slightly to indicate your repairs. For more information on repairing the ship, see the relevant wiki page.
 5. Return to the alien and collect the reward for `Ship Repairs`
-6. Your next task is to collect and add 17x `ship part`s to your ship. You will be given 1 extra ship part for collecting the reward for `Ship Repairs`, but most of the ship parts will need to be gathered by completing other random quests. Accept non-mandatory quests and explore around the game to find more ship parts, and add them to your ship. For more information on repairing your ship (and the benefits you get from doing so), see the relevant wiki page.
-7. After adding 17x `ship part`s to your ship, return to the alien and collect the reward for `Bringing It All Together`
+6. Your next task is to collect and add 7x `ship part`s to your ship. Ship parts will need to be gathered by completing other random quests or activities. You will be given 1 Clue item for collecting the reward for `Ship Repairs` which will spawn a Ship Part Tile that when dug up, rewards a ship part. Accept non-mandatory quests and explore around the game to find more ship parts, and add them to your ship. For more information on repairing your ship (and the benefits you get from doing so), see [here](https://github.com/UQcsse3200/2023-studio-1/wiki/Player-Ship).
+7. After adding 7x `ship part`s to your ship, return to the alien and collect the reward for `Bringing It All Together`
 8. Finally, collect this act’s main quest’s reward - collect the reward for `Making Contact`
 
 By collecting the reward for `Making Contact`, you have successfully completed act II of the game. A dialogue screen should appear. After you click `Continue`, another dialogue screen will quickly appear, signalling the beginning of act III of the game.
