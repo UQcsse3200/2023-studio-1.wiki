@@ -6,6 +6,6 @@ The terrain movement modifiers can be further tested within the game by observin
 # User Testing
 If user testing is conducted for the terrain movement modifiers, it is recommended to use simple testing methods such as think-aloud, interviews, and questionnaires to gauge users' opinions on the speed modifiers in the game. These methods should try to determine the following:
 
-|Feedback| test | test|
-|-------------------------|---------------|---------------|
+|Feedback|test|test|
+|----|----|----|
 | test | test| test |
