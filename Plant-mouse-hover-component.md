@@ -40,7 +40,7 @@ plant.addComponent(new PlantMouseHoverComponent());
 
 # Test Plan
 - create the setUp method to be run before each test
-- initialize the `PlantInfoDisplayComponent` object 
+- initialize the `PlantMouseHoverComponent` object 
 - mock the necessary dependencies 
 - create tests for the setter and getter methods
 - create tests for all other methods
