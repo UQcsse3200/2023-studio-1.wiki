@@ -22,3 +22,9 @@ import com.csse3200.game.components.plants.PlantProximityComponent;
 ``` Java
 plant.addComponent(new PlantProximityComponent());
 ```
+
+# Test Plan
+- create the setUp method to be run before each test
+- initialize the `PlantProximityComponent` object 
+- mock the necessary dependencies 
+- create tests for all methods
