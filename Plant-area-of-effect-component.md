@@ -53,3 +53,8 @@ plant.addComponent(new PlantAreaOfEffectComponent(2f, "decay"));
 
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/58474871/23aca6eb-3740-4420-977b-f1993c02af81)
 
+# Test Plan
+* Verify that the PlantAreaOfEffectComponent object is initialized correctly with a radius of 1f and an empty effect type string.
+* Ensure that the mock Fixture and Entity objects are created for testing purposes.
+* Radius and Effect Getter and Setter tests to verify the correctly set and retrieve the correct values:
+* Collision Handling Tests: verify that it behaves as expected when the fixture "me" is mocked, ensuring that no entities are added/removed to the range.
