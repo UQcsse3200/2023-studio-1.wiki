@@ -62,6 +62,13 @@ This screen introduces the game, and has an image of the planet coming into fram
 
 {WAIT=1}You plummet onto the planet’s surface…
 ```
+### Crash Animation
+An POV animation of the player crashing down to the planet.
+Resources used are as follows:
+* Ship Cockpit - DALL-E prompted with "pixelart space ship cockpit first person view".
+* [Ship Rumble Source](https://www.zapsplat.com/music/4-wheel-atv-ride-through-the-desert/)
+* [Crash Sound Source](https://www.zapsplat.com/music/building-explosion-loud-large-various-materials/)
+
 ### Alien NPC Dialogue Screen
 This screen will just have a picture of the alien npc along with the dialogue necessary. This screen helps to progress the story of the game by giving the alien a personality and also introducing the story behind various quests. Mosts `Quest`s will have dialogue upon collection of their reward, and will be unique to the `Quest`.
 
