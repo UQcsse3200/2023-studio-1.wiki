@@ -1,5 +1,22 @@
 # Description
-This component allows plants to have an area that can detect other entities and effect them. The unique effects that plants have are based on the type of plant it is applied to and the current growth stage of the plant. The effects include a healing, poison, eating, and dead/decay. This component is very similar to the InteractionDetector component but it has been specialised just for plants.
+This component allows plants to have an area that can detect other entities and effect them. The unique effects that plants have are based on the type of plant it is applied to and the current growth stage of the plant. The effects include a healing, poison, eating, sound, and dead/decay. This component is very similar to the InteractionDetector component but it has been specialised just for plants.
+
+# Functionality Breakdown
+The plant AOE effects are dependent on the current weather conditions in the game. The current weather event will change the effect by adding or subtracting a `plantAoeWeatherModifier` integer from the existing effect.
+
+Summary of the effects that each plant can have an other entities.
+
+Firstly, these two effects are shared by all plants:
+- `Decay`: When this plant is in a state of decay, the health of all plants around it in a 1 tile radius is decremented every 5 minutes of in game time. The rate at which the health of the surrounding plants is decremented depends on the current weather in the game. Under normal weather conditions, the health is decremented 4 points. If there is a weather event happening in game, then the rate at which the health is decreased is `4 - plantAoeWeatherModifier`.
+- `sound`: Play a sound once an hour if the player is in range of the plant.
+
+Summary of specialised effects:
+
+| Plant Name | Plant Type | Aoe Effect Description | Entities effected | Aoe effect value | 
+|------------|------------|------------------------|-------------------|------------------|
+| Hammer Plant | REPAIR | `health`: Heal the Player, Plants and Animals with approximately a one tile radius of the Hammer Plant. | Player, Bat, Astrolotl, dragonfly, chicken, oxygen eater, cow | Health of other plants in incremented by `4 + plantAoeWeatherModifier` |  
+| Space Snapper | DEFENCE | `eat`: Eat any animal NPC that comes comes within approximately a one tile radius of the Space Snapper. | Bat, Astrolotl, dragonfly, chicken, oxygen eater, cow |This effect just destroys the animal that comes too close. |
+| Deadly Nightshade | DEADLY | `poison`: Poison the player and any animals that come within a one tile radius of the Deadly Nightshade. The poison effect will reduce the health of the entity within the radius every 5 minutes of in game time until the entity leaves the radius. | Player, Bat, Astrolotl, dragonfly, chicken, oxygen eater, cow | `Animals`: The health of animals is 'increased' by, `-5 - plantAoeWeatherModifier`. `Player`: The health of the player is 'increased' by, `-1 - plantAoeWeatherModifier`. |
 
 # Variables
 - `private float radius`: The radius of the area of effect.
