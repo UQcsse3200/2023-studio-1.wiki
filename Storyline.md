@@ -62,8 +62,8 @@ This screen introduces the game, and has an image of the planet coming into fram
 
 {WAIT=1}You plummet onto the planet’s surface…
 ```
-### Crash Animation
-An POV animation of the player crashing down to the planet.
+#### Crash Animation
+A POV animation of the player crashing down to the planet in their ship.
 Resources used are as follows:
 * Ship Cockpit - DALL-E prompted with "pixelart space ship cockpit first person view".
 * [Ship Rumble Source](https://www.zapsplat.com/music/4-wheel-atv-ride-through-the-desert/)
