@@ -7,7 +7,7 @@ The `TerrainTile` class also contains a private boolean _isTraversable_ value wh
 Movement modifiers are applied to the player entity through the `PlayerActions` class using the **updateSpeed()** method.
 
 ## Movement Modifiers for non-Player entities
-Movement modifiers are applied to non-player entities through the `PhysicsMovementComponent` class using the **updateSpeed()** method.
+Movement modifiers are applied to non-player entities through the `PhysicsMovementComponent` class using the **updateSpeed()** method. This method includes a check to only apply terrain movement modifiers to non-flying entities since flying entities fly above the terrain.
 
 ## Traversable and Non-Traversable Terrain
 The following tiles are traversable.
