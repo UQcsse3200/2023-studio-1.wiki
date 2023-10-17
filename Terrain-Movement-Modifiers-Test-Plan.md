@@ -8,8 +8,8 @@ If user testing is conducted for the terrain movement modifiers, it is recommend
 
 |Topic|Insight|Reasoning|
 |----|----|----|
-|Player Movement Speed| test| test|
-|Non-Player Entities Movement Speeds| test| test|
+|Player Movement Speed| Users should be asked questions about how they feel about player movement within the game| This is to gauge if users are happy with the speed of movement of the player|
+|Non-Player Entities Movement Speeds| Users should be asked questions about how they feel about the movement of non-player entities within the game| This will determine if the player thinks that the movement of other entities makes sense in relation to their own movement speeds|
 |Ease of Learning of Movement Modifiers| test| test|
 |Satisfaction with Movement Modifiers for Different Terrain Tiles| test| test|
 
