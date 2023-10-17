@@ -1,6 +1,20 @@
 # Description
 This component triggers an event that indicates if the player is hovering their mouse cursor over a the plant entity that this component is attached to.
 
+# Functionality Breakdown
+This component is essential for the `PlantInfoDisplayDomponent` to function properly. This component overrides the `update()` method from the Component class so that the info being displayed on the `PlantInfoDisplayDomponent` is updated every frame. The update function works by getting the current position of the users mouse and comparing it to the current position of the crop tile that the plant is attached to. If these two positions are equal, then an event for the `PlantInfoService` is triggered, 
+``` Java
+ServiceLocator.getPlantInfoService().getEvents().trigger("showPlantInfo, plantName, plantInfo);
+```
+
+If the positions do not match then this event is triggered,
+``` Java
+ServiceLocator.getPlantInfoService().getEvents().trigger("clearPlantInfo);
+```
+
+These events inform the `PlantInfoDisplayComponent` the correct information to display.
+
+
 # Variables
 - `private boolean showInfo`: Indicates if the cursor is over the plant.
 - `private boolean plantDead`: Is true if the plant is dead and no more info should be displayed.
