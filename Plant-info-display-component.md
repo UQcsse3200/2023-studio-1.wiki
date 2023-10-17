@@ -1,5 +1,12 @@
 # Description
-This component is used to display relevant information about the current status of a plant. This component interacts closely with the PlantMouseHoverComponent. When the player hovers their mouse over a plant the plant information is displayed, when the player does not have their mouse over a plant, the active missions are displayed. 
+The PlantInfoDisplayComponent.java is a vital component within our game's user interface, primarily responsible for displaying essential information about the current status of plants and active missions. This component works in tandem with the PlantMouseHoverComponent, ensuring that players receive the information they need based on their interactions with the game world.
+
+This page provides a comprehensive guide to the PlantInfoDisplayComponent, explaining how it seamlessly switches between displaying plant information when players hover their mouse over a plant and showcasing active missions when they are not interacting with a plant. It enhances player immersion and interaction with the game world, providing crucial insights into both plant and mission-related details.
+
+# Class Overview
+The PlantInfoDisplayComponent is an extension of the UIComponent. Its primary responsibility is to display relevant information in two distinct scenarios:
+- _**Plant Information Display:**_ When players hover their mouse over a plant, this component showcases pertinent details about the plant's current state. It enriches the player experience by providing plant-related context.
+- _**Active Mission Display:**_ In moments when players are not interacting with a plant, the `PlantInfoDisplayComponent` transitions seamlessly to displaying active mission information. This feature ensures that players are always aware of their ongoing quests, promoting engagement with the game's objectives.
 
 # Variables
 - `private Window window`: window used to display the information.
