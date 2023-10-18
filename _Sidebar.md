@@ -28,6 +28,7 @@
 * [Programming Guide](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-%E2%80%90-Programming-Guide)
 * [Integration of features](https://github.com/UQcsse3200/2023-studio-1/wiki/Alien-Fauna-System-Testing-%E2%80%90-Entitiy-Drops%2C-Taming%2C-Combat%2C-Spawning/
 )
+
 * [Fireflies](Fireflies)
 
 </details>
@@ -91,9 +92,11 @@
   * [Fish](Fish)
 </details>
 
-[Save and Load the game](https://github.com/UQcsse3200/2023-studio-1/wiki/Save---Load-game)
-[Discord Rich Presence](https://github.com/UQcsse3200/2023-studio-1/wiki/Discord-Rich-Presence)  
-[DJ Khaled](https://github.com/UQcsse3200/2023-studio-1/wiki/DJ-Khaled-Fanfic)
+[Save and Load the game](Save---Load-game)
+
+[Discord Rich Presence](Discord-Rich-Presence)  
+
+[DJ Khaled](DJ-Khaled-Fanfic)
 
 ## Game Engine
 [Getting Started](Getting-Started)
