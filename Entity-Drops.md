@@ -33,4 +33,4 @@ The chicken will now drop eggs, can be fed to drop golden eggs, and will drop me
 # System Overview
 The entity drops feature is handled by the following classes
 
-![image](https://github.com/UQcsse3200/2023-studio-1/assets/98884418/93915b05-d119-4337-911d-8bfa3196cdd6)
+<img width="1005" alt="image" src="https://github.com/UQcsse3200/2023-studio-1/assets/98884418/abb20f5b-0cde-4853-bf2d-1654c6f746de">
