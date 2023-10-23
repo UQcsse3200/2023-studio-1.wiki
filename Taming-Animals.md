@@ -33,6 +33,7 @@ The taming feature in the game is handled by the following classes.
 ![image](https://github.com/UQcsse3200/2023-studio-1/assets/108382720/7a034345-d552-4f46-8a09-1daa880c74a7)
 
 ### Sequence Diagram
-<img width="808" alt="Screen Shot 2023-10-23 at 12 58 50 pm" src="https://github.com/UQcsse3200/2023-studio-1/assets/138341937/5fe486c7-0d54-4359-9e69-e1564028eb20">
+<img width="1096" alt="UMLSequence" src="https://github.com/UQcsse3200/2023-studio-1/assets/138341937/bc353d29-ef99-446a-9dd2-46f8aa888dd2">
+
 
 
